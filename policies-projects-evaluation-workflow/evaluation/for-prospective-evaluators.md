@@ -43,7 +43,7 @@ Your evaluation will be made public and given a DOI. You have the option to be i
 ### Financial compensation
 
 {% hint style="info" %}
-**Update (November 2026):** With new funding from funders on [Lightcone Commons](https://www.lightconecommons.com/), we offer at least $250 for an on-time, complete evaluation, plus future [prizes](https://www.unjournal.org/evaluator-prizes-2024-25) for the strongest work, for our [AI economics and governance work](https://info.unjournal.org/ai-economics). We'll confirm the details when we invite you.
+**Update (November 2026):** With new funding from funders on [Lightcone Commons](https://www.lightconecommons.com/), we offer at least $250 for an on-time, complete evaluation, plus future [prizes](https://www.unjournal.org/evaluator-prizes-2024-25) for the strongest work, for our [AI economics and governance work](https://www.unjournal.org/ai-economics). We'll confirm the details when we invite you.
 
 **Other areas (12 Oct 2026, matching our website):** $100 is the compensation we can guarantee for a completed evaluation for now, and we are working to bring these back to the same level.
 
