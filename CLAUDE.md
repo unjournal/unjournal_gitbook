@@ -47,9 +47,14 @@ GitBook uses custom syntax including:
 `landing-pages/MIGRATION-FROM-SQUARESPACE.md`. Read it before changing landing pages, deploying, or
 touching DNS. Both Squarespace linking guides in that folder are superseded.
 
-### Deploying — READ THIS FIRST (2026-08-21)
+### Deploying — READ THIS FIRST
 
-**`info.unjournal.org` is NOT on Netlify.** It is served by nginx from the
+**Update 2026-11-30: since the 3 Nov 2026 cutover, `info.unjournal.org` 301-redirects to
+`www.unjournal.org` on Netlify** (verified with `curl -sI`). New or changed public pages go in the
+private repo `unjournal/unjournal-website` (`src/`), by pull request; `main` deploys production.
+Do not add new pages here or copy them to Linode. The note below is historical (pre-cutover).
+
+**(Historical, 2026-08-21) `info.unjournal.org` is NOT on Netlify.** It is served by nginx from the
 Linode VPS `45.79.160.157` (confirmed: `dig` returns that A record, and the
 response carries `Server: nginx/1.24.0 (Ubuntu)`). Publishing a landing page
 means getting the file onto that box; it needs working SSH access to
