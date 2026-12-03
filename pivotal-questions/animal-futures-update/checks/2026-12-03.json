@@ -335,6 +335,7 @@
     }
   },
   "next_check_due": "2026-12-13",
-  "publication_status": "Preview and independent consistency review passed; pending deploy/read-back.",
-  "primary_sources_check_note": "GFI 2025 market share and sales baseline rechecked; rendered ANIMA page confirms legacy/frontier limitation and open-source training use. Plant Based Cities primary article accessible via search-indexed text only; no new documented decision change. USDA PDF inaccessible."
+  "publication_status": "Published and production-verified",
+  "primary_sources_check_note": "GFI 2025 market share and sales baseline rechecked; rendered ANIMA page confirms legacy/frontier limitation and open-source training use. Plant Based Cities primary article accessible via search-indexed text only; no new documented decision change. USDA PDF inaccessible.",
+  "release_record": "checks/2026-12-03-release.json"
 }
