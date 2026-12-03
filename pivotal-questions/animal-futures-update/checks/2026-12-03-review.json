@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-12-03",
+  "result": "passed after correction",
+  "scope": "Fresh-context arithmetic, by-ID table/tooltips, dates, statuses, HTML/Markdown/RSS consistency, privacy and framing review against supplied live-browser observations and snapshot; no independent live-source refetch.",
+  "reviewer": "Separate Codex review agent",
+  "discrepancies": [
+    {
+      "location": "site/index.html shrimp-grocer tooltip for question43273",
+      "before": 65,
+      "after": 59,
+      "cause": "Cascading global count replacements.",
+      "status": "corrected by question ID"
+    }
+  ],
+  "preview_followup": "Passed: #broiler-status opens its enclosing details and displays the calendar check.",
+  "preview": {
+    "desktop": "Dashboard and report visually checked.",
+    "mobile": "390px viewport requested; 354px content area after Hypothesis sidebar. No page overflow, including the expanded21-row question table.",
+    "links_anchors_inline_js_xml": "passed",
+    "privacy": "No content findings. The scanner generic .md prohibition is waived only for report.md, explicitly intended for public sharing. Ignored .netlify files excluded from clean release."
+  }
+}

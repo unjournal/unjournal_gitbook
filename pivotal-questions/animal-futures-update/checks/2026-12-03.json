@@ -1,0 +1,340 @@
+{
+  "checked_at": "2026-12-03",
+  "source": "https://www.metaculus.com/tournament/33016/",
+  "comparison_snapshot": "2026-11-13",
+  "comparison_check": "2026-11-23",
+  "public_update_warranted": true,
+  "materiality_assessment": "Judgment: the broiler question has closed without resolution; conflicting displayed/criteria dates warrant a public status clarification and organizer suggestion. Forecast shifts otherwise leave the headline decision implications similar.",
+  "questions": [
+    {
+      "id": 45422,
+      "wave": 2,
+      "forecasters": 41,
+      "comments": 0,
+      "forecast": "$6.86 billion",
+      "title": "2026 retail sales of plant-based meat and seafood",
+      "url": "https://www.metaculus.com/questions/45422/",
+      "status": "open"
+    },
+    {
+      "id": 45421,
+      "wave": 2,
+      "forecasters": 41,
+      "comments": 3,
+      "forecast": "10%",
+      "title": "One additional US cage-free egg law before July 2027",
+      "url": "https://www.metaculus.com/questions/45421/",
+      "status": "open"
+    },
+    {
+      "id": 43277,
+      "wave": 2,
+      "forecasters": 33,
+      "comments": 0,
+      "forecast": "13.3%",
+      "title": "Cage-free commitment fulfillment in 2026\u201327",
+      "url": "https://www.metaculus.com/questions/43277/",
+      "status": "open"
+    },
+    {
+      "id": 45706,
+      "wave": 2,
+      "forecasters": 34,
+      "comments": 0,
+      "forecast": "7.97 billion shrimp",
+      "title": "Shrimp covered by SWP Humane Slaughter Initiative agreements",
+      "url": "https://www.metaculus.com/questions/45706/",
+      "status": "open"
+    },
+    {
+      "id": 43278,
+      "wave": 2,
+      "forecasters": 32,
+      "comments": 0,
+      "forecast": "4.64%",
+      "title": "Broiler commitment fulfillment in 2026\u201327",
+      "url": "https://www.metaculus.com/questions/43278/",
+      "status": "closed",
+      "closed_at": "2026-11-30",
+      "displayed_scheduled_resolution": "2026-12-31",
+      "criteria_access_date": "2028-01-01",
+      "resolution_check": "Closed for forecasting, unresolved. Displayed December 31, 2026 scheduled resolution conflicts with the written January 1, 2028 Chicken Watch access date; organizers should clarify. Last card estimate retained as a forecast, not an outcome."
+    },
+    {
+      "id": 43280,
+      "wave": 1,
+      "forecasters": 70,
+      "comments": 1,
+      "forecast": "2.86%",
+      "title": "US hen flock sexed in ovo in Q1 2027",
+      "url": "https://www.metaculus.com/questions/43280/",
+      "status": "open"
+    },
+    {
+      "id": 43329,
+      "wave": 1,
+      "forecasters": 66,
+      "comments": 4,
+      "forecast": "0: 20.5%; 1: 28.1%; 2: 25.5%; 3: 16.4%; 4+: 9.5%",
+      "title": "Additional US state cultivated-meat bans before July 2027",
+      "url": "https://www.metaculus.com/questions/43329/",
+      "status": "open"
+    },
+    {
+      "id": 43273,
+      "wave": 1,
+      "forecasters": 59,
+      "comments": 0,
+      "forecast": "10.3 retailers",
+      "title": "Top 20 European grocers with shrimp welfare commitments",
+      "url": "https://www.metaculus.com/questions/43273/",
+      "status": "open"
+    },
+    {
+      "id": 43498,
+      "wave": 1,
+      "forecasters": 65,
+      "comments": 0,
+      "forecast": "mode: 2 labs (23.4%); 3 labs (21.2%)",
+      "title": "Top 2026 AI labs referencing animal welfare in 2034 guidelines",
+      "url": "https://www.metaculus.com/questions/43498/",
+      "status": "open"
+    },
+    {
+      "id": 43492,
+      "wave": 1,
+      "forecasters": 61,
+      "comments": 13,
+      "forecast": "Resolved Yes",
+      "title": "New cultivated-meat product receives regulatory approval",
+      "url": "https://www.metaculus.com/questions/43492/",
+      "status": "resolved"
+    },
+    {
+      "id": 43169,
+      "wave": 1,
+      "forecasters": 63,
+      "comments": 1,
+      "forecast": "$4.11 million",
+      "title": "Wild Animal Initiative 2026 funding",
+      "url": "https://www.metaculus.com/questions/43169/",
+      "status": "open"
+    },
+    {
+      "id": 43601,
+      "wave": 1,
+      "forecasters": 62,
+      "comments": 3,
+      "forecast": "10.8 million MT CWE",
+      "title": "Mexico 2027 meat consumption forecast",
+      "url": "https://www.metaculus.com/questions/43601/",
+      "resolution_check": "Still open; same resolution request and reply. First available USDA forecast for 2027 is the target, not realized consumption. Proposed numerical resolution remains independently unverified; cited PDF returned HTTP 403.",
+      "status": "open"
+    },
+    {
+      "id": 43507,
+      "wave": 1,
+      "forecasters": 60,
+      "comments": 1,
+      "forecast": "73,600 cases",
+      "title": "Mexico New World screwworm cases before July 2027",
+      "url": "https://www.metaculus.com/questions/43507/",
+      "status": "open"
+    },
+    {
+      "id": 43279,
+      "wave": 1,
+      "forecasters": 64,
+      "comments": 2,
+      "forecast": "43.5%",
+      "title": "EU commercial layer hens sexed in ovo in Q1 2027",
+      "url": "https://www.metaculus.com/questions/43279/",
+      "status": "open"
+    },
+    {
+      "id": 43170,
+      "wave": 1,
+      "forecasters": 65,
+      "comments": 2,
+      "forecast": "61.8%",
+      "title": "Global fish production share from aquaculture in 2040",
+      "url": "https://www.metaculus.com/questions/43170/",
+      "status": "open"
+    },
+    {
+      "id": 43493,
+      "wave": 1,
+      "forecasters": 58,
+      "comments": 1,
+      "forecast": "72",
+      "title": "Average ANIMA performance of 2026\u201327 AI models",
+      "url": "https://www.metaculus.com/questions/43493/",
+      "status": "open"
+    },
+    {
+      "id": 43481,
+      "wave": 1,
+      "forecasters": 59,
+      "comments": 2,
+      "forecast": "7.85 kg/person",
+      "title": "India meat production per capita during 2026\u201327",
+      "url": "https://www.metaculus.com/questions/43481/",
+      "status": "open"
+    },
+    {
+      "id": 43616,
+      "wave": 1,
+      "forecasters": 87,
+      "comments": 3,
+      "forecast": "4%",
+      "title": "Save Our Bacon Act enacted before July 2027",
+      "url": "https://www.metaculus.com/questions/43616/",
+      "status": "open"
+    },
+    {
+      "id": 43281,
+      "wave": 1,
+      "forecasters": 61,
+      "comments": 1,
+      "forecast": "40%",
+      "title": "FURA adds another cultivated-meat dish before July 2027",
+      "url": "https://www.metaculus.com/questions/43281/",
+      "status": "open"
+    },
+    {
+      "id": 43163,
+      "wave": 1,
+      "forecasters": 71,
+      "comments": 0,
+      "forecast": "3.5%",
+      "title": "Plant-based meat and seafood reach 10% of US retail sales before 2031",
+      "url": "https://www.metaculus.com/questions/43163/",
+      "status": "open"
+    },
+    {
+      "id": 43288,
+      "wave": 1,
+      "forecasters": 66,
+      "comments": 0,
+      "forecast": "1%",
+      "title": "Nueva Pescanova octopus farm approved before June 2027",
+      "url": "https://www.metaculus.com/questions/43288/",
+      "status": "open"
+    }
+  ],
+  "question_count": 21,
+  "resolved_count": 1,
+  "closed_unresolved_count": 1,
+  "mean_forecasters_by_wave": {
+    "wave_1": 64.8125,
+    "wave_2": 36.2
+  },
+  "comment_total": 37,
+  "questions_without_comments": 8,
+  "leaderboard": {
+    "checked_at": "2026-12-03",
+    "ranked_non_bot_accounts": 60,
+    "bot_marked_accounts": 16,
+    "aggregate_rows": 2,
+    "note": "All displayed rows loaded. This is the scoring leaderboard, not a census of everyone forecasting open questions; bot markings are platform labels, not an independent identity check."
+  },
+  "annotations": {
+    "dashboard_public_annotations": 3,
+    "report_public_annotations": 0,
+    "note": "No new public annotations at the December 3 check; the previously addressed October 14 dashboard comments remain and the report has none."
+  },
+  "question_page_checks": {
+    "ids": [
+      45422,
+      45421,
+      43277,
+      45706,
+      43278,
+      43280,
+      43329,
+      43273,
+      43498,
+      43492,
+      43169,
+      43601,
+      43507,
+      43279,
+      43170,
+      43493,
+      43481,
+      43616,
+      43281,
+      43163,
+      43288
+    ],
+    "note": "All question pages and criteria reviewed in the live browser. Card values used consistently; closed is distinct from resolved.",
+    "display_differences": {
+      "43273": {
+        "card": "10.3",
+        "page": "10"
+      },
+      "45706": {
+        "card": "7.97 billion",
+        "page": "8 billion"
+      },
+      "43278": {
+        "card": "4.64%",
+        "page": "4.68%"
+      }
+    }
+  },
+  "broiler_schedule_check": {
+    "question_id": 43278,
+    "closed_at": "2026-11-30",
+    "displayed_scheduled_resolution": "2026-12-31",
+    "criteria_access_date": "2028-01-01",
+    "judgment": "Ask organizers to reconcile dates; do not infer a resolution or a new outcome."
+  },
+  "mexico_resolution_check": {
+    "status": "open",
+    "comments": 3,
+    "source": "https://www.fas.usda.gov/sites/default/files/2026-10/livestock_poultry.pdf",
+    "error": "HTTP 403",
+    "proposed_value_independently_verified": false
+  },
+  "decision_use_search": {
+    "finding": "The previously recorded Plant Based Cities article remains a possible benchmark use. No new documented changed funding, procurement, campaign, or policy decision was found in the bounded public search.",
+    "queries": [
+      "\"Animal Futures\" Metaculus funding policy decision December 2026",
+      "\"uj-animal-futures-update.netlify.app\" -site:api.hypothes.is"
+    ],
+    "sources": [
+      "https://plantbasedcities.org/from-taboo-to-measurement-another-pattern-of-change/",
+      "https://www.unjournal.org/impact"
+    ],
+    "limits": "Bounded public search; absence of documentation is not proof of no decision use."
+  },
+  "primary_sources_checked": [
+    "https://gfi.org/resource/analyzing-plant-based-meat-and-seafood-sales/",
+    "https://compassionbench.com/ahb",
+    "https://plantbasedcities.org/from-taboo-to-measurement-another-pattern-of-change/"
+  ],
+  "production_before_update": {
+    "/": {
+      "status": 200,
+      "sha256": "ab2288cc589c1d8bceac6d1d2bf83dff7c211b6e7521f469c0dabeb779c236cd"
+    },
+    "/report.html": {
+      "status": 200,
+      "sha256": "72a2c66984737aea96350cd85683f0633e98cbbac9c30364026c36d294133ae1"
+    },
+    "/feed.xml": {
+      "status": 200,
+      "sha256": "edc5226b2c7b94ea5329c58633788278e8ea6ec58028296717a5c0b0757ec1fc"
+    },
+    "/__engagement/summary": {
+      "status": 200,
+      "sha256": "c7129367afd082074b851475b62fa30593486aea0ce207ab2c396eabc302f6cb",
+      "site": "animal_futures_update",
+      "validation": false
+    }
+  },
+  "next_check_due": "2026-12-13",
+  "publication_status": "Preview and independent consistency review passed; pending deploy/read-back.",
+  "primary_sources_check_note": "GFI 2025 market share and sales baseline rechecked; rendered ANIMA page confirms legacy/frontier limitation and open-source training use. Plant Based Cities primary article accessible via search-indexed text only; no new documented decision change. USDA PDF inaccessible."
+}
