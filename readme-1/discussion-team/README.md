@@ -15,7 +15,6 @@ Bob Kubinec joined David Reinstein as Co-Director in August 2026. Anirudh Tagat,
 - [Bob Kubinec](https://www.robertkubinec.com/) — Co-Director; Texas A&M University (Bush School of Government & Public Service), Pol. Sci.
 - David Reinstein — Founder & Co-Director
 - [Alexander Herwix](https://www.researchgate.net/profile/Alexander-Herwix) — Leipzig University, Info. sys.
-- [Andrei Potlogea](https://sites.google.com/site/andreipotlogeaupf/)
 - [Anirudh Tagat](https://www.anirudhtagat.com) — Monk Prayogshala, Econ.
 - [Hansika Kapoor](https://www.hansikakapoor.in/) — Monk Prayogshala, Psych.
 - [Ryan Briggs](https://www.ryancbriggs.net/) — University of Guelph, Pol. Sci
