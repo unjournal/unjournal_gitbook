@@ -1,5 +1,5 @@
 ---
-description: "Synced from Coda and recent onboarding correspondence. Last updated: 2026-10-21"
+description: "Synced from Coda and recent onboarding correspondence. Last updated: 2026-12-08"
 ---
 
 # Our Team
@@ -19,6 +19,7 @@ Bob Kubinec joined David Reinstein as Co-Director in August 2026. Anirudh Tagat,
 - [Hansika Kapoor](https://www.hansikakapoor.in/) — Monk Prayogshala, Psych.
 - [Ryan Briggs](https://www.ryancbriggs.net/) — University of Guelph, Pol. Sci
 - [Valentin Klotzbücher](https://valentink.quarto.pub/) — University Hospital Basel, GH (also Field Specialist)
+- [David Manheim](https://scholar.google.com/citations?user=6-M1ZIUAAAAJ&hl=en) — ALTER, Technion, catastrophic risk and AI governance (also Field Specialist)
 
 ## Advisory Board
 
