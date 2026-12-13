@@ -1,0 +1,396 @@
+{
+  "checked_at": "2026-12-13",
+  "source": "https://www.metaculus.com/tournament/33016/",
+  "comparison_snapshot": "2026-12-03",
+  "published_edition": "2026-12-03",
+  "public_update_warranted": false,
+  "materiality_assessment": "Judgment: no new resolution, question status change, substantive discussion, or documented changed funding/policy decision. Account coverage grew and forecasts moved modestly. The plant-based threshold estimate returned from 3.5% to 2%; the long-horizon AI-lab mode moved between near-tied outcomes. These leave the headline implications similar. Keep the dated December 3 public edition and feed together.",
+  "questions": [
+    {
+      "id": 45422,
+      "url": "https://www.metaculus.com/questions/45422/",
+      "wave": 2,
+      "status": "open",
+      "forecasters": 47,
+      "comments": 0,
+      "forecast_card": "$6.85 billion",
+      "previous_forecasters": 41,
+      "forecaster_change": 6,
+      "previous_forecast": "$6.86 billion"
+    },
+    {
+      "id": 45421,
+      "url": "https://www.metaculus.com/questions/45421/",
+      "wave": 2,
+      "status": "open",
+      "forecasters": 48,
+      "comments": 3,
+      "forecast_card": "10%",
+      "previous_forecasters": 41,
+      "forecaster_change": 7,
+      "previous_forecast": "10%"
+    },
+    {
+      "id": 43277,
+      "url": "https://www.metaculus.com/questions/43277/",
+      "wave": 2,
+      "status": "open",
+      "forecasters": 42,
+      "comments": 0,
+      "forecast_card": "13.3%",
+      "previous_forecasters": 33,
+      "forecaster_change": 9,
+      "previous_forecast": "13.3%"
+    },
+    {
+      "id": 45706,
+      "url": "https://www.metaculus.com/questions/45706/",
+      "wave": 2,
+      "status": "open",
+      "forecasters": 41,
+      "comments": 0,
+      "forecast_card": "7.84 billion shrimp",
+      "previous_forecasters": 34,
+      "forecaster_change": 7,
+      "previous_forecast": "7.97 billion shrimp"
+    },
+    {
+      "id": 43278,
+      "url": "https://www.metaculus.com/questions/43278/",
+      "wave": 2,
+      "status": "closed",
+      "forecasters": 32,
+      "comments": 0,
+      "forecast_card": "4.64%",
+      "previous_forecasters": 32,
+      "forecaster_change": 0,
+      "previous_forecast": "4.64%"
+    },
+    {
+      "id": 43280,
+      "url": "https://www.metaculus.com/questions/43280/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 77,
+      "comments": 1,
+      "forecast_card": "2.46%",
+      "previous_forecasters": 70,
+      "forecaster_change": 7,
+      "previous_forecast": "2.86%"
+    },
+    {
+      "id": 43329,
+      "url": "https://www.metaculus.com/questions/43329/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 72,
+      "comments": 4,
+      "forecast_card": "0: 22%; 1: 31%; 2: 24%; 3: 15%; 4+: 8%",
+      "previous_forecasters": 66,
+      "forecaster_change": 6,
+      "previous_forecast": "0: 20.5%; 1: 28.1%; 2: 25.5%; 3: 16.4%; 4+: 9.5%"
+    },
+    {
+      "id": 43273,
+      "url": "https://www.metaculus.com/questions/43273/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 65,
+      "comments": 0,
+      "forecast_card": "10.8 retailers",
+      "previous_forecasters": 59,
+      "forecaster_change": 6,
+      "previous_forecast": "10.3 retailers"
+    },
+    {
+      "id": 43498,
+      "url": "https://www.metaculus.com/questions/43498/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 72,
+      "comments": 0,
+      "forecast_card": "mode: 3 labs (22.9%); 2 labs (22.4%)",
+      "previous_forecasters": 65,
+      "forecaster_change": 7,
+      "previous_forecast": "mode: 2 labs (23.4%); 3 labs (21.2%)"
+    },
+    {
+      "id": 43492,
+      "url": "https://www.metaculus.com/questions/43492/",
+      "wave": 1,
+      "status": "resolved",
+      "forecasters": 61,
+      "comments": 13,
+      "forecast_card": "Resolved Yes",
+      "previous_forecasters": 61,
+      "forecaster_change": 0,
+      "previous_forecast": "Resolved Yes"
+    },
+    {
+      "id": 43169,
+      "url": "https://www.metaculus.com/questions/43169/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 70,
+      "comments": 1,
+      "forecast_card": "$4.25 million",
+      "previous_forecasters": 63,
+      "forecaster_change": 7,
+      "previous_forecast": "$4.11 million"
+    },
+    {
+      "id": 43601,
+      "url": "https://www.metaculus.com/questions/43601/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 69,
+      "comments": 3,
+      "forecast_card": "10.7 million MT CWE",
+      "previous_forecasters": 62,
+      "forecaster_change": 7,
+      "previous_forecast": "10.8 million MT CWE"
+    },
+    {
+      "id": 43507,
+      "url": "https://www.metaculus.com/questions/43507/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 66,
+      "comments": 1,
+      "forecast_card": "74,900 cases",
+      "previous_forecasters": 60,
+      "forecaster_change": 6,
+      "previous_forecast": "73,600 cases"
+    },
+    {
+      "id": 43279,
+      "url": "https://www.metaculus.com/questions/43279/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 70,
+      "comments": 2,
+      "forecast_card": "44%",
+      "previous_forecasters": 64,
+      "forecaster_change": 6,
+      "previous_forecast": "43.5%"
+    },
+    {
+      "id": 43170,
+      "url": "https://www.metaculus.com/questions/43170/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 72,
+      "comments": 2,
+      "forecast_card": "61.3%",
+      "previous_forecasters": 65,
+      "forecaster_change": 7,
+      "previous_forecast": "61.8%"
+    },
+    {
+      "id": 43493,
+      "url": "https://www.metaculus.com/questions/43493/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 66,
+      "comments": 1,
+      "forecast_card": "71.5",
+      "previous_forecasters": 58,
+      "forecaster_change": 8,
+      "previous_forecast": "72"
+    },
+    {
+      "id": 43481,
+      "url": "https://www.metaculus.com/questions/43481/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 65,
+      "comments": 2,
+      "forecast_card": "7.82 kg/person",
+      "previous_forecasters": 59,
+      "forecaster_change": 6,
+      "previous_forecast": "7.85 kg/person"
+    },
+    {
+      "id": 43616,
+      "url": "https://www.metaculus.com/questions/43616/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 94,
+      "comments": 3,
+      "forecast_card": "3%",
+      "previous_forecasters": 87,
+      "forecaster_change": 7,
+      "previous_forecast": "4%"
+    },
+    {
+      "id": 43281,
+      "url": "https://www.metaculus.com/questions/43281/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 68,
+      "comments": 1,
+      "forecast_card": "39%",
+      "previous_forecasters": 61,
+      "forecaster_change": 7,
+      "previous_forecast": "40%"
+    },
+    {
+      "id": 43163,
+      "url": "https://www.metaculus.com/questions/43163/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 79,
+      "comments": 0,
+      "forecast_card": "2%",
+      "previous_forecasters": 71,
+      "forecaster_change": 8,
+      "previous_forecast": "3.5%"
+    },
+    {
+      "id": 43288,
+      "url": "https://www.metaculus.com/questions/43288/",
+      "wave": 1,
+      "status": "open",
+      "forecasters": 72,
+      "comments": 0,
+      "forecast_card": "1%",
+      "previous_forecasters": 66,
+      "forecaster_change": 6,
+      "previous_forecast": "1%"
+    }
+  ],
+  "question_count": 21,
+  "resolved_count": 1,
+  "closed_unresolved_count": 1,
+  "open_count": 19,
+  "mean_forecasters_by_wave": {
+    "wave_1": 71.125,
+    "wave_2": 42
+  },
+  "forecaster_range_by_wave": {
+    "wave_1": [
+      61,
+      94
+    ],
+    "wave_2": [
+      32,
+      48
+    ]
+  },
+  "account_question_pairs_added": 130,
+  "denominator_note": "Accounts per question, including possible bots; growth sums account-question pairs, not distinct people or revisions. Both waves include their closed/resolved questions.",
+  "comment_total": 37,
+  "questions_without_comments": 8,
+  "leaderboard": {
+    "ranked_non_bot_accounts": 60,
+    "bot_marked_accounts": 16,
+    "aggregate_rows": 2,
+    "all_rows_loaded": true,
+    "note": "Scoring leaderboard; not a census of all people forecasting open questions. Bot markings are platform labels."
+  },
+  "annotations": {
+    "dashboard": 3,
+    "report": 0,
+    "new_since_published_check": false,
+    "note": "Previously addressed October 14 dashboard annotations only; no report annotations."
+  },
+  "notebook_discussion": {
+    "comments": 8,
+    "source": "https://www.metaculus.com/notebooks/43978/forecasting-the-future-of-animals-3400-in-prizes/",
+    "assessment": "Reviewed all displayed comments; same second-wave, long-horizon eligibility, AI-topic, and plant-based-market discussion. No documented decision change."
+  },
+  "question_page_checks": {
+    "ids": [
+      45422,
+      45421,
+      43277,
+      45706,
+      43278,
+      43280,
+      43329,
+      43273,
+      43498,
+      43492,
+      43169,
+      43601,
+      43507,
+      43279,
+      43170,
+      43493,
+      43481,
+      43616,
+      43281,
+      43163,
+      43288
+    ],
+    "note": "All question pages and criteria reviewed in live browser. Two navigation timeouts cleared on retry. No interpretation-changing criterion change identified. Card values used consistently.",
+    "display_differences": {
+      "43273": {
+        "card": "10.8 retailers",
+        "page": "11 retailers"
+      },
+      "45706": {
+        "card": "7.84 billion",
+        "page": "7.8 billion"
+      },
+      "43278": {
+        "card": "4.64%",
+        "page": "4.68%"
+      }
+    }
+  },
+  "broiler_schedule_check": {
+    "question_id": 43278,
+    "status": "closed and unresolved",
+    "closed_at": "2026-11-30",
+    "displayed_scheduled_resolution": "2026-12-31",
+    "criteria_access_date": "2028-01-01",
+    "assessment": "Same conflict already flagged in the December 3 public edition; no new clarification or resolution."
+  },
+  "mexico_resolution_check": {
+    "question_id": 43601,
+    "status": "open",
+    "comments": 3,
+    "assessment": "Same resolution request and reply. Target remains the first USDA forecast for 2027, not realized consumption. Proposed numeric result remains independently unverified.",
+    "primary_source": "https://www.fas.usda.gov/sites/default/files/2026-10/livestock_poultry.pdf",
+    "primary_source_error": "HTTP 403"
+  },
+  "decision_use_search": {
+    "finding": "No new documented changed grant, campaign, procurement or policy decision found in this bounded public search. The previously recorded Plant Based Cities reference remains a possible benchmark use. Dissemination and statements of intent are not confirmed decision impact.",
+    "queries": [
+      "\"Animal Futures\" Metaculus forecast funding decision December 2026",
+      "\"uj-animal-futures-update.netlify.app\" -site:api.hypothes.is",
+      "site:plantbasedcities.org \"From Taboo to Measurement\""
+    ],
+    "sources": [
+      "https://www.unjournal.org/impact",
+      "https://www.unjournal.org/forecasting-tournament",
+      "https://plantbasedcities.org/from-taboo-to-measurement-another-pattern-of-change/"
+    ],
+    "limits": "Search absence is not proof that forecasts have not been used."
+  },
+  "production_health": {
+    "/": {
+      "status": 200,
+      "sha256": "6af25778c468880e0476644aa7feb1c54004235b1016d9d1efdd96c638805f4c"
+    },
+    "/report.html": {
+      "status": 200,
+      "sha256": "eb0600041868699d97b8cf2cda12a20793d8e3670f7182ebb2d33973eec9023c"
+    },
+    "/feed.xml": {
+      "status": 200,
+      "sha256": "621212d9bb2221998b6d53a90db09850e5676892c1b31baaba8b25e2fd2bdf95"
+    },
+    "/__engagement/summary": {
+      "status": 200,
+      "sha256": "f00f2c4412d1e580eeab660a52b87b44e75629e20518a68c8df191fe33dc7f4e",
+      "site": "animal_futures_update",
+      "validation": false
+    }
+  },
+  "production_edition_match": "Dashboard, report and RSS hashes exactly match the December 3 verified release.",
+  "public_files_changed": false,
+  "deployment_performed": false,
+  "next_check_due": "2026-12-23"
+}
