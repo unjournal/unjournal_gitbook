@@ -19,6 +19,8 @@ import { TrackerPanel } from "./components/TrackerPanel";
 import { SiteNavigation } from "./components/SiteNavigation";
 
 const globalSourceIds = new Set([
+  "sf-housing-catalyst-dec10",
+  "openai-sf-housing-dec10",
   "anthropic-founder-savings-dec11",
   "gavi-malaria-dec11",
   "coefficient-givewell-nov30",

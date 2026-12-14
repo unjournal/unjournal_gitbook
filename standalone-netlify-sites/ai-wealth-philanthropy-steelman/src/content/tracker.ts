@@ -224,6 +224,14 @@ export const newsItems: NewsItem[] = [
     strength: "Confirmed"
   },
   {
+    date: "2026-12-10",
+    title: "Anthropic and OpenAI back the San Francisco Housing Catalyst Fund",
+    summary: "The Housing Accelerator Fund announced a $240M pool for lower-cost construction financing, with $100M commitments from each lab. OpenAI specifies up to $100M in loans. The broader pool includes other funders. This is local housing finance outside the modeled causes and the named commitments ledger.",
+    scope: ["main", "global-development"],
+    evidenceIds: ["sf-housing-catalyst-dec10", "openai-sf-housing-dec10"],
+    strength: "Confirmed"
+  },
+  {
     date: "2026-12-03",
     title: "OpenAI Foundation launches Frontier for All",
     summary: "The program starts with paid fellowships at invited nonprofit hosts, grants for selected hosts’ technical capacity, and technical support for existing grantees. It includes work in health and agriculture. The Foundation gave no program-wide cash amount or GH&D allocation.",
