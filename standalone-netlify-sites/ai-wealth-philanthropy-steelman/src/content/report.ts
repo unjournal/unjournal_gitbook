@@ -1,10 +1,11 @@
 import { offeringSummary, lockupSummary, fundIssuanceSummary } from "./anthropicIpo";
+import { giveWellBridge } from "./tracker";
 
 export const report = {
   title: "Will AI Wealth Actually Flood AIS/EA Philanthropy Soon?",
   subtitle:
     "A preliminary model and dashboard for testing how much AI-lab-adjacent wealth may become usable funding for AI safety and EA cause areas, and how quickly.",
-  lastUpdated: "20 November 2026",
+  lastUpdated: "14 December 2026",
   coreSteelman:
     "Anthropic has completed its IPO. How much of the resulting wealth becomes flexible AIS/EA operating funding by end-2027 still depends on donor choices, remaining lockups, and grantmaking capacity.",
   claimBeingCritiqued: [
@@ -15,7 +16,7 @@ export const report = {
   counterarguments: [
     "The model could be too pessimistic if the Public Benefit Fund makes large external grants quickly; if founders or employees use liquidity for urgent giving; if existing funders rapidly expand capacity; or if realizable equity value exceeds the scenario anchor. Earlier tender liquidity, disclosed matching share issuances, and completed founder IPO sales strengthen the availability case. They do not identify the share reaching AIS/EA recipients by the deadline.",
     fundIssuanceSummary,
-    "The clearest update is indirect but important: Coefficient Giving and Good Ventures increased their 2026 GiveWell allocation from $175 million to $1 billion, and GiveWell now reports more than $600 million directed in 2026. They are spending earlier partly because they expect more future funding and want grantees to build capacity, while warning that volatile-asset-linked funding may not arrive. This is evidence that the anticipated wave is already affecting decisions, not evidence that new AI wealth has become liquid.",
+    `Coefficient Giving and Good Ventures added $${giveWellBridge.additional2027CoreB} billion for GiveWell’s 2027 core grantmaking and $${giveWellBridge.additional2027To2028MalariaB} billion for malaria across 2027–2028. They say they are spending sooner partly to help grantees build capacity for future donors. Both amounts come from existing funders.`,
     "The most important optimistic update would be concrete institutional plumbing: named grantmakers, explicit cause allocations, deployable vehicles, public or private commitments, and early grants reaching organizations outside the lab-compatible core."
   ],
   planningScenarios: [

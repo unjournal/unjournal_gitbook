@@ -14,10 +14,16 @@ import { runGlobalDevelopmentSimulation } from "./utils/globalDevelopmentCorrela
 import { calculateGlobalDevelopmentModel, defaultGlobalDevelopmentInputs } from "./utils/globalDevelopmentModel";
 import { installHashNavigation } from "./utils/hashNavigation";
 import { NewsSection } from "./components/NewsSection";
+import { giveWellBridge } from "./content/tracker";
 import { TrackerPanel } from "./components/TrackerPanel";
 import { SiteNavigation } from "./components/SiteNavigation";
 
 const globalSourceIds = new Set([
+  "anthropic-founder-savings-dec11",
+  "gavi-malaria-dec11",
+  "coefficient-givewell-nov30",
+  "givewell-dec7",
+  "openai-frontier-dec3",
   "anthropic-founder-savings-nov20",
   "anthropic-ipo-close-nov20",
   "anthropic-final-prospectus",
@@ -186,9 +192,10 @@ export default function GlobalDevelopmentApp() {
               Coefficient Giving and Good Ventures increased their 2026 allocation for GiveWell recommendations from
               $175 million to $1 billion. Coefficient says it is spending earlier partly because it expects much more
               future funding and wants grantees to build capacity. It also says much of that expectation depends on
-              volatile assets and may not materialize. GiveWell reports more than $600 million directed in 2026 and
-              expects its grantmaking to approach or exceed $1 billion this year.{" "}
-              <CitationTip ids={["coefficient-givewell-1b", "givewell-september-600m"]} />
+              volatile assets and may not materialize. The funders subsequently committed an additional
+              ${giveWellBridge.additional2027CoreB} billion for 2027 core grantmaking and ${giveWellBridge.additional2027To2028MalariaB} billion
+              for malaria across 2027–2028. GiveWell reports over ${giveWellBridge.reported2026GrantsLowerBoundB} billion in grants in 2026 across all sources.{" "}
+              <CitationTip ids={["coefficient-givewell-1b", "coefficient-givewell-nov30", "givewell-dec7"]} />
             </p>
             <p>
               Coefficient earlier announced a $10-30 million RFP for research, policy, implementation,

@@ -10,6 +10,11 @@ export type ProvenanceNote = {
 
 export const provenanceNotes: ProvenanceNote[] = [
   {
+    id: "evidence-dec-14", marker: "D14", title: "Funding evidence and both forecasts reviewed",
+    note: "Codex checked the donor pledge, Foundation program and existing-funder grant announcements and re-ran both end-2027 simulations. The new evidence informs the news and existing-funder tracker. The numerical inputs for AI-linked recipient cash were retained.",
+    date: "Checked 2026-12-14"
+  },
+  {
     id: "evidence-nov-23", marker: "N23", title: "Reported founder allocation checked",
     note: "Codex checked CNBC’s interview transcript and follow-up reporting at David Reinstein’s request. The reported plan concerns U.S. children’s investment accounts. The amount and donor confirmation remain unknown.",
     date: "Checked 2026-11-23"

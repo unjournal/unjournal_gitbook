@@ -49,6 +49,21 @@ export type NewsItem = {
 const mainSimulation = runCorrelatedSimulation(defaultModelInputs, defaultCorrelatedConfig).summary;
 const globalSimulation = runGlobalDevelopmentSimulation(defaultGlobalDevelopmentInputs);
 
+export const giveWellBridge = {
+  reported2026GrantsLowerBoundB: 1,
+  coefficient2026AllocationB: 1,
+  additional2027CoreB: 1.5,
+  additional2027To2028MalariaB: 2,
+  gaviMalariaGrantLimitM: 214
+};
+
+const additionalGiveWellCommitmentB = giveWellBridge.additional2027CoreB + giveWellBridge.additional2027To2028MalariaB;
+const reviewDate = "2026-12-14";
+const previousReviewDate = "2026-11-20";
+const dayMs = 86_400_000;
+const elapsedDays = (Date.parse(reviewDate) - Date.parse(previousReviewDate)) / dayMs;
+const remainingDays = (Date.parse("2027-12-31") - Date.parse(reviewDate)) / dayMs;
+
 export const commitmentLedger: CommitmentLedgerItem[] = [
   {
     date: "2026-01-20",
@@ -193,6 +208,38 @@ const globalCommitmentHistory: CommitmentSnapshot[] = [
 
 export const newsItems: NewsItem[] = [
   {
+    date: "2026-12-11",
+    title: "Anthropic co-founder announces a share gift to U.S. children’s accounts",
+    summary: "Tom Brown announced that he and his wife plan to give personal Anthropic shares to eligible children through Trump Accounts, confirming the plan the Treasury Secretary described in November. The pledge concerns U.S. savings accounts outside the modeled causes. Completed transfers have yet to be verified.",
+    scope: ["main", "global-development"],
+    evidenceIds: ["anthropic-founder-savings-dec11", "anthropic-founder-savings-nov20"],
+    strength: "Confirmed"
+  },
+  {
+    date: "2026-12-11",
+    title: "Gavi restores malaria vaccine support with GiveWell funding",
+    summary: `Gavi’s board confirmed that a GiveWell grant of up to $${giveWellBridge.gaviMalariaGrantLimitM}M, funded by Coefficient Giving, will restore malaria vaccine support in eligible countries. This is an existing-funder grant commitment. Gavi’s announcement does not establish a cash-paid total.`,
+    scope: ["main", "global-development"],
+    evidenceIds: ["gavi-malaria-dec11", "givewell-dec7"],
+    strength: "Confirmed"
+  },
+  {
+    date: "2026-12-03",
+    title: "OpenAI Foundation launches Frontier for All",
+    summary: "The program starts with paid fellowships at invited nonprofit hosts, grants for selected hosts’ technical capacity, and technical support for existing grantees. It includes work in health and agriculture. The Foundation gave no program-wide cash amount or GH&D allocation.",
+    scope: ["main", "global-development"],
+    evidenceIds: ["openai-frontier-dec3"],
+    strength: "Confirmed"
+  },
+  {
+    date: "2026-11-30",
+    title: `Coefficient Giving and Good Ventures commit another $${additionalGiveWellCommitmentB}B to GiveWell recommendations`,
+    summary: `The funders committed $${giveWellBridge.additional2027CoreB}B for GiveWell’s core grantmaking in 2027 and $${giveWellBridge.additional2027To2028MalariaB}B for expanded malaria funding across 2027–2028. GiveWell separately reports more than $${giveWellBridge.reported2026GrantsLowerBoundB}B committed in 2026 from all sources. Both figures are outside the AI-linked forecast. Grants and the commitments that finance them should be counted once.`,
+    scope: ["main", "global-development"],
+    evidenceIds: ["coefficient-givewell-nov30", "givewell-dec7"],
+    strength: "Confirmed"
+  },
+  {
     date: "2026-11-20",
     title: "Anthropic confirms IPO closing and completed shareholder liquidity",
     summary: offeringSummary + " Listing uncertainty is resolved. The end-2027 grant scenarios retain their realization, allocation, and payout assumptions after review; those rates are not measured by the offering proceeds.",
@@ -203,7 +250,7 @@ export const newsItems: NewsItem[] = [
   {
     date: "2026-11-20",
     title: "Bessent says an Anthropic founder plans a gift to U.S. children’s accounts",
-    summary: "On CNBC, U.S. Treasury Secretary Scott Bessent said an Anthropic co-founder planned to contribute to Trump Accounts in the coming weeks. He gave no amount or donor name. The account program is outside the causes tracked here. As of November 23, we found no donor confirmation or evidence of payment.",
+    summary: "On CNBC, U.S. Treasury Secretary Scott Bessent said an Anthropic co-founder planned to contribute to Trump Accounts in the coming weeks. He gave no amount or donor name at the time. See the December 11 announcement above.",
     scope: ["main", "global-development"],
     evidenceIds: ["anthropic-founder-savings-nov20"],
     strength: "Reported"
@@ -252,9 +299,9 @@ export const newsItems: NewsItem[] = [
     date: "2026-10-26",
     title: "GiveWell aims for at least $2.5B in malaria grants over 2027–32",
     summary:
-      "GiveWell also expects more than $1B of non-malaria grantmaking in 2027. These are conditional plans for donor funding, not secured commitments or cash paid. Its proposed Global Fund partnership still needs board approval. This is existing-funder capacity evidence, separate from the new-AI-wealth forecasts and ledger.",
+      "GiveWell also expected more than $1B of non-malaria grantmaking in 2027. These were conditional funding plans at the time. The Global Fund later approved the Malaria Impact Accelerator, and Coefficient Giving and Good Ventures announced additional commitments in November. These developments concern existing-funder capacity.",
     scope: ["main", "global-development"],
-    evidenceIds: ["givewell-malaria-scale-2026"],
+    evidenceIds: ["givewell-malaria-scale-2026", "coefficient-givewell-nov30", "givewell-dec7"],
     strength: "Planned"
   },
   ...animalWelfareNews.map((item) => ({ ...item, scope: ["animal-welfare"] as TrackerScope[] })),
@@ -449,7 +496,8 @@ export const newsItems: NewsItem[] = [
 ];
 
 export const trackerData = {
-  generatedAt: "2026-11-23",
+  generatedAt: reviewDate,
+  existingFunderBridge: giveWellBridge,
   methodology:
     "Each dated point is a reviewed re-estimate from the correlated model, not an automatic rerun. At least every 14 days, the review should reconsider current evidence, elapsed time, and relevant non-events such as no filing, liquidity, or disbursement. The shaded P10–P90 range is an 80% model interval, not an empirical confidence interval. Commitment totals may mix cash, credits, technical support, cofunding, and multi-year plans.",
   forecastReview: {
@@ -565,18 +613,27 @@ export const trackerData = {
         },
         {
           date: "2026-11-20",
-          medianB: mainSimulation.p50,
-          low80B: mainSimulation.p10,
-          high80B: mainSimulation.p90,
+          medianB: 0.7708940085019558,
+          low80B: 0.04566632595991477,
+          high80B: 3.8139549692432415,
           reviewStatus: "Reviewed; IPO completed, grant inputs retained",
           inputsChanged: false,
           note: "Fresh re-estimation considers Anthropic's completed IPO, first trading November 19, and November 20 closing, plus Altman's renewed OpenAI IPO plan. Anthropic's listing milestone is resolved separately; the grant simulation has no explicit IPO-event probability to switch off. The 60% realization centers include future sale value, taxes, and liquidity rather than only listing odds. The historical $965B valuation proxy and equity percentages remain unreconciled with the post-IPO cap table. Completed shareholder sales strengthen availability, but do not measure cause allocation, donor payout rates, or external fund grants. Seven fewer days to end-2027 and no newly verified scoped recipient cash or payout schedule do not justify mechanical decay or a precise upward adjustment. Numerical inputs and outputs are retained as conditional scenarios, not as evidence that the IPO has no effect on giving."
+        },
+        {
+          date: reviewDate,
+          medianB: mainSimulation.p50,
+          low80B: mainSimulation.p10,
+          high80B: mainSimulation.p90,
+          reviewStatus: "Reviewed; grant inputs retained",
+          inputsChanged: false,
+          note: `Re-estimated after ${elapsedDays} days, with ${remainingDays} days to end-2027. Brown’s pledge is evidence that a founder can make a sizeable in-kind commitment after listing. The U.S. accounts do not establish AIS/EA giving or how other founders will allocate their equity. No new comparable AIS/EA cash receipt, external Public Benefit Fund payout schedule, or broad lockup change was verified. Post-IPO market values still need to be reconciled with the model’s historical equity bases. The shorter remaining window matters if grants take longer to arrange, but this review found too little evidence to assign a numerical shift in payout timing.`
         }
       ] satisfies ForecastSnapshot[],
       commitmentHistory: mainCommitmentHistory,
       namedCommitmentTotalB: 2.145,
-      existingFunderCommittedB: 0.6,
-      existingFunderPromisedB: 1,
+      existingFunderCommittedB: giveWellBridge.reported2026GrantsLowerBoundB,
+      existingFunderPromisedB: giveWellBridge.coefficient2026AllocationB,
       commitmentNote:
         "The $2.145B total is named AI-linked commitments, not a cash-disbursement total. It includes mixed in-kind packages. The disclosed Public Benefit Fund equity contribution, historical tender proceeds, and donation-matching accounting expense are excluded: none is a comparable named recipient-grant amount. GiveWell's bridge funding and Gates's equitable-AI plan remain separate existing-funder deployment."
     },
@@ -686,18 +743,27 @@ export const trackerData = {
         },
         {
           date: "2026-11-20",
-          medianB: globalSimulation.p50,
-          low80B: globalSimulation.p10,
-          high80B: globalSimulation.p90,
+          medianB: 0.5669343685811046,
+          low80B: 0.11039133796262776,
+          high80B: 3.5198752941114666,
           reviewStatus: "Reviewed; IPO completed, grant inputs retained",
           inputsChanged: false,
           note: "Fresh re-estimation considers Anthropic's completed IPO and actual shareholder liquidity, differentiated remaining-share lockups, and OpenAI's renewed plan to go public without announced offering terms. No new GH&D allocation, external fund payout schedule, or comparable recipient-cash observation was verified from these sources. Listing uncertainty is resolved; the model's broad realization factors also cover future value and taxes, so they are not set to 100%. Seven elapsed days to the fixed end-2027 deadline do not calibrate a timing cut. The historical valuation/equity basis and illustrative residual OpenAI envelope are retained with their limitations. Flat outputs represent a reviewed conditional scenario, not a calibrated estimate of zero IPO effect."
+        },
+        {
+          date: reviewDate,
+          medianB: globalSimulation.p50,
+          low80B: globalSimulation.p10,
+          high80B: globalSimulation.p90,
+          reviewStatus: "Reviewed; grant inputs retained",
+          inputsChanged: false,
+          note: `Re-estimated after ${elapsedDays} days, with ${remainingDays} days to end-2027. GiveWell’s expanded malaria funding and the Gavi grant show more existing-funder capacity. Frontier for All adds a route for nonprofit technical support without a published GH&D cash budget. The founder share pledge is for U.S. accounts. No public OpenAI offering terms, new Foundation equity transfer, or comparable AI-linked GH&D cash receipt was verified. A later liquidity event would leave less time for grants, but the reporting and elapsed time supply no defensible numerical revision to the existing payout assumptions.`
         }
       ] satisfies ForecastSnapshot[],
       commitmentHistory: globalCommitmentHistory,
       namedCommitmentTotalB: 0.31,
-      existingFunderCommittedB: 0.6,
-      existingFunderPromisedB: 1,
+      existingFunderCommittedB: giveWellBridge.reported2026GrantsLowerBoundB,
+      existingFunderPromisedB: giveWellBridge.coefficient2026AllocationB,
       plannedRfpLowB: 0.01,
       plannedRfpHighB: 0.03,
       commitmentNote:

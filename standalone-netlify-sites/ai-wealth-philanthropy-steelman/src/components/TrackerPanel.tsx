@@ -26,7 +26,7 @@ export function TrackerPanel({ scope }: { scope: TrackerScope }) {
         <p>
           {scenarioOnly ? <>No central forecast is adopted. The numeric history retains a reference scenario; <a href="#aw-scenarios">compare both published scenarios</a>. Within-model intervals do not establish real-world coverage. </> : <>Each forecast point is a dated re-estimation. A flat segment means the inputs were reviewed and retained, not
           that an old result was silently republished. The commitments line does not treat promises, credits, or
-          cofunding as cash already paid. </>}<ProvenanceTip ids={["ai-draft", scope === "animal-welfare" ? "evidence-oct-29" : "evidence-nov-20"]} />
+          cofunding as cash already paid. </>}<ProvenanceTip ids={["ai-draft", scope === "animal-welfare" ? "evidence-oct-29" : "evidence-dec-14"]} />
         </p>
       </div>
 
@@ -52,9 +52,9 @@ export function TrackerPanel({ scope }: { scope: TrackerScope }) {
           <span>{scope === "animal-welfare" ? "Existing-funder context" : "Existing-funder bridge"}</span>
           {scope === "animal-welfare" ? <><strong>Separate</strong><p>Incumbent animal-welfare grants are excluded from this new-wealth estimate.</p></> : <>
           <strong>
-            {formatBillions(route.existingFunderCommittedB)} / {formatBillions(route.existingFunderPromisedB)}
+            {formatBillions(trackerData.existingFunderBridge.additional2027CoreB + trackerData.existingFunderBridge.additional2027To2028MalariaB)}
           </strong>
-          <p>GiveWell reports committed so far / Coefficient-Good Ventures 2026 allocation.</p>
+          <p>Additional Coefficient Giving and Good Ventures commitments for 2027–2028. <CitationTip ids={["coefficient-givewell-nov30"]} /></p>
           </>}
         </article>
       </div>

@@ -1,4 +1,5 @@
 import { report } from "../content/report";
+import { giveWellBridge } from "../content/tracker";
 import { offeringSummary } from "../content/anthropicIpo";
 import { CitationTip } from "./CitationTip";
 import { ProvenanceTip } from "./ProvenanceTip";
@@ -28,10 +29,9 @@ export function ExecutiveSummary() {
         <ProvenanceTip ids={["evidence-nov-20"]} />
       </p>
       <p>
-        Coefficient Giving's $1 billion 2026 commitment to GiveWell is a different kind of update. It shows an existing
-        funder spending early and building capacity partly because it expects more future funding, while warning that
-        the volatile-asset-based expectation may fail. This is meaningful evidence about ecosystem behavior, not a new
-        AIS/EA model input. <CitationTip ids={["coefficient-givewell-1b", "givewell-scaling-1b"]} />
+        Coefficient Giving and Good Ventures have committed another ${giveWellBridge.additional2027CoreB + giveWellBridge.additional2027To2028MalariaB} billion
+        to GiveWell’s recommendations for 2027–2028. They say they are spending earlier in part to prepare for future donors.
+        Those commitments sit outside the AIS/EA cash forecast. <CitationTip ids={["coefficient-givewell-nov30"]} />
       </p>
     </article>
   );
