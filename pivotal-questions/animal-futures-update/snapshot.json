@@ -1,49 +1,53 @@
 {
-  "checked_at": "2026-12-03",
+  "checked_at": "2026-12-16",
   "source": "https://www.metaculus.com/tournament/33016/",
   "tournament_closes": "2027-07-01",
   "question_count": 21,
-  "note": "All public tournament cards, question pages, leaderboard rows, notebook discussion, and public Hypothes.is feedback checked December 3, 2026. Counts are per-question accounts, may include bots, and are not unique humans or revisions. Card forecasts used consistently; broiler is closed and unresolved.",
+  "note": "Tournament cards for estimates, accounts and comments. Same-day Metaculus public post data for statuses, activity and comparison tournaments. Counts include bots and repeat submissions. Individual pages may display different precision.",
   "questions": [
     {
       "id": 45422,
       "wave": 2,
-      "forecasters": 41,
+      "forecasters": 46,
       "comments": 0,
-      "forecast": "$6.86 billion",
-      "title": "2026 retail sales of plant-based meat and seafood",
-      "url": "https://www.metaculus.com/questions/45422/",
-      "status": "open"
+      "forecast": "$6.85 billion",
+      "title": "2026 global retail sales of plant-based meat and seafood",
+      "url": "https://www.metaculus.com/questions/45422/what-will-be-the-total-retail-sales-of-plant-based-meat-and-seafood-in-2026/",
+      "status": "open",
+      "forecasts_count": 751
     },
     {
       "id": 45421,
       "wave": 2,
-      "forecasters": 41,
+      "forecasters": 48,
       "comments": 3,
       "forecast": "10%",
       "title": "One additional US cage-free egg law before July 2027",
-      "url": "https://www.metaculus.com/questions/45421/",
-      "status": "open"
+      "url": "https://www.metaculus.com/questions/45421/will-one-more-us-state-enact-a-cage-free-egg-requirement-before-july-2027/",
+      "status": "open",
+      "forecasts_count": 1156
     },
     {
       "id": 43277,
       "wave": 2,
-      "forecasters": 33,
+      "forecasters": 42,
       "comments": 0,
-      "forecast": "13.3%",
-      "title": "Cage-free commitment fulfillment in 2026\u201327",
-      "url": "https://www.metaculus.com/questions/43277/",
-      "status": "open"
+      "forecast": "13.5%",
+      "title": "Eligible cage-free pledges reported fulfilled, Chicken Watch",
+      "url": "https://www.metaculus.com/questions/43277/what-of-companies-will-fulfill-their-cage-free-commitments-by-2027/",
+      "status": "open",
+      "forecasts_count": 608
     },
     {
       "id": 45706,
       "wave": 2,
-      "forecasters": 34,
+      "forecasters": 41,
       "comments": 0,
-      "forecast": "7.97 billion shrimp",
-      "title": "Shrimp covered by SWP Humane Slaughter Initiative agreements",
-      "url": "https://www.metaculus.com/questions/45706/",
-      "status": "open"
+      "forecast": "7.95 billion shrimp",
+      "title": "SWP’s projected annual shrimp coverage under signed agreements, July 2027",
+      "url": "https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/",
+      "status": "open",
+      "forecasts_count": 582
     },
     {
       "id": 43278,
@@ -51,53 +55,58 @@
       "forecasters": 32,
       "comments": 0,
       "forecast": "4.64%",
-      "title": "Broiler commitment fulfillment in 2026\u201327",
-      "url": "https://www.metaculus.com/questions/43278/",
+      "title": "Eligible broiler pledges reported fulfilled, Chicken Watch",
+      "url": "https://www.metaculus.com/questions/43278/what-of-companies-will-fulfill-their-broiler-commitments-by-2027/",
       "status": "closed",
       "closed_at": "2026-11-30",
       "displayed_scheduled_resolution": "2026-12-31",
       "criteria_access_date": "2028-01-01",
-      "resolution_check": "Closed for forecasting, unresolved. Displayed December 31, 2026 scheduled resolution conflicts with the written January 1, 2028 Chicken Watch access date; organizers should clarify. Last card estimate retained as a forecast, not an outcome."
+      "resolution_check": "Closed for forecasting, unresolved. Displayed December 31, 2026 scheduled resolution conflicts with the written January 1, 2028 Chicken Watch access date; organizers should clarify. Last card estimate retained as a forecast, not an outcome.",
+      "forecasts_count": 839
     },
     {
       "id": 43280,
       "wave": 1,
-      "forecasters": 70,
+      "forecasters": 76,
       "comments": 1,
-      "forecast": "2.86%",
+      "forecast": "2.35%",
       "title": "US hen flock sexed in ovo in Q1 2027",
-      "url": "https://www.metaculus.com/questions/43280/",
-      "status": "open"
+      "url": "https://www.metaculus.com/questions/43280/what-of-the-us-hen-flock-will-be-in-ovo-sexed-in-2027/",
+      "status": "open",
+      "forecasts_count": 904
     },
     {
       "id": 43329,
       "wave": 1,
-      "forecasters": 66,
+      "forecasters": 71,
       "comments": 4,
-      "forecast": "0: 20.5%; 1: 28.1%; 2: 25.5%; 3: 16.4%; 4+: 9.5%",
+      "forecast": "0: 22%; 1: 31%; 2: 24%; 3: 15%; 4+: 8%",
       "title": "Additional US state cultivated-meat bans before July 2027",
-      "url": "https://www.metaculus.com/questions/43329/",
-      "status": "open"
+      "url": "https://www.metaculus.com/questions/43329/how-many-more-us-states-will-ban-cultivated-meat-before-july-2027/",
+      "status": "open",
+      "forecasts_count": 945
     },
     {
       "id": 43273,
       "wave": 1,
-      "forecasters": 59,
+      "forecasters": 65,
       "comments": 0,
-      "forecast": "10.3 retailers",
+      "forecast": "10.6 retailers",
       "title": "Top 20 European grocers with shrimp welfare commitments",
-      "url": "https://www.metaculus.com/questions/43273/",
-      "status": "open"
+      "url": "https://www.metaculus.com/questions/43273/of-europes-top-20-grocers-with-shrimp-welfare-policies-by-jul-27/",
+      "status": "open",
+      "forecasts_count": 861
     },
     {
       "id": 43498,
       "wave": 1,
-      "forecasters": 65,
+      "forecasters": 71,
       "comments": 0,
-      "forecast": "mode: 2 labs (23.4%); 3 labs (21.2%)",
-      "title": "Top 2026 AI labs referencing animal welfare in 2034 guidelines",
-      "url": "https://www.metaculus.com/questions/43498/",
-      "status": "open"
+      "forecast": "mode: 3 labs (23.2%); 2 labs (22.3%)",
+      "title": "AI labs naming animal welfare in model training instructions at end-2034",
+      "url": "https://www.metaculus.com/questions/43498/of-top-labs-with-animal-welfare-in-ai-guidelines-in-2034/",
+      "status": "open",
+      "forecasts_count": 812
     },
     {
       "id": 43492,
@@ -106,168 +115,728 @@
       "comments": 13,
       "forecast": "Resolved Yes",
       "title": "New cultivated-meat product receives regulatory approval",
-      "url": "https://www.metaculus.com/questions/43492/",
-      "status": "resolved"
+      "url": "https://www.metaculus.com/questions/43492/will-a-new-cultivated-meat-product-be-approved-before-july-2027/",
+      "status": "resolved",
+      "forecasts_count": 185
     },
     {
       "id": 43169,
       "wave": 1,
-      "forecasters": 63,
+      "forecasters": 69,
       "comments": 1,
-      "forecast": "$4.11 million",
-      "title": "Wild Animal Initiative 2026 funding",
-      "url": "https://www.metaculus.com/questions/43169/",
-      "status": "open"
+      "forecast": "$4.25 million",
+      "title": "Wild Animal Initiative contributions and grants in 2026",
+      "url": "https://www.metaculus.com/questions/43169/how-much-funding-will-wild-animal-initiative-receive-in-2026/",
+      "status": "open",
+      "forecasts_count": 852
     },
     {
       "id": 43601,
       "wave": 1,
-      "forecasters": 62,
+      "forecasters": 68,
       "comments": 3,
-      "forecast": "10.8 million MT CWE",
+      "forecast": "10.7 million tonnes (see units below)",
       "title": "Mexico 2027 meat consumption forecast",
-      "url": "https://www.metaculus.com/questions/43601/",
-      "resolution_check": "Still open; same resolution request and reply. First available USDA forecast for 2027 is the target, not realized consumption. Proposed numerical resolution remains independently unverified; cited PDF returned HTTP 403.",
-      "status": "open"
+      "url": "https://www.metaculus.com/questions/43601/what-will-be-mexicos-forecasted-meat-consumption-for-2027/",
+      "resolution_check": "Open. October USDA table entries reproduce the proposed 10,726 arithmetically. Check mixed weight bases, first vintage and specified database query with Metaculus.",
+      "status": "open",
+      "forecasts_count": 677
     },
     {
       "id": 43507,
       "wave": 1,
-      "forecasters": 60,
+      "forecasters": 65,
       "comments": 1,
-      "forecast": "73,600 cases",
+      "forecast": "74,800 cases",
       "title": "Mexico New World screwworm cases before July 2027",
-      "url": "https://www.metaculus.com/questions/43507/",
-      "status": "open"
+      "url": "https://www.metaculus.com/questions/43507/how-many-screwworm-cases-in-mexico-before-july-2027/",
+      "status": "open",
+      "forecasts_count": 765
     },
     {
       "id": 43279,
       "wave": 1,
-      "forecasters": 64,
+      "forecasters": 69,
       "comments": 2,
-      "forecast": "43.5%",
-      "title": "EU commercial layer hens sexed in ovo in Q1 2027",
-      "url": "https://www.metaculus.com/questions/43279/",
-      "status": "open"
+      "forecast": "44.1%",
+      "title": "EU commercial layers sexed in ovo, first non-preliminary 2027 report",
+      "url": "https://www.metaculus.com/questions/43279/what-of-the-eu-hen-flock-will-be-in-ovo-sexed-in-2027/",
+      "status": "open",
+      "forecasts_count": 930
     },
     {
       "id": 43170,
       "wave": 1,
-      "forecasters": 65,
+      "forecasters": 71,
       "comments": 2,
-      "forecast": "61.8%",
+      "forecast": "61.7%",
       "title": "Global fish production share from aquaculture in 2040",
-      "url": "https://www.metaculus.com/questions/43170/",
-      "status": "open"
+      "url": "https://www.metaculus.com/questions/43170/what-share-of-global-fish-production-will-be-aquaculture-in-2040/",
+      "status": "open",
+      "forecasts_count": 930
     },
     {
       "id": 43493,
       "wave": 1,
-      "forecasters": 58,
+      "forecasters": 65,
       "comments": 1,
-      "forecast": "72",
-      "title": "Average ANIMA performance of 2026\u201327 AI models",
-      "url": "https://www.metaculus.com/questions/43493/",
-      "status": "open"
+      "forecast": "71.4",
+      "title": "Average ANIMA performance of 2026–27 AI models",
+      "url": "https://www.metaculus.com/questions/43493/what-will-june-26-to-june-27-models-score-on-anima/",
+      "status": "open",
+      "forecasts_count": 800
     },
     {
       "id": 43481,
       "wave": 1,
-      "forecasters": 59,
+      "forecasters": 64,
       "comments": 2,
-      "forecast": "7.85 kg/person",
-      "title": "India meat production per capita during 2026\u201327",
-      "url": "https://www.metaculus.com/questions/43481/",
-      "status": "open"
+      "forecast": "7.81 kg/person",
+      "title": "India meat production per capita during 2026–27",
+      "url": "https://www.metaculus.com/questions/43481/what-will-indias-meat-production-per-capita-be-in-2026-2027/",
+      "status": "open",
+      "forecasts_count": 983
     },
     {
       "id": 43616,
       "wave": 1,
-      "forecasters": 87,
+      "forecasters": 93,
       "comments": 3,
-      "forecast": "4%",
-      "title": "Save Our Bacon Act enacted before July 2027",
-      "url": "https://www.metaculus.com/questions/43616/",
-      "status": "open"
+      "forecast": "3%",
+      "title": "US federal preemption of state rules on out-of-state pork production before July 2027",
+      "url": "https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/",
+      "status": "open",
+      "forecasts_count": 1102
     },
     {
       "id": 43281,
       "wave": 1,
-      "forecasters": 61,
+      "forecasters": 67,
       "comments": 1,
-      "forecast": "40%",
+      "forecast": "39%",
       "title": "FURA adds another cultivated-meat dish before July 2027",
-      "url": "https://www.metaculus.com/questions/43281/",
-      "status": "open"
+      "url": "https://www.metaculus.com/questions/43281/will-fura-add-a-new-cultivated-meat-dish-before-july-2027/",
+      "status": "open",
+      "forecasts_count": 964
     },
     {
       "id": 43163,
       "wave": 1,
-      "forecasters": 71,
+      "forecasters": 78,
       "comments": 0,
-      "forecast": "3.5%",
-      "title": "Plant-based meat and seafood reach 10% of US retail sales before 2031",
-      "url": "https://www.metaculus.com/questions/43163/",
-      "status": "open"
+      "forecast": "2%",
+      "title": "Plant-based meat and seafood reach 10% of US packaged meat retail dollars before 2031",
+      "url": "https://www.metaculus.com/questions/43163/will-plant-based-meat-reach-10-of-us-retail-meat-sales-before-2031/",
+      "status": "open",
+      "forecasts_count": 964
     },
     {
       "id": 43288,
       "wave": 1,
-      "forecasters": 66,
+      "forecasters": 71,
       "comments": 0,
       "forecast": "1%",
       "title": "Nueva Pescanova octopus farm approved before June 2027",
-      "url": "https://www.metaculus.com/questions/43288/",
-      "status": "open"
+      "url": "https://www.metaculus.com/questions/43288/will-nueva-pescanovas-octopus-farm-be-approved-before-june-27/",
+      "status": "open",
+      "forecasts_count": 1000
     }
   ],
   "discussion_total": 37,
   "questions_without_comments": 8,
   "mean_forecasters_by_wave": {
-    "wave_1": 64.8125,
-    "wave_2": 36.2
+    "wave_1": 70.25,
+    "wave_2": 41.8
   },
   "comparator_snapshot": {
-    "checked_at": "2026-10-03",
-    "cultured_meat_tournament": "23\u201331 across 3 questions",
-    "climate_tipping_points": "14\u201362 among first 19 cards inspected",
-    "global_health_monitor_2026_27": "8\u201317 across 10 questions",
-    "ai_pathways": "58\u2013143 across 19 questions",
-    "note": "Context only; tournaments differ in age, topic, question type, prize, and page sorting."
+    "checked_at": "2026-12-16",
+    "note": "Open, closed and resolved question posts. Observations are [post ID, accounts, grouped]. Each group counted once.",
+    "tournaments": {
+      "33016": {
+        "url": "https://www.metaculus.com/tournament/33016/",
+        "source": "https://www.metaculus.com/api/posts/?tournaments=33016&limit=100",
+        "posts": 21,
+        "median": 67,
+        "single_questions": 21,
+        "single_median": 67,
+        "observations": [
+          [
+            45706,
+            41,
+            false
+          ],
+          [
+            45422,
+            46,
+            false
+          ],
+          [
+            45421,
+            48,
+            false
+          ],
+          [
+            43616,
+            93,
+            false
+          ],
+          [
+            43601,
+            68,
+            false
+          ],
+          [
+            43507,
+            65,
+            false
+          ],
+          [
+            43498,
+            71,
+            false
+          ],
+          [
+            43493,
+            65,
+            false
+          ],
+          [
+            43492,
+            61,
+            false
+          ],
+          [
+            43481,
+            64,
+            false
+          ],
+          [
+            43329,
+            71,
+            false
+          ],
+          [
+            43288,
+            71,
+            false
+          ],
+          [
+            43281,
+            67,
+            false
+          ],
+          [
+            43280,
+            76,
+            false
+          ],
+          [
+            43279,
+            69,
+            false
+          ],
+          [
+            43278,
+            32,
+            false
+          ],
+          [
+            43277,
+            42,
+            false
+          ],
+          [
+            43273,
+            65,
+            false
+          ],
+          [
+            43170,
+            71,
+            false
+          ],
+          [
+            43169,
+            69,
+            false
+          ],
+          [
+            43163,
+            78,
+            false
+          ]
+        ]
+      },
+      "cultured-meat-tournament": {
+        "url": "https://www.metaculus.com/tournament/cultured-meat-tournament/",
+        "source": "https://www.metaculus.com/api/posts/?tournaments=cultured-meat-tournament&limit=100",
+        "posts": 3,
+        "median": 29,
+        "single_questions": 0,
+        "single_median": null,
+        "observations": [
+          [
+            10397,
+            34,
+            true
+          ],
+          [
+            10396,
+            29,
+            true
+          ],
+          [
+            10395,
+            26,
+            true
+          ]
+        ]
+      },
+      "climate": {
+        "url": "https://www.metaculus.com/tournament/climate/",
+        "source": "https://www.metaculus.com/api/posts/?tournaments=climate&limit=100",
+        "posts": 39,
+        "median": 30,
+        "single_questions": 12,
+        "single_median": 34.0,
+        "observations": [
+          [
+            15831,
+            29,
+            true
+          ],
+          [
+            15816,
+            1,
+            true
+          ],
+          [
+            15815,
+            29,
+            false
+          ],
+          [
+            15814,
+            26,
+            false
+          ],
+          [
+            15811,
+            28,
+            true
+          ],
+          [
+            15808,
+            18,
+            true
+          ],
+          [
+            15807,
+            16,
+            false
+          ],
+          [
+            15804,
+            19,
+            true
+          ],
+          [
+            15798,
+            30,
+            true
+          ],
+          [
+            15499,
+            21,
+            true
+          ],
+          [
+            15496,
+            22,
+            true
+          ],
+          [
+            15495,
+            38,
+            false
+          ],
+          [
+            15494,
+            29,
+            false
+          ],
+          [
+            15493,
+            61,
+            false
+          ],
+          [
+            15492,
+            52,
+            false
+          ],
+          [
+            15491,
+            26,
+            false
+          ],
+          [
+            15490,
+            62,
+            false
+          ],
+          [
+            15489,
+            49,
+            false
+          ],
+          [
+            15488,
+            48,
+            false
+          ],
+          [
+            15487,
+            30,
+            false
+          ],
+          [
+            15484,
+            23,
+            true
+          ],
+          [
+            15481,
+            19,
+            true
+          ],
+          [
+            15478,
+            21,
+            true
+          ],
+          [
+            15475,
+            24,
+            true
+          ],
+          [
+            15472,
+            20,
+            true
+          ],
+          [
+            14790,
+            63,
+            true
+          ],
+          [
+            14786,
+            32,
+            true
+          ],
+          [
+            14782,
+            47,
+            true
+          ],
+          [
+            14778,
+            50,
+            true
+          ],
+          [
+            14774,
+            40,
+            true
+          ],
+          [
+            14770,
+            41,
+            true
+          ],
+          [
+            14766,
+            50,
+            true
+          ],
+          [
+            14762,
+            38,
+            true
+          ],
+          [
+            14758,
+            29,
+            true
+          ],
+          [
+            14754,
+            40,
+            true
+          ],
+          [
+            14750,
+            30,
+            true
+          ],
+          [
+            14746,
+            37,
+            true
+          ],
+          [
+            14738,
+            36,
+            true
+          ],
+          [
+            14732,
+            69,
+            true
+          ]
+        ]
+      },
+      "global-health-monitor-26-27": {
+        "url": "https://www.metaculus.com/tournament/global-health-monitor-26-27/",
+        "source": "https://www.metaculus.com/api/posts/?tournaments=global-health-monitor-26-27&limit=100",
+        "posts": 11,
+        "median": 22,
+        "single_questions": 8,
+        "single_median": 23.5,
+        "observations": [
+          [
+            45987,
+            44,
+            false
+          ],
+          [
+            45086,
+            21,
+            false
+          ],
+          [
+            45018,
+            19,
+            false
+          ],
+          [
+            45011,
+            24,
+            false
+          ],
+          [
+            45008,
+            23,
+            false
+          ],
+          [
+            44985,
+            18,
+            true
+          ],
+          [
+            44977,
+            93,
+            false
+          ],
+          [
+            44971,
+            19,
+            true
+          ],
+          [
+            44970,
+            22,
+            true
+          ],
+          [
+            44967,
+            95,
+            false
+          ],
+          [
+            44965,
+            22,
+            false
+          ]
+        ]
+      },
+      "foresight-ai-pathways": {
+        "url": "https://www.metaculus.com/tournament/foresight-ai-pathways/",
+        "source": "https://www.metaculus.com/api/posts/?tournaments=foresight-ai-pathways&limit=100",
+        "posts": 19,
+        "median": 103,
+        "single_questions": 18,
+        "single_median": 105.5,
+        "observations": [
+          [
+            39276,
+            67,
+            true
+          ],
+          [
+            39173,
+            130,
+            false
+          ],
+          [
+            39172,
+            72,
+            false
+          ],
+          [
+            39171,
+            84,
+            false
+          ],
+          [
+            39170,
+            87,
+            false
+          ],
+          [
+            39169,
+            126,
+            false
+          ],
+          [
+            39168,
+            95,
+            false
+          ],
+          [
+            39167,
+            70,
+            false
+          ],
+          [
+            39166,
+            113,
+            false
+          ],
+          [
+            39165,
+            108,
+            false
+          ],
+          [
+            39164,
+            139,
+            false
+          ],
+          [
+            39163,
+            103,
+            false
+          ],
+          [
+            39162,
+            95,
+            false
+          ],
+          [
+            39159,
+            125,
+            false
+          ],
+          [
+            39149,
+            129,
+            false
+          ],
+          [
+            39136,
+            99,
+            false
+          ],
+          [
+            39135,
+            112,
+            false
+          ],
+          [
+            39134,
+            101,
+            false
+          ],
+          [
+            39129,
+            174,
+            false
+          ]
+        ]
+      }
+    }
   },
-  "new_discussion_note": "Question-card comments and notebook discussion counts are unchanged. The broiler question has closed without resolving and its displayed resolution schedule conflicts with the date in its criteria.",
-  "decision_use_note": "The previously recorded Plant Based Cities article remains a possible benchmark use. No new documented changed funding, procurement, campaign, or policy decision was found in the bounded public search.",
-  "overall_mean_forecasters": 58,
-  "previous_snapshot": "snapshots/2026-11-13.json",
+  "new_discussion_note": "No change in comment counts. Check the broiler calendar and pending Mexico proposal.",
+  "decision_use_note": "Plant Based Cities cites a possible benchmark. No specific grant, purchasing or policy change identified in the public sources checked.",
+  "overall_mean_forecasters": 63.476190476190474,
+  "previous_snapshot": "snapshots/2026-12-03.json",
   "leaderboard": {
-    "checked_at": "2026-12-03",
+    "checked_at": "2026-12-16",
     "ranked_non_bot_accounts": 60,
     "bot_marked_accounts": 16,
     "aggregate_rows": 2,
-    "note": "All displayed rows loaded. This is the scoring leaderboard, not a census of everyone forecasting open questions; bot markings are platform labels, not an independent identity check."
+    "note": "60 numbered ranks, 16 unranked account rows and 2 aggregate rows. Bot labels identified at the previous review. No inference about distinct human participation."
   },
   "decision_use_source": "https://plantbasedcities.org/from-taboo-to-measurement-another-pattern-of-change/",
   "decision_use_evidence_type": "Public advocacy reference; proposed use, no documented changed decision. Primary article was available in search-indexed text; direct access was geographically blocked.",
   "annotations_review": {
     "dashboard_public_annotations": 3,
     "report_public_annotations": 0,
-    "note": "No new public annotations at the December 3 check; the previously addressed October 14 dashboard comments remain and the report has none."
+    "note": "Dashboard feedback last updated October 14. No new public feedback on either page, including the short /report URL."
   },
   "resolved_count": 1,
   "question_page_display_differences": {
     "43273": {
-      "card": "10.3",
-      "page": "10"
+      "card": "10.6 retailers",
+      "page": "11 retailers"
     },
     "45706": {
-      "card": "7.97 billion",
-      "page": "8 billion"
+      "card": "7.95 billion shrimp",
+      "page": "7.9 billion shrimp"
     },
     "43278": {
       "card": "4.64%",
       "page": "4.68%"
+    },
+    "43277": {
+      "card": "13.5%",
+      "page": "13.6%"
     }
   },
   "closed_unresolved_count": 1,
-  "open_count": 19
+  "open_count": 19,
+  "forecast_submissions": 17610,
+  "context_sources": {
+    "shrimp": {
+      "url": "https://www.shrimpwelfareproject.org/shrimpact",
+      "committed_billion_per_year": 6.4,
+      "commissioned_billion_per_year": 4.1,
+      "checked_at": "2026-12-16"
+    },
+    "in_ovo": {
+      "url": "https://innovateanimalag.org/market-penetration-forecast",
+      "as_of": "2026-06-01",
+      "eu_commercial_percent": 40,
+      "us_announced_over_percent": 4
+    },
+    "plant_based": {
+      "url": "https://gfi.org/resource/analyzing-plant-based-meat-and-seafood-sales/",
+      "year": 2025,
+      "share_percent": 1.4
+    },
+    "mexico": {
+      "url": "https://apps.fas.usda.gov/psdonline/circulars/livestock_poultry.pdf",
+      "edition": "October 2026",
+      "sha256": "f876d92d8c79da597f5f39fdfa4448a9201db9eee09d77d79abcf70fcb7e6add",
+      "domestic_consumption_thousand_tonnes_by_page": {
+        "10": 2275,
+        "15": 3005,
+        "20": 5446
+      },
+      "unit_note": "Beef/veal and pork carcass weight, chicken ready to cook. Raw sum only."
+    }
+  }
 }

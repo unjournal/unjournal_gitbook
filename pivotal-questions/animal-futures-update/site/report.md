@@ -1,17 +1,25 @@
-# Animal Futures: what the forecasts say so far
+# Animal Futures | Which forecasts would change what you fund?
 
-*Checked December 3, 2026 · [Full dashboard](https://uj-animal-futures-update.netlify.app/)*
+*December 16, 2026 · AI prepared this preliminary update at David Reinstein’s direction. Metaculus participants made the forecasts.*
 
-AI prepared this preliminary update at David Reinstein’s direction. The forecasts are from the Metaculus community.
+Would a grant help more shrimp by getting stunning equipment into use sooner, or by getting more producers to sign agreements?
 
-The [Animal Futures tournament](https://www.metaculus.com/tournament/33016/) has 21 questions and 1 officially resolved outcome. The original 16 questions average 65 forecasting accounts each (58–87); the 5 September additions average 36 (32–41). These are accounts per question, including some bots, rather than distinct people.
+[Animal Futures forecasters](https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/) expect the Shrimp Welfare Project’s July 2027 estimate to be **7.95 billion shrimp a year** covered by agreements. [The project’s current estimate](https://www.shrimpwelfareproject.org/shrimpact) is 6.4 billion. Of those, about 4.1 billion are covered by agreements where the equipment is already installed and commissioned.
 
-The [broiler-pledge question](https://www.metaculus.com/questions/43278/) closed on November 30 without resolving. Its last card estimate, 4.64%, is still a forecast. The [dashboard’s calendar check](https://uj-animal-futures-update.netlify.app/#broiler-status) flags conflicting resolution dates for organizers to clarify.
+Neither figure tells us how many shrimp actually undergo stunning. Before funding faster installation, we’d ask which delays the grant could shorten and what harvest records show about equipment use.
 
-The main forecast picture remains similar. The crowd gives [3.5%](https://www.metaculus.com/questions/43163/) to plant-based meat and seafood reaching 10% of US retail packaged-meat dollar sales before 2031, up from 2% on November 13 ([1.4% share in 2025](https://gfi.org/resource/analyzing-plant-based-meat-and-seafood-sales/)). It gives [1%](https://www.metaculus.com/questions/43288/) to Nueva Pescanova’s octopus farm being approved before June 2027, and roughly [80%](https://www.metaculus.com/questions/43329/) to another US state cultivated-meat ban before July 2027. In-ovo sexing forecasts remain far apart: [43.5% of EU commercial layers](https://www.metaculus.com/questions/43279/) and [2.86% of the US flock](https://www.metaculus.com/questions/43280/) for Q1 2027.
+## What else stands out?
 
-A [Plant Based Cities Movement article](https://plantbasedcities.org/from-taboo-to-measurement-another-pattern-of-change/) cites a plant-based sales forecast as a possible benchmark for its institutional food work. We found no new documented change to a procurement, funding, or policy decision. **Which forecast, at what threshold, would change a decision?** We’d particularly like funders, advocates, and policymakers to name one.
+Forecasters put the chance of [another US state banning cultivated meat sales](https://www.metaculus.com/questions/43329/how-many-more-us-states-will-ban-cultivated-meat-before-july-2027/) before July 2027 at **78%**. A [discussion of Louisiana’s law](https://www.metaculus.com/questions/43329/how-many-more-us-states-will-ban-cultivated-meat-before-july-2027/#comment-1111814) clarified that it counts only if a court ruling triggers it.
 
-The [cultivated-meat approval question](https://www.metaculus.com/questions/43492/) remains the only official resolution. [Mexico’s consumption question](https://www.metaculus.com/questions/43601/) is still open; a proposed result remains unverified. It predicts an official forecast for 2027, rather than actual consumption. There are 37 question comments; 8 questions have none. One resolution is too little to judge tournament accuracy.
+The crowd gives [2%](https://www.metaculus.com/questions/43163/will-plant-based-meat-reach-10-of-us-retail-meat-sales-before-2031/) to plant-based meat and seafood reaching 10% of US packaged meat retail dollars before 2031. [The 2025 share was 1.4%](https://gfi.org/resource/analyzing-plant-based-meat-and-seafood-sales/). For a hospital testing a new menu, a more useful measure might be how much meat it buys per meal.
 
-**Weigh in.** Add forecasts and evidence on [Metaculus](https://www.metaculus.com/tournament/33016/). Use Hypothes.is on the [dashboard](https://uj-animal-futures-update.netlify.app/) or [short report](https://uj-animal-futures-update.netlify.app/report.html) to suggest corrections or name a decision. [Suggestions for organizers](https://uj-animal-futures-update.netlify.app/#suggestions) · [RSS updates](https://uj-animal-futures-update.netlify.app/feed.xml).
+## How’s the tournament going?
+
+The median [Animal Futures](https://www.metaculus.com/tournament/33016/) question drew **67 forecasting accounts**, including bots. That’s above three of the [four tournaments we compared](https://uj-animal-futures-update.netlify.app/#participation) and below AI Pathways. Of 21 questions, only [the cultivated meat approval question](https://www.metaculus.com/questions/43492/will-a-new-cultivated-meat-product-be-approved-before-july-2027/) has resolved (Yes). The [proposed Mexico result](https://uj-animal-futures-update.netlify.app/#mexico) adds up, but the source tables use different weight measures.
+
+**Which forecast would change a decision you face?** Tell us what you’re choosing between, by when, and what estimate would make you switch. We’d also like to hear if a forecast has already changed your plans.
+
+Use Hypothes.is on the [short report](https://uj-animal-futures-update.netlify.app/report.html) or [dashboard](https://uj-animal-futures-update.netlify.app/) to comment. Add evidence on [Metaculus](https://www.metaculus.com/tournament/33016/).
+
+[Full dashboard](https://uj-animal-futures-update.netlify.app/) · [Suggestions for organizers](https://uj-animal-futures-update.netlify.app/#suggestions) · [RSS updates](https://uj-animal-futures-update.netlify.app/feed.xml)

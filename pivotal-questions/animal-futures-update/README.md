@@ -19,7 +19,7 @@ Deploy: `netlify deploy --prod --dir=site --site be7830b5-b011-4d32-8437-4c21d42
 5. Check links and HTML, preview both pages locally at desktop and mobile widths, deploy the site with its explicit ID, then read back the production URL and both pages. Distinguish local, deployed, and live verification in the update to David.
 6. Tell David what changed and what did not, with the current public links. Inform the specified collaborators through the agreed channel once recipients and method are supplied; until then, the public RSS feed is the opt-in notification route.
 
-The desired cadence is every ten days from September 23, 2026. The December 13, 2026 check is complete; the next check is due December 23. The public edition remains dated December 3: it flags the closed broiler question and its inconsistent resolution dates; the main decision implications remain similar. Continue through the July 1, 2027 tournament close, then do a post-tournament results report rather than quietly stopping.
+The desired cadence is every ten days from September 23, 2026. The December 16 requested refresh is complete. The next scheduled check remains December 23. Continue through the July 1, 2027 tournament close, then do a post-tournament results report rather than quietly stopping.
 
 ## Copy and discussion
 
@@ -68,3 +68,9 @@ Question-card comments and public Hypothes.is feedback were unchanged. No new do
 Reviewed all tournament cards and question pages, the full leaderboard, notebook discussion, public Hypothes.is feedback, and a bounded search for decision use. No new official resolution, status change, discussion, or documented changed funding or policy decision was found. Account coverage grew; modest forecast shifts are retained in `checks/2026-12-13.json` with the comparison date and denominators. The broiler calendar conflict is unchanged, and the Mexico resolution remains pending with its USDA PDF inaccessible (HTTP 403).
 
 The dashboard, report, snapshot, and RSS remain together as the dated December 3 edition; no deployment was warranted. Production dashboard/report/feed hashes match the verified December 3 release. The engagement endpoint returned HTTP 200 JSON for `animal_futures_update` with `validation: false`. No new public annotations were returned. The next check is due December 23. No participant messages or social posts were sent.
+
+## December 16 requested refresh
+
+The December 16 edition adds a shrimp grant comparison, a same-day participation comparison, and a check of the proposed Mexico result. See `checks/2026-12-16.json` and `snapshots/2026-12-03.json`. For later editions update `site/data.json` with the other public files. Keep this public extract limited to question-level data and sources, without user records or operational notes. The current and previous estimates and the comparator observations allow the published comparisons to be checked.
+
+The public Metaculus posts endpoint with `?tournaments=33016&limit=100` returned account, comment and cumulative forecast counts. It omitted the aggregate forecasts. Check the rendered cards separately. When refreshing comparisons check pagination, exclude announcements, and retain the grouped-post sensitivity calculation. The USDA circular link can roll forward. Check the edition and weight bases before citing the tables. No change to the December 23 check date.

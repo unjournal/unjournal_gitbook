@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-16",
+  "previous_check": "2026-12-13",
+  "previous_public_edition": "2026-12-03",
+  "public_update_warranted": true,
+  "reason": "Requested analysis refresh. The October USDA tables reproduce the proposed sum on mixed bases. New participation comparison and decision examples.",
+  "source": "https://www.metaculus.com/tournament/33016/",
+  "scope": "All cards and question pages, public post counts, fully expanded standings, announcement thread, Mexico comments, public annotations, SWP and Innovate Animal Ag, USDA and GFI. No new question status or comment count change.",
+  "decision_use": "Plant Based Cities cites a possible benchmark. No specific grant, purchasing or policy change identified in the public sources checked.",
+  "annotations": {
+    "dashboard_public_annotations": 3,
+    "report_public_annotations": 0,
+    "note": "Dashboard feedback last updated October 14. No new public feedback on either page, including the short /report URL."
+  },
+  "official_resolutions": 1,
+  "independent_review": "Separate check of public post counts, grouped-post sensitivity, shrimp interpretation and USDA tables. No independent refetch of the charts.",
+  "discrepancies": [
+    "Do not describe agreements or commissioned equipment as verified stunning. EU criterion uses first non-preliminary figure published in 2027. US criterion refers to Q1.",
+    "USDA October tables reproduce the proposed sum but on mixed weight bases. The first release and exact PSD output remain unconfirmed.",
+    "Some account counts are slightly below December 13. No inference of departures. Compare with December 3."
+  ],
+  "preview": "Desktop and phone. Expanded table contained, broiler anchor and question link open, feedback visible. HTML links, XML, public data, privacy and forecast counts checked.",
+  "next_check_due": "2026-12-23"
+}
