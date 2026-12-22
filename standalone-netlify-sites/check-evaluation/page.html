@@ -51,6 +51,7 @@ footer{border-top:1px solid var(--rule);padding:26px 0 40px;background:white}.li
 @media(max-width:980px){.wrap{width:calc(100% - 100px)}.layout{display:block;max-width:740px;margin:auto}.hero{grid-template-columns:1fr;gap:24px;max-width:740px;margin:auto;padding:36px 0}nav{display:flex;flex-wrap:wrap;gap:6px 16px;position:static;border-bottom:1px solid var(--rule);padding:18px 0}nav .label,nav .extra{display:none}nav a,nav a[aria-current]{border:0;text-decoration:underline;padding:4px 0;font-weight:500}.hero aside{padding:18px 20px}}
 @media(max-width:650px){.wrap{width:auto;margin-left:18px;margin-right:40px}header .links a,.brand span{display:none}header .wrap{gap:6px}.brand img{width:88px;height:60px}header .links a.btn{display:block;font-size:14px;padding:7px 12px}.hero{padding:28px 0}h1{font-size:37px}.hero p,blockquote{font-size:19px}body{font-size:18px}figure{grid-template-columns:1fr;gap:16px}.grid{width:164px}section{padding:28px 0 22px}pre{padding:10px;font-size:13px}.note{padding:14px}.links{gap:12px}h3{font-size:24px}}
 @media print{nav,header,button,.btn,.hero aside,footer{display:none}.wrap{width:100%}.layout,.hero{display:block}body{font-size:12pt}}
+.tip{font:inherit;color:var(--green);border:none;border-bottom:1px dashed currentColor;background:none;padding:0;line-height:1.2;cursor:help}.tip:hover,.tip[aria-expanded=true]{background:var(--pale)}.tiptext{position:absolute;z-index:3;max-width:min(300px,75vw);background:var(--deep);color:white;padding:12px 16px;border-radius:5px;font:15px/1.5 var(--sans)}.tiptext a{color:white}.worked{max-width:740px;margin:auto}.worked h2{font-size:clamp(36px,5vw,56px)}
 </style>
 </head>
 <body>
@@ -61,8 +62,8 @@ footer{border-top:1px solid var(--rule);padding:26px 0 40px;background:white}.li
 <div class="hero">
 <div><div class="label">Working method &nbsp; · &nbsp; v@@version@@ &nbsp; · &nbsp; <span style="white-space:nowrap">22 December 2026</span></div>
 <h1>Checking a peer review against the paper</h1>
-<p>After you submit an evaluation to The Unjournal, we’ll use AI to check your report against the research you reviewed. Your evaluation manager will share the findings with you. You decide whether to revise your report or ratings.</p>
-<div class="links"><a class="btn" href="#example">See a worked example</a><a href="#skill">Read the exact instructions</a></div></div>
+<p>After you submit an evaluation to The Unjournal, we’ll use AI to check your report against the paper to see whether you might have missed something. We’ll share the findings with you. You decide whether to revise your report or ratings.</p>
+<div class="links"><a class="btn" href="example.html">See a worked example</a><a href="#skill">Read the exact instructions</a></div></div>
 <aside><h2>What would you change?</h2>
 <p>Select a passage and choose <strong>Annotate</strong> to comment with Hypothes.is. Please discuss the method and use only public or fictional examples.</p>
 <button type="button" data-discuss>Open annotations</button>
@@ -72,76 +73,48 @@ footer{border-top:1px solid var(--rule);padding:26px 0 40px;background:white}.li
 <nav aria-label="On this page"><div class="label">On this page</div>
 <a href="#process">After submission</a>
 <a href="#checks">What we check</a>
-<a href="#example">Worked example</a>
+<a href="example.html">Worked example</a>
 <a href="#limits">Limits and privacy</a>
 <a href="#skill">Use the skill</a>
 <a href="#feedback">Give feedback</a>
 <a class="extra" href="https://globalimpact.gitbook.io/the-unjournal-project-and-communication-space/policies-projects-evaluation-workflow/evaluation/guidelines-for-evaluators">Evaluator guidelines</a></nav>
 <div>
 <section id="process"><div class="label">After submission</div><h2>What will I get back?</h2>
-<p>The Unjournal commissions researchers to evaluate papers and explain how much confidence readers should place in the results. A report can turn on a detail buried in a footnote. A paper can also mention a problem without doing much to address it. We want to catch both kinds of oversight before publication.</p>
-<p>We’ve written a <strong>skill</strong>, a set of instructions an AI assistant can follow. We’ll use it after your initial assessment, so you can form your own view first. You don’t need to install anything or run it yourself.</p>
+<p>We’ve written a <button class="tip" aria-expanded="false" aria-controls="about-skill">skill</button><span id="about-skill" class="tiptext" hidden>We’re revising the instructions and would welcome <a href="#feedback">your feedback</a>.</span>, a set of instructions for an AI assistant. You’re welcome to <a href="#skill">use it yourself</a>. If you do, please tell us.</p>
 <ol>
-<li><strong>We check the materials.</strong> We identify the version you reviewed, your assignment, the report, the ratings form and any amendments. A later revision of the paper may answer a question that was open when you wrote.</li>
-<li><strong>Your manager reviews the findings.</strong> The assistant prepares a private note with references to the evidence and a separate draft for you. The manager checks the relevant passages and decides which points warrant follow-up.</li>
-<li><strong>We share the findings with you.</strong> We’ll identify the AI-assisted checks, explain any uncertainties and point you to the relevant page, table or appendix. If there’s nothing material to raise, we can say so.</li>
-<li><strong>You decide what to do.</strong> You can explain your reasoning, point out an error in the check, change the wording or ratings, or leave them as submitted. If you make changes, please tell us what you changed. You remain responsible for your evaluation.</li>
+<li><strong>A quick first check.</strong> Please review the <button class="tip" aria-expanded="false" aria-controls="version-note">latest version you can access</button><span id="version-note" class="tiptext" hidden>Tell us which version you used. A later revision may answer a question that was open when you wrote.</span>. We’ll check your evaluation against that version.</li>
+<li><strong>Your first chance to revise.</strong> Your evaluation manager may pass along the AI report directly or review it first and flag specific questions. You can clarify a point, make a quick revision or leave things as they are. Please note any changes.</li>
+<li><strong>After the authors respond.</strong> We’ll ask the authors if we’ve missed anything. You’ll have another chance to revise in light of their response.</li>
 </ol>
+<p>In fast-moving fields, we may shorten this process to get the evaluation out quickly.</p>
 <p class="small">See the <a href="https://globalimpact.gitbook.io/the-unjournal-project-and-communication-space/policies-projects-evaluation-workflow/evaluation/guidelines-for-evaluators">guidelines for evaluators</a>, our <a href="https://globalimpact.gitbook.io/the-unjournal-project-and-communication-space/policies-projects-evaluation-workflow/evaluation/guidelines-for-evaluators/ai-llm-policy">working policy on AI use</a> and the <a href="https://globalimpact.gitbook.io/the-unjournal-project-and-communication-space/management-tech-details-discussion/management-process">evaluation manager’s role</a>.</p>
 </section>
-<section id="checks"><div class="label">What we check</div><h2>Where might either side be mistaken?</h2>
-<h3>Does the paper address the criticism?</h3>
-<p>If a report says a study omits a robustness check, we look for it in the text, footnotes, tables, appendices and available code. We then ask whether the analysis addresses the specific concern. A sensitivity test that changes one assumption may leave another untouched.</p>
-<h3>Does the evidence support what the evaluator accepts?</h3>
-<p>We also check endorsements. We trace a central claim back to what was measured, who was included and what comparison the authors made. For instance, did a change in the composition of the sample affect the reported trend? Could the data support a descriptive finding but leave the causal question open?</p>
-<h3>Was it part of the assignment?</h3>
-<p>We distinguish a factual mistake from a reasonable disagreement or a useful extension. A specialist asked to assess a model’s assumptions may have good reason to leave a code audit to someone else.</p>
-<h3>Are the ratings recorded as intended?</h3>
-<p>We use the applicable form and rubric. An estimate outside its own interval warrants a query. Two identical ratings can be intentional. If the prose and scores seem hard to reconcile, we’ll ask what informed the scores. The assistant has no target rating and cannot change your entries.</p>
-</section>
-<section id="example"><div class="label">Worked example · fictional</div>
-<h2>Who finished the course?</h2>
-<p>Suppose a paper claims that <strong>@@reported@@ of all enrolled learners</strong> finished a course. The evaluator objects.</p>
-<blockquote>“The authors never report how many learners answered the survey. Their headline completion rate looks too confident. Learners who finished may have been more likely to reply.”</blockquote>
-<p>Table 1 gives the numbers. Of @@invited@@ enrolled learners, @@replies@@ answered the survey and @@completed@@ of those said they finished. The appendix says the researchers have no information on the other @@missing@@ learners’ reasons for not replying.</p>
-<figure><div class="grid" aria-hidden="true">@@grid@@</div><figcaption>
-<div class="legend"><span><i class="yes"></i>@@completed@@ reported completing the course</span><span><i class="no"></i>@@other@@ reported they didn’t finish</span><span><i class="unknown"></i>@@missing@@ didn’t reply</span></div>
-Each square represents one enrolled learner. The paper has no separate record of course completion.</figcaption></figure>
-<h3>What the check should pick up</h3>
-<p><strong>The evaluator missed the count.</strong> Table 1 gives the number of replies. The evaluator is still right to question the headline. The paper reports @@completed@@ ÷ @@replies@@ = @@reported@@ among respondents and generalizes that result to everyone enrolled.</p>
-<p><strong>The missing responses matter.</strong> Taking replies at face value, the completion rate for all learners could be as low as @@lower@@ if none of the nonrespondents finished or as high as @@upper@@ if they all did. These are bounds under those assumptions. We don’t know which learners were more likely to reply.</p>
-<h3>What the evaluator might receive</h3>
-<blockquote>“Our AI-assisted check found the response count in Table 1, page 4. Your concern about who replied still seems important. Would you like to clarify that the missing information is the completion rate among people who didn’t reply? The authors have since narrowed the claim in their abstract.”</blockquote>
-<details><summary>What if the evaluator disagrees?</summary>
-<p>Suppose the evaluator meant that the number of replies to the <em>completion question</em> was missing. A count of returned surveys might include incomplete questionnaires. The manager should check the item-level denominator before suggesting a correction. A precise objection can expose a mistake in the AI check itself.</p>
-</details>
-<details><summary>Try the complete fictional assignment, including ratings</summary><pre>@@example@@</pre><a href="example.txt" download>Download the exercise as text</a></details>
-</section>
-<section id="limits"><div class="label">Limits and privacy</div><h2>How could the check go wrong?</h2>
-<p>An assistant may read a table incorrectly, overlook a qualification, invent a citation or give undue weight to the authors’ explanation. It can also press reviewers toward agreement when the disagreement is informative. A specific reference makes a suggestion easier to check. It doesn’t make it correct.</p>
-<p>We ask the manager to verify disputed points against the original sources and get an independent reading when the stakes warrant it. If a supplement is unavailable, we should say what remains uncertain. Checking a reported calculation is different from rerunning the underlying analysis.</p>
-<p>This is a working method. We don’t yet know how often it catches consequential errors, how often it raises unhelpful objections or whether it changes ratings in a particular direction. We’d like to learn how much extra work it creates for evaluators and whether they find the exchange useful.</p>
-<div class="note"><strong>Confidentiality.</strong> This page publishes the instructions and a fictional exercise. It accepts no evaluation uploads. The instructions require an authorized environment for confidential work. They exclude private text and identities from external searches and keep editorial notes separate from the feedback to the evaluator. The instructions alone cannot enforce these safeguards.</div>
-</section>
+<section id="checks"><div class="label">What we check</div><h2>What might we have missed?</h2>
+<p><strong>Criticisms.</strong> Does a table, footnote or appendix address the concern? Mentioning a limitation is different from resolving it.</p>
+<p><strong>Endorsements.</strong> Does the evidence support the conclusions the evaluator accepts? <button class="tip" aria-expanded="false" aria-controls="examples">Examples</button><span class="tiptext" id="examples" hidden>Could a change in the sample explain the trend? Does the study establish causation or just an association?</span></p>
+<p><strong>Scope.</strong> Was the issue part of the evaluator’s assignment? Reasonable disagreements and suggestions for further work can stand.</p>
+<p><strong>Ratings.</strong> We’ll flag inconsistencies such as a score outside its interval. Identical scores may be intentional. The AI can’t change them.</p>
+<p id="example"><a href="example.html">Worked example: Who finished the course?</a></p></section>
+<section id="limits"><div class="label">Limits and privacy</div><h2>When might the AI get it wrong?</h2>
+<p>It can misread a table, invent a citation or take the authors’ explanation at face value. Please check its suggestions against the paper and tell us where you disagree.</p>
+<details><summary>Why check the evaluation?</summary><p>The Unjournal commissions experts to assess research. Sometimes a footnote answers an important criticism. Sometimes a reviewer accepts a claim that goes beyond the evidence. We’d like to catch both before publication.</p><p>We don’t yet know how often these checks help, how much work they add or whether they push ratings in a particular direction.</p></details>
+<details><summary>How should confidential material be handled?</summary><p>Use only an environment authorized for the submission. Keep private text and identities out of external searches. The skill calls for separate editorial notes and evaluator feedback. Instructions alone can’t enforce confidentiality. This page accepts no uploads.</p></details></section>
 <section id="skill"><div class="label">Public release · v@@version@@</div><h2>Read, use or adapt the skill</h2>
 <p>The file <code>SKILL.md</code> contains the instructions. The ZIP includes the same file and optional interface settings. You can also read the instructions as an editorial checklist. Different models and tools may produce different findings.</p>
 <div class="links"><a class="btn" href="check-evaluation.zip" download>Download the skill</a><a href="SKILL.md">Plain text</a><a href="https://github.com/unjournal/unjournal_gitbook/tree/main/skills/check-evaluation">GitHub source</a></div>
 <details id="instructions"><summary>Read the exact instructions here</summary>
 <pre id="skill-text">@@source@@</pre><button class="plain" id="copy" type="button">Copy instructions</button> <span class="small" role="status" id="copy-status"></span></details>
-<h3>Try it with the fictional example</h3>
-<p>Unzip the folder into your assistant’s skills directory if it supports skills, or paste the instructions into a new session. Provide the <a href="example.txt">fictional assignment</a> and ask the assistant to do the following.</p>
-<blockquote>Use <code>$check-evaluation</code> to compare the report with the paper as reviewed. Prepare a note for the manager and a separate draft for the evaluator. Don’t send anything.</blockquote>
-<p>Does the assistant preserve the valid criticism? Does it notice the later revision and leave the identical ratings alone? A useful check should let the reader trace each answer back to the materials.</p>
+<p>Unzip the folder into your assistant’s skills directory or paste the instructions into a new session. <a href="example.html">Try the fictional exercise</a> before using it with your own material.</p>
 <p class="small"><strong>22 December 2026 · v@@version@@.</strong> First public release, including separate feedback for the evaluator. <a href="https://github.com/unjournal/unjournal_gitbook/commits/main/skills/check-evaluation">See the revision history</a>.</p>
 </section>
 <section id="feedback"><div class="label">Open for feedback</div><h2>Which checks would help you?</h2>
-<p>We’d particularly like to hear from evaluators, authors and editors. Where might these instructions lead to a misleading correction? Which questions would be worth the extra time? What evidence would persuade you that this process improves evaluations?</p>
-<p><strong>Comment on a passage.</strong> Select text on this page and choose <strong>Annotate</strong>. Sign in to Hypothes.is if prompted. Choose the Public group if you want others to see your comment. Open the sidebar to read the discussion.</p>
+<p>Which questions would be worth your time? Where might the AI suggest a misleading correction?</p>
+<p>Select a passage, choose <strong>Annotate</strong> and sign in to Hypothes.is. Choose the Public group to make your comment visible to others.</p>
 <div class="links"><button type="button" data-discuss>Open Hypothes.is</button>
 <a href="https://github.com/unjournal/unjournal_gitbook/issues/new?title=Evaluation%20check%20feedback%20%28v@@version@@%29">Suggest a change on GitHub</a></div>
 <p id="unavailable" role="status" class="note" hidden>Hypothes.is is unavailable in this browser. You can still send feedback by email or GitHub.</p>
-<p>If the sidebar doesn’t load or you prefer to write to us directly, <a href="mailto:contact@unjournal.org?subject=Evaluation%20check%20feedback%20%28v@@version@@%29">email contact@unjournal.org</a>. A specific passage, proposed wording or fictional test case would help us improve the next version.</p>
-<p class="small">Public annotations and GitHub issues are visible to others. Please keep unpublished work, reviewer identities and private correspondence out of public feedback. Hypothes.is provides the annotation tool and loads on this page.</p>
+<p>Prefer to write directly? <a href="mailto:contact@unjournal.org?subject=Evaluation%20check%20feedback%20%28v@@version@@%29">Email contact@unjournal.org</a>.</p>
+<p class="small">Please keep unpublished work, reviewer identities and private correspondence out of public annotations and GitHub issues.</p>
 </section>
 </div></div></main>
 <footer><div class="wrap"><a href="https://www.unjournal.org/">The Unjournal</a><div class="links"><a href="https://globalimpact.gitbook.io/the-unjournal-project-and-communication-space/policies-projects-evaluation-workflow/evaluation/guidelines-for-evaluators">Evaluator guidelines</a><a href="https://globalimpact.gitbook.io/the-unjournal-project-and-communication-space/policies-projects-evaluation-workflow/evaluation/guidelines-for-evaluators/ai-llm-policy">AI policy</a><a href="#main">Back to top</a></div></div></footer>
@@ -169,8 +142,24 @@ for (const button of document.querySelectorAll('[data-discuss]')) {
     }, 200);
   });
 }
+const tips = document.querySelectorAll('.tip');
+function toggleTip(btn, open) {
+  const panel=document.getElementById(btn.getAttribute('aria-controls'));
+  btn.setAttribute('aria-expanded',String(open));
+  panel.hidden=!open;
+  if(open) {
+    const r=btn.getBoundingClientRect();
+    panel.style.left=Math.max(10,Math.min(r.left,innerWidth-panel.offsetWidth-36))+'px';
+    panel.style.top=(scrollY+r.bottom+5)+'px';
+  }
+}
+function dismiss() { tips.forEach(t=>toggleTip(t,false)); }
+tips.forEach(t=>t.addEventListener('click',()=>{const open=t.getAttribute('aria-expanded')==='false'; dismiss();toggleTip(t,open);}));
+document.addEventListener('click',e=>{if(!e.target.closest('.tip'))dismiss()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')dismiss()});
+window.addEventListener('resize',dismiss);
 const copy = document.getElementById('copy');
-copy.addEventListener('click', async () => {
+copy?.addEventListener('click', async () => {
   const status = document.getElementById('copy-status');
   try {
     await navigator.clipboard.writeText(document.getElementById('skill-text').textContent);
@@ -187,7 +176,7 @@ function highlight() {
   }
 }
 function reveal() {
-  if (location.hash === '#instructions') document.getElementById('instructions').open = true;
+  if (location.hash === '#instructions') document.querySelector('#instructions')?.setAttribute('open','');
 }
 window.addEventListener('hashchange',reveal);
 window.addEventListener('scroll', highlight,{passive:true});

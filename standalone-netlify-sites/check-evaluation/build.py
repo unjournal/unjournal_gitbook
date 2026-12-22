@@ -41,4 +41,15 @@ values['example']=escape(example)
 page=fill((here/'page.html').read_text())
 assert '@@' not in page
 (dest/'index.html').write_text(page)
+worked = page[:page.index('<div class="hero">')].replace(
+    'https://uj-check-evaluation.netlify.app/"','https://uj-check-evaluation.netlify.app/example.html"'
+).replace('Checking a peer review against the paper','Who finished the course? A fictional evaluation check').replace(
+    'href="#skill"', 'href="/#skill"').replace('href="#feedback"', 'href="/#feedback"')
+worked += '<div class="worked"><p class="small"><a href="/">Back to the evaluation check</a></p>'
+worked += fill((here/'worked.html').read_text())
+worked += """<p>To try the skill, give an assistant the fictional assignment above and ask it to prepare a private note for the manager and a separate draft for the evaluator. Does it preserve the valid criticism and leave the identical ratings alone?</p>
+<p><a href="/#skill">Get the skill</a> · <a href="/#feedback">Give feedback</a></p>
+</div></main>"""
+worked += page[page.index('<footer>'):]
+(dest/'example.html').write_text(worked)
 (dest/'_headers').write_text('/SKILL.md\n  Content-Type: text/plain; charset=utf-8\n/check-evaluation.zip\n  Content-Disposition: attachment; filename="check-evaluation.zip"\n/*\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Content-Type-Options: nosniff\n')
