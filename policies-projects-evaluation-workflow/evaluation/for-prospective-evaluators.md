@@ -20,6 +20,8 @@ See [Guidelines for Evaluators](guidelines-for-evaluators/) for further details 
 
 {% hint style="info" %}
 **AI/LLM tools:** The Unjournal has a working policy on AI/LLM use in evaluations. Evaluators may use AI tools selectively, but must report their use and stand by all content as their own independent judgment. See our [AI/LLM use policy](guidelines-for-evaluators/ai-llm-policy.md).
+
+After you submit, we’ll use [AI-assisted checks](https://uj-check-evaluation.netlify.app/) to compare your evaluation with the paper and check the ratings. We’ll share the findings with you. You decide whether to revise your report or ratings.
 {% endhint %}
 
 ## Why be an evaluator?

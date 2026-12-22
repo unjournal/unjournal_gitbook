@@ -20,7 +20,9 @@ Please see [for-prospective-evaluators.md](../for-prospective-evaluators.md "men
 4. Answer a short questionnaire about your background and our processes.
 
 {% hint style="info" %}
-**AI/LLM tools:** See our [AI/LLM use policy](ai-llm-policy.md) for guidance on how you may — and may not — use AI tools in your evaluation, what transparency we require, and the AI-generated checks we will share with you after submission.
+**Using AI in your evaluation.** Please see our [AI/LLM use policy](ai-llm-policy.md) for guidance on what you can use and what to disclose.
+
+**After you submit.** We’ll run [AI-assisted checks of your evaluation against the paper](https://uj-check-evaluation.netlify.app/) and review your ratings for possible inconsistencies. Your evaluation manager will share the findings with you. You can point out a mistake in the check, clarify your reasoning, revise your report or ratings, or leave them unchanged. If you make changes, please let us know what you changed. We welcome [feedback on the checks](https://uj-check-evaluation.netlify.app/#feedback).
 {% endhint %}
 
 ## Writing the evaluation (aka 'the review')

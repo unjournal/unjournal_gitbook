@@ -26,12 +26,11 @@ At the same time, we are mindful of other concerns, including:
 
 _Before the evaluations:_ We will recommend facilitate the use of consistency and 'bug-checking' tools, such as RegCheck (a preregistration checker); we aim to assess the available tools, including those listed [here](https://daaronr.github.io/unjournal_tools_interfaces/evaluation_form/tools.html).
 
-_After evaluators have submitted their initial evaluations_, we aim to provide (and later share publicly):
+_After you submit your initial evaluation_, we’ll use [AI-assisted checks of the evaluation against the paper](https://uj-check-evaluation.netlify.app/). We’ll look for passages that bear on your criticisms and endorsements, important points that may have been missed, and possible inconsistencies in the ratings. You can [read the instructions and try a fictional example](https://uj-check-evaluation.netlify.app/#example).
 
-1. State of the art (flagship model, bespoke agent-based tools, etc.) AI evaluations of the paper
-2. AI consistency checks of the human evaluation against the paper
+Your evaluation manager will review the findings and share them with you for consideration. Please check any suggestions against the evidence. You may disagree with the check, clarify your reasoning, revise your evaluation or ratings, or leave them unchanged. If you make changes, please note them. We’d welcome [feedback on the method](https://uj-check-evaluation.netlify.app/#feedback), including examples of checks that might be misleading.
 
-Evaluators are advised adjust their evaluations (and perhaps adjust their ratings) if they are confident the LLM has identified an important misunderstanding or omissionin their evaluation, and to note any such adjustments. If resources and bandwidth allows, they will also be encouraged to provide feedback on these AI evaluations, which will serve as a valuable benchmarking output in itself.&#x20;
+We also aim to provide AI-generated evaluations of the paper itself. In time, we hope to share both those evaluations and the consistency checks publicly, subject to confidentiality and evaluator anonymity. Feedback on the AI evaluations will help us assess how well the tools perform.
 
 _Consider_:&#x20;
 

@@ -22,7 +22,7 @@ _**Compensation:** Evaluation managers are compensated a minimum of $300 per pro
 2. Inform and engage with the paper's _authors_, asking them for updates and requests for feedbac&#x6B;_._ The process varies depending on whether the work is part of our [direct-evaluation-track.md](../../policies-projects-evaluation-workflow/considering-projects/direct-evaluation-track.md "mention") or whether we require authors' permission. &#x20;
 3. Find potential evaluators with relevant expertise, contact them. We generally seek two evaluators per paper.
 4. Suggest research-specific issues for evaluators to consider. Guide evaluators on our process.
-5. Read the evaluations as they come in, suggest additions or clarifications if necessary.
+5. Read each evaluation as it comes in. Run the [AI-assisted checks against the paper and the ratings rubric](https://uj-check-evaluation.netlify.app/). Verify the findings against the version reviewed, then share them privately with the evaluator for consideration. Ask for clarification where useful. The evaluator decides whether to revise the report or ratings. Keep your editorial notes and information about other evaluators separate.
 6. Rate the evaluations for awards and bonus incentives.
 7. Share the evaluations with the authors, requesting their response.&#x20;
 8. Optionally, provide a brief "evaluation manager's report" (synthesis, discussion, implications, process) to accompany the evaluation package. &#x20;
