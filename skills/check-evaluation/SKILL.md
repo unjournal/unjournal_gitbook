@@ -1,13 +1,13 @@
 ---
 name: check-evaluation
-description: Check a submitted peer review or Unjournal evaluation against the reviewed paper, supplements, agreed scope and optional ratings. Use during editorial intake, when asked what an evaluator missed or misread, or before drafting clarification questions. For an existing evaluation only.
+description: Check a written peer review or Unjournal evaluation against the paper, supplements and agreed scope. Check any ratings too. Use this when evaluation managers receive a report or when asked what an evaluator may have missed or misread.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Check an evaluation against the paper
 
-Give the evaluation manager a private, evidence-based account of what stands up, what needs clarification and what could change the interpretation. A check can conclude that no follow-up is warranted. Preserve the evaluation, summary, numerical ratings and intervals exactly.
+Identify anything the evaluator may have overlooked or misunderstood. The evaluation manager reviews the findings first and can edit the feedback before sharing it with the evaluator. The evaluator decides whether to revise the report or ratings.
 
 ## Establish scope and sources
 
