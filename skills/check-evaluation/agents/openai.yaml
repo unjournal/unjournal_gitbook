@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check an evaluation against the paper"
+  short_description: "Verify a submitted review, its scope and its ratings"
+  default_prompt: "Use $check-evaluation to compare this submitted evaluation and its ratings with the paper and supporting materials."

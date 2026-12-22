@@ -1,0 +1,25 @@
+Fictional exercise for check-evaluation
+
+Assignment
+Check what the study can tell us about course completion. A review of the costs is optional.
+
+Paper as reviewed, p. 1
+@@reported@@ of all enrolled learners completed the course.
+
+Table 1, p. 4
+@@invited@@ enrolled learners received a survey. @@replies@@ replied. Of those who replied, @@completed@@ said they completed the course. There are no administrative records of completion.
+
+Appendix A, p. 9
+We could not contact the remaining @@missing@@ learners. We have no data on why they did not reply.
+
+Evaluation, paragraph 1
+The authors never report how many learners answered the survey. Their headline completion rate looks too confident. Learners who finished may have been more likely to reply.
+
+Evaluation, paragraph 2
+We can’t tell from this study whether the course caused more people to finish than would have finished without it.
+
+Rating form
+Enter a percentile between 0 and 100 and an optional interval containing your estimate. Methods 65 [55, 75]. Clarity 65 [55, 75].
+
+Revision posted after the evaluation
+The abstract now refers to learners who answered the survey.
