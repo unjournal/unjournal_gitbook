@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T20:27:29.435823+00:00",
+  "checked_at": "2026-12-23T20:36:54.274431+00:00",
   "report_edition": "2026-12-23",
   "report_url": "https://uj-animal-futures-update.netlify.app/report.html",
   "published": [
@@ -8,13 +8,13 @@
       "account": "unjournal.bsky.social",
       "url": "https://bsky.app/profile/unjournal.bsky.social/post/3n5eflcvz4223",
       "verified": "Visible on profile with report preview, three hashtags and resolved Metaculus and Sentient Futures mentions."
-    }
-  ],
-  "remaining": [
+    },
     {
       "platform": "X",
-      "account": "GivingTools",
-      "status": "Approved wording, not yet posted. Personal browser access pending."
+      "account": "daaronr",
+      "url": "https://x.com/daaronr/status/2135836976062304734",
+      "verified": "X confirmed the post was sent; visible on David Reinstein’s profile with three hashtags, linked Metaculus mention, and report URL."
     }
-  ]
+  ],
+  "remaining": []
 }
