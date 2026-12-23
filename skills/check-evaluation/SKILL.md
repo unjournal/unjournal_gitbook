@@ -2,12 +2,12 @@
 name: check-evaluation
 description: Check a written peer review or Unjournal evaluation against the paper, supplements and agreed scope. Check any ratings too. Use this when evaluation managers receive a report or when asked what an evaluator may have missed or misread.
 metadata:
-  version: "0.1.5"
+  version: "0.1.6"
 ---
 
 # Check an evaluation against the paper
 
-Offer practical suggestions about anything the evaluator may have overlooked, misunderstood or expressed unclearly. Avoid assigning blame or grading the evaluation. The evaluation manager reviews the findings first and can edit the feedback before sharing it with the evaluator. The evaluator decides whether to revise the report or ratings.
+Offer practical suggestions about anything the evaluator may have overlooked, misunderstood or expressed unclearly. Avoid assigning blame or grading the evaluation. The evaluation manager reviews the findings first and can edit the feedback before sharing it with the evaluator. Before The Unjournal shares the evaluation with the authors, the evaluator decides whether to revise the report or ratings. After the authors respond, the evaluator has another chance to revise before publication.
 
 ## Establish scope and sources
 
@@ -33,6 +33,6 @@ Highlight any later revision that substantially addresses a criticism. Suggest t
 
 Prepare a separate, short draft for the manager to review and share with the evaluator after submission. Label the checks as AI-assisted. If a later revision substantially addresses a criticism, lead with that update even if the original criticism was sound. Identify both versions, cite the new passage and explain what remains unresolved. Identify the passages and evidence the evaluator can check, including uncertainties. Distinguish an apparent factual discrepancy from a request for explanation or a suggestion. If there is no material issue, say so and note the scope checked. Exclude private editorial deliberations and all information about other evaluators.
 
-Offer a few specific, neutral questions only where the answer could matter. Invite the evaluator to correct the check, explain a judgment, revise their report or ratings as they see fit, or leave them unchanged. Do not suggest a target score. Ask them to identify any changes they choose to make.
+Offer a few specific, neutral questions only where the answer could matter. Tell the evaluator they can revise their report or ratings before the authors see the evaluation. They can also flag any errors in the check or clarify a judgment. Explain that they’ll have another chance to revise after the authors respond, especially if they agree the response points out an oversight. A new evaluation is unnecessary. Do not suggest a target score. Ask them to identify any changes they choose to make.
 
 Keep the draft and all AI-assisted analysis clearly separate from the submitted material. Leave sending, approval, changes to ratings and publication to separately authorized steps. If sharing the method for transparency, use generic instructions or synthetic examples and exclude case files, identifiers, private correspondence and links to restricted materials.
