@@ -1,0 +1,41 @@
+{
+  "checked_at": "2026-12-23T19:41:53.502208+00:00",
+  "source_commit": "e73b34c20a6cef66933475ffe0f9dac63ebe1625",
+  "deploy_id": "6b2c23f7fa72c95d1f3d4dd9",
+  "site_id": "be7830b5-b011-4d32-8437-4c21d4275b8f",
+  "production": {
+    "/": {
+      "status": "200 text/html; charset=UTF-8",
+      "match": "Text and links after pretty URL normalization",
+      "sha256": "fa9dc93140d9572e6a741578fea7a2093b4e9f039d3ccfbd2ddffa42a34941a0"
+    },
+    "/report.html": {
+      "status": "200 text/html; charset=UTF-8",
+      "match": "Text and links after pretty URL normalization",
+      "sha256": "fd408e3e37477c96d8631b90c5e46ff0c290656563b11f92ee1a73ab92b568c7"
+    },
+    "/report.md": {
+      "status": "200 text/markdown; charset=UTF-8",
+      "match": "Exact bytes",
+      "sha256": "464135ecc741d3c991eae140688f02d2fbcd083d64af95ca91328eff349939e8"
+    },
+    "/data.json": {
+      "status": "200 application/json",
+      "match": "Exact bytes",
+      "sha256": "da8dda07bf94a35e7b9f4e831e6f15a2353f5994c4024a34faf6719e8220847f"
+    },
+    "/feed.xml": {
+      "status": "200 application/xml",
+      "match": "Exact bytes",
+      "sha256": "da0be888979ade2cbb5fbfeeacd2200a4e104d0cf30d28f66a2f199faa0f224d"
+    },
+    "/__engagement/summary": {
+      "status": "200 application/json",
+      "match": {
+        "site": "animal_futures_update",
+        "validation": false
+      },
+      "sha256": "74dbf9f753067f46b03c5defb1c80e507e00d6bae71bf15173ce1414db547057"
+    }
+  }
+}
