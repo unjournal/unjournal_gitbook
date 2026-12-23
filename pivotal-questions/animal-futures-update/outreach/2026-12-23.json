@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T20:36:54.274431+00:00",
+  "checked_at": "2026-12-23T20:46:50.426493+00:00",
   "report_edition": "2026-12-23",
   "report_url": "https://uj-animal-futures-update.netlify.app/report.html",
   "published": [
@@ -14,7 +14,30 @@
       "account": "daaronr",
       "url": "https://x.com/daaronr/status/2135836976062304734",
       "verified": "X confirmed the post was sent; visible on David Reinstein’s profile with three hashtags, linked Metaculus mention, and report URL."
+    },
+    {
+      "platform": "EA Forum",
+      "account": "The Unjournal (bot)",
+      "url": "https://forum.effectivealtruism.org/posts/GPXSCvWMxpo5jiWKi/animal-futures-forecasting-tournament?commentId=kNxzGAzQk3zmA4h4g",
+      "verified": "Visible under the original announcement with the approved longer update and clickable report link."
+    },
+    {
+      "platform": "Metaculus",
+      "url": "https://www.metaculus.com/notebooks/43978/forecasting-the-future-of-animals-3400-in-prizes/#comment-1558898",
+      "verified": "Visible under the original tournament notebook with the approved longer update and clickable report link."
+    },
+    {
+      "platform": "Facebook",
+      "account": "The Unjournal",
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02zrHDkFCsbUCXa9sUXsmQSumcsJP3fhtdv5UWjxY9Fsbtw26HvzwTG4u17chmUzHrl&id=61559861164971",
+      "verified": "dlvr.it confirmed delivery; checked the public Facebook page, expanded the post, and followed the shortened report link to the live report."
     }
   ],
-  "remaining": []
+  "remaining": [
+    {
+      "platform": "LinkedIn",
+      "account": "The Unjournal company page",
+      "status": "Approved wording pending. Direct LinkedIn access requires a CAPTCHA; existing dlvr.it company connection needs reconnecting."
+    }
+  ]
 }
