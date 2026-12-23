@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T20:46:50.426493+00:00",
+  "checked_at": "2026-12-23T20:56:55.217091+00:00",
   "report_edition": "2026-12-23",
   "report_url": "https://uj-animal-futures-update.netlify.app/report.html",
   "published": [
@@ -31,13 +31,13 @@
       "account": "The Unjournal",
       "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02zrHDkFCsbUCXa9sUXsmQSumcsJP3fhtdv5UWjxY9Fsbtw26HvzwTG4u17chmUzHrl&id=61559861164971",
       "verified": "dlvr.it confirmed delivery; checked the public Facebook page, expanded the post, and followed the shortened report link to the live report."
-    }
-  ],
-  "remaining": [
+    },
     {
       "platform": "LinkedIn",
       "account": "The Unjournal company page",
-      "status": "Approved wording pending. Direct LinkedIn access requires a CAPTCHA; existing dlvr.it company connection needs reconnecting."
+      "url": "https://www.linkedin.com/company/unjournal/posts/",
+      "verified": "LinkedIn showed Post successful; the approved update appeared first in the company page published posts with the report preview and all four hashtags."
     }
-  ]
+  ],
+  "remaining": []
 }
