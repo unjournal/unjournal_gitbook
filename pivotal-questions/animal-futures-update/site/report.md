@@ -1,8 +1,8 @@
 # Animal Futures | Save Our Bacon dropped from the Farm Bill
 
-*December 23, 2026 · AI prepared this preliminary update at David Reinstein’s direction. Metaculus participants made the forecasts.*
+*December 23, 2026 · AI prepared this preliminary update at David Reinstein’s direction. He read the report and suggested edits, which are reflected here. Metaculus participants made the forecasts.*
 
-The Save Our Bacon question has drawn the most forecasting accounts of any question in Animal Futures (97 as of December 23). The community estimate has been around 20% or below since July 10 and is now [2%](https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/) for passage before July 2027.
+The Save Our Bacon question drew the most forecasting accounts of any question in Animal Futures (97 as of December 23). The community estimate has been around 20% or below since July 10 and is now [2%](https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/) for passage before July 2027.
 
 On December 18 the US Congress [passed the Farm Bill](https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6701-8.htm) without the Save Our Bacon provision. The [proposed legislation](https://www.govinfo.gov/content/pkg/BILLS-119hr4673ih/xhtml/BILLS-119hr4673ih.html) would restrict states’ power to set production standards for livestock raised elsewhere, threatening protections such as California’s [Proposition 12](https://www.cdfa.ca.gov/AHFSS/pdfs/prop_12_faq.pdf#page=3) (including restrictions on the sale of pork from confined breeding pigs). [Animal welfare advocates welcomed the news](https://humaneaction.org/press-release/2026/12/congress-passes-farm-bill-without-controversial-save-our-bacon-act-preserving).
 
@@ -18,16 +18,18 @@ The low forecast was public months before the final bill passed. Would it have c
 
 ## Shrimp welfare
 
-Forecasters expect [7.68 billion shrimp per year](https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/) to be covered by agreements by July 2027. [SWP reports](https://www.shrimpwelfareproject.org/shrimpact) 6.4 billion in projected coverage and about 4.1 billion under commissioned equipment. Would a grant help more animals by speedier installation or new agreements? We would compare verified use and the additional shrimp stunned per dollar.
+Forecasters expect [7.68 billion shrimp per year](https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/) to be covered by agreements by July 2027. [SWP reports](https://www.shrimpwelfareproject.org/shrimpact) 6.4 billion in projected coverage and about 4.1 billion under commissioned equipment. If a funder were considering additional support for the Shrimp Welfare Project, would a grant to get committed stunning equipment installed and used sooner help more shrimp than funding new producer agreements? We’d want evidence on actual equipment use and the additional shrimp stunned per dollar.
 
-The [retailer question](https://www.metaculus.com/questions/43273/of-europes-top-20-grocers-with-shrimp-welfare-policies-by-jul-27/) now explicitly counts a commitment by a European banner of one of the listed parent companies. This makes the forecast easier to resolve, but a buyer needs to check the volume and actual implementation of the policy. See the [discussion](https://www.metaculus.com/questions/43273/of-europes-top-20-grocers-with-shrimp-welfare-policies-by-jul-27/#comment-1525162).
+Metaculus also clarified its question about European retailers’ shrimp welfare commitments. ([1](https://uj-animal-futures-update.netlify.app/report.html#retailer-note)).
 
 ## How is the tournament going?
 
-Participation continues to grow (median 71 forecasting accounts per question, up from 67). There are 20 additional comments, including 18 self-described bot rationales. One of 21 questions has an official outcome. The [cage-free law question](https://uj-animal-futures-update.netlify.app/#egg-law-status) closed on December 18 without a result, and its calendar needs clarification.
+Participation continues to grow (median 71 forecasting accounts per question, up from 67 on December 16). Since December 16, Metaculus recorded 20 more question comments, including 18 self-described bot rationales. One of 21 questions has an official outcome. The [cage-free law question](https://uj-animal-futures-update.netlify.app/#egg-law-status) closed on December 18 without a result, and its calendar needs clarification.
 
 **Which forecast would change a decision you face?** Tell us what you’re choosing between, by when, and what estimate would make you switch. We’d also like to hear if a forecast has already changed your plans.
 
 Use Hypothes.is on the [short report](https://uj-animal-futures-update.netlify.app/report.html#feedback) or [dashboard](https://uj-animal-futures-update.netlify.app/#feedback) to annotate a passage or leave a public Page Note.
+
+*1. A commitment by a listed retailer’s European store brand can count towards its parent company’s tally. For details, see the [discussion on the dashboard](https://uj-animal-futures-update.netlify.app/#retailer-rule).*
 
 [Full dashboard](https://uj-animal-futures-update.netlify.app/) · [Suggestions for organizers](https://uj-animal-futures-update.netlify.app/#suggestions) · [RSS updates](https://uj-animal-futures-update.netlify.app/feed.xml)

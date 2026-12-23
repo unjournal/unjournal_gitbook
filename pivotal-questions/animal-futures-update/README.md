@@ -82,3 +82,5 @@ New edition includes the legislative forecast context (the enrolled Farm Bill la
 ### December 23 context revision
 
 Added Save Our Bacon background, the earlier forecast trajectory (selected displayed dates from the Metaculus ALL timeline), and a decision-use question about advocacy. The question remains open. Updated the December 23 feed entry in place; the regular check cadence and all other forecasts remain dated December 23. See the context_sources.save_our_bacon_history record in snapshot.json and site/data.json.
+
+The December 23 report feedback pass clarified the proposed shrimp grant comparison, shortened the retailer discussion to a footnote linking to the dashboard, corrected the participation and comment comparison dates, and recorded David’s reading and edits. See the public Hypothes.is threads.
