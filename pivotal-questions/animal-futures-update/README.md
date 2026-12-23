@@ -78,3 +78,7 @@ The public Metaculus posts endpoint with `?tournaments=33016&limit=100` returned
 ## December 23 refresh and feedback signposting
 
 New edition includes the legislative forecast context (the enrolled Farm Bill lacks the pork production preemption provision), the clarified Europe-based retailer banner rule, and closure of the egg-law forecast with the resolution-date mismatch still pending. See `checks/2026-12-23.json`; independent review confirmed counts, the new rule and the primary sources. The October USDA circular remains accessible and unchanged. The leading feedback callouts now sit above the headline on both HTML pages, with a header link and invitations at the suggestions/decision prompts. Preserve these when updating.
+
+### December 23 context revision
+
+Added Save Our Bacon background, the earlier forecast trajectory (selected displayed dates from the Metaculus ALL timeline), and a decision-use question about advocacy. The question remains open. Updated the December 23 feed entry in place; the regular check cadence and all other forecasts remain dated December 23. See the context_sources.save_our_bacon_history record in snapshot.json and site/data.json.

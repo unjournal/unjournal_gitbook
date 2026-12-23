@@ -850,6 +850,37 @@
       "url": "https://www.wildanimalinitiative.org/careers/executive-director",
       "checked_at": "2026-12-23",
       "note": "Annual budget roughly $5.5m, not Form 990 contributions or room for more funding."
+    },
+    "save_our_bacon_history": {
+      "url": "https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/",
+      "checked_at": "2026-12-23",
+      "forecasters": 97,
+      "points": [
+        {
+          "date": "2026-07-10",
+          "probability_percent": 19
+        },
+        {
+          "date": "2026-09-01",
+          "probability_percent": 5
+        },
+        {
+          "date": "2026-11-30",
+          "probability_percent": 3
+        },
+        {
+          "date": "2026-12-23",
+          "probability_percent": 2
+        }
+      ],
+      "note": "Selected rounded values from the rendered ALL timeline and date hover labels, plus the December 23 displayed estimate. Approximate visual assessment of the intervening timeline, not complete machine-readable history. The count is cumulative forecasting accounts as of the check, including any bots.",
+      "related_sources": {
+        "introduced_bill": "https://www.govinfo.gov/content/pkg/BILLS-119hr4673ih/xhtml/BILLS-119hr4673ih.html",
+        "california_prop12_faq": "https://www.cdfa.ca.gov/AHFSS/pdfs/prop_12_faq.pdf#page=3",
+        "senate_passage": "https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6701-8.htm",
+        "advocacy_reaction": "https://humaneaction.org/press-release/2026/12/congress-passes-farm-bill-without-controversial-save-our-bacon-act-preserving",
+        "discussion": "https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/#comment-965975"
+      }
     }
   }
 }
