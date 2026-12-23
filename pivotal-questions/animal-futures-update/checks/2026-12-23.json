@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-12-23",
+  "previous_public_edition": "2026-12-16",
+  "public_update_warranted": true,
+  "source": "https://www.metaculus.com/tournament/33016/",
+  "question_count": 21,
+  "status_counts": {
+    "open": 18,
+    "closed_unresolved": 2,
+    "resolved": 1
+  },
+  "participation": {
+    "added_account_question_pairs": 66,
+    "cumulative_forecasts": 19919,
+    "new_comments": 20,
+    "new_bot_labeled_rationales": 18
+  },
+  "leaderboard": {
+    "checked_at": "2026-12-23",
+    "ranked_non_bot_accounts": 60,
+    "bot_marked_accounts": 16,
+    "aggregate_rows": 2,
+    "note": "60 numbered ranks, 16 unranked account rows and 2 aggregate rows. Bot labels identified at the previous review. No inference about distinct human participation."
+  },
+  "annotations": {
+    "dashboard_public_annotations": 3,
+    "report_public_annotations": 0,
+    "note": "Public annotations unchanged on both pages and report alias."
+  },
+  "decision_use": "Plant Based Cities cites a possible benchmark; no new documented changed decision in bounded search. The retailer discussion produced an explicit change in the resolution criteria.",
+  "checks": [
+    "All tournament cards checked; opened all questions with changed comments, the two closed questions and announcement; public post metadata and criteria reviewed.",
+    "Primary sources: enrolled Farm Bill H.R. 11270, SWP, Innovate Animal Ag, GFI, WAI job listing; October USDA circular checksum unchanged.",
+    "Separate reviewer validated counts, SWP capacity, bill text, dates and retailer rule.",
+    "Desktop and 390px narrow viewport previews, scrolling question table, header feedback prompts and page note instructions checked."
+  ],
+  "next_check_due": "2027-01-02"
+}

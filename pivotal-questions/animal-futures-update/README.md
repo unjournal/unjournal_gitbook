@@ -19,7 +19,7 @@ Deploy: `netlify deploy --prod --dir=site --site be7830b5-b011-4d32-8437-4c21d42
 5. Check links and HTML, preview both pages locally at desktop and mobile widths, deploy the site with its explicit ID, then read back the production URL and both pages. Distinguish local, deployed, and live verification in the update to David.
 6. Tell David what changed and what did not, with the current public links. Inform the specified collaborators through the agreed channel once recipients and method are supplied; until then, the public RSS feed is the opt-in notification route.
 
-The desired cadence is every ten days from September 23, 2026. The December 16 requested refresh is complete. The next scheduled check remains December 23. Continue through the July 1, 2027 tournament close, then do a post-tournament results report rather than quietly stopping.
+The desired cadence is every ten days from September 23, 2026. The December 23 scheduled check is complete. The next scheduled check is January 2, 2027. Continue through the July 1, 2027 tournament close, then do a post-tournament results report rather than quietly stopping.
 
 ## Copy and discussion
 
@@ -74,3 +74,7 @@ The dashboard, report, snapshot, and RSS remain together as the dated December 3
 The December 16 edition adds a shrimp grant comparison, a same-day participation comparison, and a check of the proposed Mexico result. See `checks/2026-12-16.json` and `snapshots/2026-12-03.json`. For later editions update `site/data.json` with the other public files. Keep this public extract limited to question-level data and sources, without user records or operational notes. The current and previous estimates and the comparator observations allow the published comparisons to be checked.
 
 The public Metaculus posts endpoint with `?tournaments=33016&limit=100` returned account, comment and cumulative forecast counts. It omitted the aggregate forecasts. Check the rendered cards separately. When refreshing comparisons check pagination, exclude announcements, and retain the grouped-post sensitivity calculation. The USDA circular link can roll forward. Check the edition and weight bases before citing the tables. No change to the December 23 check date.
+
+## December 23 refresh and feedback signposting
+
+New edition includes the legislative forecast context (the enrolled Farm Bill lacks the pork production preemption provision), the clarified Europe-based retailer banner rule, and closure of the egg-law forecast with the resolution-date mismatch still pending. See `checks/2026-12-23.json`; independent review confirmed counts, the new rule and the primary sources. The October USDA circular remains accessible and unchanged. The leading feedback callouts now sit above the headline on both HTML pages, with a header link and invitations at the suggestions/decision prompts. Preserve these when updating.

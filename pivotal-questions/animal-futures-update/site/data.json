@@ -1,59 +1,63 @@
 {
-  "checked_at": "2026-12-16",
+  "checked_at": "2026-12-23",
   "source": "https://www.metaculus.com/tournament/33016/",
   "tournament_closes": "2027-07-01",
-  "note": "Tournament cards for estimates, accounts and comments. Same-day Metaculus public post data for statuses, activity and comparison tournaments. Counts include bots and repeat submissions. Individual pages may display different precision.",
+  "note": "Tournament cards for estimates and account/comment counts, public post data for statuses and cumulative submissions. Comparator tournament observations dated December 16. Counts include bots and repeat submissions.",
   "questions": [
     {
       "id": 45422,
       "wave": 2,
-      "forecasters": 46,
-      "comments": 0,
+      "forecasters": 50,
+      "comments": 1,
       "forecast": "$6.85 billion",
       "title": "2026 global retail sales of plant-based meat and seafood",
       "url": "https://www.metaculus.com/questions/45422/what-will-be-the-total-retail-sales-of-plant-based-meat-and-seafood-in-2026/",
       "status": "open",
-      "forecasts_count": 751
+      "forecasts_count": 953
     },
     {
       "id": 45421,
       "wave": 2,
-      "forecasters": 48,
+      "forecasters": 51,
       "comments": 3,
       "forecast": "10%",
       "title": "One additional US cage-free egg law before July 2027",
       "url": "https://www.metaculus.com/questions/45421/will-one-more-us-state-enact-a-cage-free-egg-requirement-before-july-2027/",
-      "status": "open",
-      "forecasts_count": 1156
+      "status": "closed",
+      "forecasts_count": 1278,
+      "closed_at": "2026-12-18",
+      "displayed_scheduled_resolution": "2026-12-31",
+      "criteria_deadline": "2027-07-01",
+      "resolution_check": "Closed, unresolved; scheduled resolution precedes the event cutoff. Earlier moderator comment allows early forecasting closure; confirm when outcome is to be scored."
     },
     {
       "id": 43277,
       "wave": 2,
-      "forecasters": 42,
-      "comments": 0,
-      "forecast": "13.5%",
+      "forecasters": 45,
+      "comments": 1,
+      "forecast": "13.1%",
       "title": "Eligible cage-free pledges reported fulfilled, Chicken Watch",
       "url": "https://www.metaculus.com/questions/43277/what-of-companies-will-fulfill-their-cage-free-commitments-by-2027/",
       "status": "open",
-      "forecasts_count": 608
+      "forecasts_count": 712
     },
     {
       "id": 45706,
       "wave": 2,
-      "forecasters": 41,
-      "comments": 0,
-      "forecast": "7.95 billion shrimp",
+      "forecasters": 44,
+      "comments": 1,
+      "forecast": "7.68 billion shrimp",
       "title": "SWP’s projected annual shrimp coverage under signed agreements, July 2027",
       "url": "https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/",
       "status": "open",
-      "forecasts_count": 582
+      "forecasts_count": 659
     },
     {
       "id": 43278,
       "wave": 2,
       "forecasters": 32,
       "comments": 0,
-      "forecast": "4.64%",
+      "forecast": "4.59%",
       "title": "Eligible broiler pledges reported fulfilled, Chicken Watch",
       "url": "https://www.metaculus.com/questions/43278/what-of-companies-will-fulfill-their-broiler-commitments-by-2027/",
       "status": "closed",
@@ -66,46 +70,47 @@
     {
       "id": 43280,
       "wave": 1,
-      "forecasters": 76,
-      "comments": 1,
-      "forecast": "2.35%",
+      "forecasters": 81,
+      "comments": 2,
+      "forecast": "2.26%",
       "title": "US hen flock sexed in ovo in Q1 2027",
       "url": "https://www.metaculus.com/questions/43280/what-of-the-us-hen-flock-will-be-in-ovo-sexed-in-2027/",
       "status": "open",
-      "forecasts_count": 904
+      "forecasts_count": 1032
     },
     {
       "id": 43329,
       "wave": 1,
-      "forecasters": 71,
-      "comments": 4,
-      "forecast": "0: 22%; 1: 31%; 2: 24%; 3: 15%; 4+: 8%",
+      "forecasters": 74,
+      "comments": 5,
+      "forecast": "0: 20.3%; 1: 31.1%; 2: 25.3%; 3: 15.2%; 4+: 8.1%",
       "title": "Additional US state cultivated-meat bans before July 2027",
       "url": "https://www.metaculus.com/questions/43329/how-many-more-us-states-will-ban-cultivated-meat-before-july-2027/",
       "status": "open",
-      "forecasts_count": 945
+      "forecasts_count": 1084
     },
     {
       "id": 43273,
       "wave": 1,
-      "forecasters": 65,
-      "comments": 0,
-      "forecast": "10.6 retailers",
+      "forecasters": 68,
+      "comments": 3,
+      "forecast": "11.3 retailers",
       "title": "Top 20 European grocers with shrimp welfare commitments",
       "url": "https://www.metaculus.com/questions/43273/of-europes-top-20-grocers-with-shrimp-welfare-policies-by-jul-27/",
       "status": "open",
-      "forecasts_count": 861
+      "forecasts_count": 942,
+      "resolution_check": "Fine print explicitly counts a Europe-based retail banner of a listed company. Commitment need not cover all subsidiaries or be implemented."
     },
     {
       "id": 43498,
       "wave": 1,
-      "forecasters": 71,
-      "comments": 0,
-      "forecast": "mode: 3 labs (23.2%); 2 labs (22.3%)",
+      "forecasters": 74,
+      "comments": 1,
+      "forecast": "mode: 2 labs (22.3%); 3 labs (22.2%)",
       "title": "AI labs naming animal welfare in model training instructions at end-2034",
       "url": "https://www.metaculus.com/questions/43498/of-top-labs-with-animal-welfare-in-ai-guidelines-in-2034/",
       "status": "open",
-      "forecasts_count": 812
+      "forecasts_count": 918
     },
     {
       "id": 43492,
@@ -121,124 +126,124 @@
     {
       "id": 43169,
       "wave": 1,
-      "forecasters": 69,
-      "comments": 1,
-      "forecast": "$4.25 million",
+      "forecasters": 72,
+      "comments": 2,
+      "forecast": "$4.72 million",
       "title": "Wild Animal Initiative contributions and grants in 2026",
       "url": "https://www.metaculus.com/questions/43169/how-much-funding-will-wild-animal-initiative-receive-in-2026/",
       "status": "open",
-      "forecasts_count": 852
+      "forecasts_count": 961
     },
     {
       "id": 43601,
       "wave": 1,
-      "forecasters": 68,
-      "comments": 3,
+      "forecasters": 73,
+      "comments": 4,
       "forecast": "10.7 million tonnes (see units below)",
       "title": "Mexico 2027 meat consumption forecast",
       "url": "https://www.metaculus.com/questions/43601/what-will-be-mexicos-forecasted-meat-consumption-for-2027/",
       "resolution_check": "Open. October USDA table entries reproduce the proposed 10,726 arithmetically. Check mixed weight bases, first vintage and specified database query with Metaculus.",
       "status": "open",
-      "forecasts_count": 677
+      "forecasts_count": 801
     },
     {
       "id": 43507,
       "wave": 1,
-      "forecasters": 65,
-      "comments": 1,
-      "forecast": "74,800 cases",
+      "forecasters": 68,
+      "comments": 2,
+      "forecast": "74,900 cases",
       "title": "Mexico New World screwworm cases before July 2027",
       "url": "https://www.metaculus.com/questions/43507/how-many-screwworm-cases-in-mexico-before-july-2027/",
       "status": "open",
-      "forecasts_count": 765
+      "forecasts_count": 883
     },
     {
       "id": 43279,
       "wave": 1,
-      "forecasters": 69,
-      "comments": 2,
-      "forecast": "44.1%",
+      "forecasters": 73,
+      "comments": 3,
+      "forecast": "43.5%",
       "title": "EU commercial layers sexed in ovo, first non-preliminary 2027 report",
       "url": "https://www.metaculus.com/questions/43279/what-of-the-eu-hen-flock-will-be-in-ovo-sexed-in-2027/",
       "status": "open",
-      "forecasts_count": 930
+      "forecasts_count": 1052
     },
     {
       "id": 43170,
       "wave": 1,
-      "forecasters": 71,
-      "comments": 2,
-      "forecast": "61.7%",
+      "forecasters": 74,
+      "comments": 3,
+      "forecast": "61.5%",
       "title": "Global fish production share from aquaculture in 2040",
       "url": "https://www.metaculus.com/questions/43170/what-share-of-global-fish-production-will-be-aquaculture-in-2040/",
       "status": "open",
-      "forecasts_count": 930
+      "forecasts_count": 1070
     },
     {
       "id": 43493,
       "wave": 1,
-      "forecasters": 65,
-      "comments": 1,
-      "forecast": "71.4",
+      "forecasters": 68,
+      "comments": 2,
+      "forecast": "71.3",
       "title": "Average ANIMA performance of 2026–27 AI models",
       "url": "https://www.metaculus.com/questions/43493/what-will-june-26-to-june-27-models-score-on-anima/",
       "status": "open",
-      "forecasts_count": 800
+      "forecasts_count": 925
     },
     {
       "id": 43481,
       "wave": 1,
-      "forecasters": 64,
-      "comments": 2,
-      "forecast": "7.81 kg/person",
+      "forecasters": 67,
+      "comments": 3,
+      "forecast": "7.77 kg/person",
       "title": "India meat production per capita during 2026–27",
       "url": "https://www.metaculus.com/questions/43481/what-will-indias-meat-production-per-capita-be-in-2026-2027/",
       "status": "open",
-      "forecasts_count": 983
+      "forecasts_count": 1078
     },
     {
       "id": 43616,
       "wave": 1,
-      "forecasters": 93,
-      "comments": 3,
-      "forecast": "3%",
+      "forecasters": 97,
+      "comments": 4,
+      "forecast": "2%",
       "title": "US federal preemption of state rules on out-of-state pork production before July 2027",
       "url": "https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/",
       "status": "open",
-      "forecasts_count": 1102
+      "forecasts_count": 1235
     },
     {
       "id": 43281,
       "wave": 1,
-      "forecasters": 67,
-      "comments": 1,
-      "forecast": "39%",
+      "forecasters": 71,
+      "comments": 2,
+      "forecast": "38%",
       "title": "FURA adds another cultivated-meat dish before July 2027",
       "url": "https://www.metaculus.com/questions/43281/will-fura-add-a-new-cultivated-meat-dish-before-july-2027/",
       "status": "open",
-      "forecasts_count": 964
+      "forecasts_count": 1094
     },
     {
       "id": 43163,
       "wave": 1,
-      "forecasters": 78,
-      "comments": 0,
+      "forecasters": 81,
+      "comments": 1,
       "forecast": "2%",
       "title": "Plant-based meat and seafood reach 10% of US packaged meat retail dollars before 2031",
       "url": "https://www.metaculus.com/questions/43163/will-plant-based-meat-reach-10-of-us-retail-meat-sales-before-2031/",
       "status": "open",
-      "forecasts_count": 964
+      "forecasts_count": 1090
     },
     {
       "id": 43288,
       "wave": 1,
-      "forecasters": 71,
-      "comments": 0,
+      "forecasters": 75,
+      "comments": 1,
       "forecast": "1%",
       "title": "Nueva Pescanova octopus farm approved before June 2027",
       "url": "https://www.metaculus.com/questions/43288/will-nueva-pescanovas-octopus-farm-be-approved-before-june-27/",
       "status": "open",
-      "forecasts_count": 1000
+      "forecasts_count": 1128
     }
   ],
   "comparator_snapshot": {
@@ -767,7 +772,8 @@
       "url": "https://www.shrimpwelfareproject.org/shrimpact",
       "committed_billion_per_year": 6.4,
       "commissioned_billion_per_year": 4.1,
-      "checked_at": "2026-12-16"
+      "checked_at": "2026-12-23",
+      "commissioned_stunners": 24
     },
     "in_ovo": {
       "url": "https://innovateanimalag.org/market-penetration-forecast",
@@ -789,56 +795,63 @@
         "20": 5446
       },
       "unit_note": "Beef/veal and pork carcass weight, chicken ready to cook. Raw sum only."
+    },
+    "farm_bill": {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm",
+      "checked_at": "2026-12-23",
+      "note": "H.R. 11270 passed both houses; enrolled text section 12006 calls for reporting on state livestock laws rather than preempting them."
+    },
+    "retailer_rule": {
+      "url": "https://www.metaculus.com/questions/43273/of-europes-top-20-grocers-with-shrimp-welfare-policies-by-jul-27/#comment-1525162",
+      "checked_at": "2026-12-23",
+      "note": "Updated fine print includes policies of European retail banners."
+    },
+    "wild_animal_initiative": {
+      "url": "https://www.wildanimalinitiative.org/careers/executive-director",
+      "checked_at": "2026-12-23",
+      "note": "Annual budget roughly $5.5m, not Form 990 contributions or room for more funding."
     }
   },
   "question_page_display_differences": {
     "43273": {
-      "card": "10.6 retailers",
+      "card": "11.3 retailers",
       "page": "11 retailers"
     },
-    "45706": {
-      "card": "7.95 billion shrimp",
-      "page": "7.9 billion shrimp"
-    },
     "43278": {
-      "card": "4.64%",
+      "card": "4.59%",
       "page": "4.68%"
-    },
-    "43277": {
-      "card": "13.5%",
-      "page": "13.6%"
     }
   },
-  "forecast_submissions": 17610,
-  "discussion_total": 37,
+  "forecast_submissions": 19919,
+  "discussion_total": 57,
   "previous_edition": {
-    "date": "2026-12-03",
+    "date": "2026-12-16",
     "questions": [
       {
         "id": 45422,
-        "forecasters": 41,
-        "forecast": "$6.86 billion",
+        "forecasters": 46,
+        "forecast": "$6.85 billion",
         "comments": 0,
         "status": "open"
       },
       {
         "id": 45421,
-        "forecasters": 41,
+        "forecasters": 48,
         "forecast": "10%",
         "comments": 3,
         "status": "open"
       },
       {
         "id": 43277,
-        "forecasters": 33,
-        "forecast": "13.3%",
+        "forecasters": 42,
+        "forecast": "13.5%",
         "comments": 0,
         "status": "open"
       },
       {
         "id": 45706,
-        "forecasters": 34,
-        "forecast": "7.97 billion shrimp",
+        "forecasters": 41,
+        "forecast": "7.95 billion shrimp",
         "comments": 0,
         "status": "open"
       },
@@ -851,29 +864,29 @@
       },
       {
         "id": 43280,
-        "forecasters": 70,
-        "forecast": "2.86%",
+        "forecasters": 76,
+        "forecast": "2.35%",
         "comments": 1,
         "status": "open"
       },
       {
         "id": 43329,
-        "forecasters": 66,
-        "forecast": "0: 20.5%; 1: 28.1%; 2: 25.5%; 3: 16.4%; 4+: 9.5%",
+        "forecasters": 71,
+        "forecast": "0: 22%; 1: 31%; 2: 24%; 3: 15%; 4+: 8%",
         "comments": 4,
         "status": "open"
       },
       {
         "id": 43273,
-        "forecasters": 59,
-        "forecast": "10.3 retailers",
+        "forecasters": 65,
+        "forecast": "10.6 retailers",
         "comments": 0,
         "status": "open"
       },
       {
         "id": 43498,
-        "forecasters": 65,
-        "forecast": "mode: 2 labs (23.4%); 3 labs (21.2%)",
+        "forecasters": 71,
+        "forecast": "mode: 3 labs (23.2%); 2 labs (22.3%)",
         "comments": 0,
         "status": "open"
       },
@@ -886,77 +899,77 @@
       },
       {
         "id": 43169,
-        "forecasters": 63,
-        "forecast": "$4.11 million",
+        "forecasters": 69,
+        "forecast": "$4.25 million",
         "comments": 1,
         "status": "open"
       },
       {
         "id": 43601,
-        "forecasters": 62,
-        "forecast": "10.8 million MT CWE",
+        "forecasters": 68,
+        "forecast": "10.7 million tonnes (see units below)",
         "comments": 3,
         "status": "open"
       },
       {
         "id": 43507,
-        "forecasters": 60,
-        "forecast": "73,600 cases",
+        "forecasters": 65,
+        "forecast": "74,800 cases",
         "comments": 1,
         "status": "open"
       },
       {
         "id": 43279,
-        "forecasters": 64,
-        "forecast": "43.5%",
+        "forecasters": 69,
+        "forecast": "44.1%",
         "comments": 2,
         "status": "open"
       },
       {
         "id": 43170,
-        "forecasters": 65,
-        "forecast": "61.8%",
+        "forecasters": 71,
+        "forecast": "61.7%",
         "comments": 2,
         "status": "open"
       },
       {
         "id": 43493,
-        "forecasters": 58,
-        "forecast": "72",
+        "forecasters": 65,
+        "forecast": "71.4",
         "comments": 1,
         "status": "open"
       },
       {
         "id": 43481,
-        "forecasters": 59,
-        "forecast": "7.85 kg/person",
+        "forecasters": 64,
+        "forecast": "7.81 kg/person",
         "comments": 2,
         "status": "open"
       },
       {
         "id": 43616,
-        "forecasters": 87,
-        "forecast": "4%",
+        "forecasters": 93,
+        "forecast": "3%",
         "comments": 3,
         "status": "open"
       },
       {
         "id": 43281,
-        "forecasters": 61,
-        "forecast": "40%",
+        "forecasters": 67,
+        "forecast": "39%",
         "comments": 1,
         "status": "open"
       },
       {
         "id": 43163,
-        "forecasters": 71,
-        "forecast": "3.5%",
+        "forecasters": 78,
+        "forecast": "2%",
         "comments": 0,
         "status": "open"
       },
       {
         "id": 43288,
-        "forecasters": 66,
+        "forecasters": 71,
         "forecast": "1%",
         "comments": 0,
         "status": "open"
