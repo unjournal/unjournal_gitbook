@@ -128,7 +128,7 @@ export default function App() {
           ))}
           <blockquote>{report.coreSteelman}</blockquote>
           <p className="provenance-line">
-            Draft status <ProvenanceTip ids={["ai-draft", "david-orchestration", "david-model-framing", "evidence-nov-20"]} />
+            Draft status <ProvenanceTip ids={["ai-draft", "david-orchestration", "david-model-framing", "evidence-dec-28"]} />
           </p>
         </ReportSection>
 

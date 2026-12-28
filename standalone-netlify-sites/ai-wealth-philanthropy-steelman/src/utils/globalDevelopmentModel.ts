@@ -19,6 +19,7 @@ export type GlobalDevelopmentInputs = {
   namedProgramsGhdAllocationPct: number;
   namedProgramsCashEquivalentPct: number;
   namedProgramsDeploymentByEnd2027Pct: number;
+  highBurdenGrantsB: number;
   openAiOtherPlanB: number;
   openAiGhdAllocationPct: number;
   openAiCashEquivalentPct: number;
@@ -31,11 +32,14 @@ export type GlobalDevelopmentOutput = {
   employeeB: number;
   publicBenefitFundB: number;
   namedProgramsB: number;
+  highBurdenPaidB: number;
   openAiOtherB: number;
   rawTotalB: number;
   capacityAdjustedTotalB: number;
 };
 
+export const highBurdenGrantsB = 0.2;
+export const openAiPlanFloorB = 1;
 export const defaultGlobalDevelopmentInputs: GlobalDevelopmentInputs = {
   anthropicValuationB: 965,
   founderOwnershipPct: 12,
@@ -57,7 +61,8 @@ export const defaultGlobalDevelopmentInputs: GlobalDevelopmentInputs = {
   namedProgramsGhdAllocationPct: 70,
   namedProgramsCashEquivalentPct: 60,
   namedProgramsDeploymentByEnd2027Pct: 40,
-  openAiOtherPlanB: 0.79,
+  highBurdenGrantsB,
+  openAiOtherPlanB: (openAiPlanFloorB * 1000 - 50 - 60 - 100 - highBurdenGrantsB * 1000) / 1000,
   openAiGhdAllocationPct: 10,
   openAiCashEquivalentPct: 70,
   openAiDeploymentByEnd2027Pct: 80,
@@ -90,18 +95,21 @@ export function calculateGlobalDevelopmentModel(i: GlobalDevelopmentInputs): Glo
     (i.namedProgramsGhdAllocationPct / 100) *
     (i.namedProgramsCashEquivalentPct / 100) *
     (i.namedProgramsDeploymentByEnd2027Pct / 100);
+  // Count the full research award by purpose and share the timing draw for named programs.
+  const highBurdenPaid = i.highBurdenGrantsB * (i.namedProgramsDeploymentByEnd2027Pct / 100);
   const openAiOther =
     i.openAiOtherPlanB *
     (i.openAiGhdAllocationPct / 100) *
     (i.openAiCashEquivalentPct / 100) *
     (i.openAiDeploymentByEnd2027Pct / 100);
-  const rawTotal = founder + employee + publicBenefitFund + namedPrograms + openAiOther;
+  const rawTotal = founder + employee + publicBenefitFund + namedPrograms + highBurdenPaid + openAiOther;
 
   return {
     founderB: founder,
     employeeB: employee,
     publicBenefitFundB: publicBenefitFund,
     namedProgramsB: namedPrograms,
+    highBurdenPaidB: highBurdenPaid,
     openAiOtherB: openAiOther,
     rawTotalB: rawTotal,
     capacityAdjustedTotalB: Math.min(rawTotal, i.nearTermDeploymentCapB)

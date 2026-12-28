@@ -14,8 +14,8 @@ export function ExecutiveSummary() {
       <p>
         The practical question is how much money reaches particular organizations, for particular purposes, on a useful
         timetable. {offeringSummary} <CitationTip ids={["anthropic-ipo-close-nov20", "anthropic-final-prospectus"]} /> OpenAI's nonprofit Foundation controls a large equity stake and
-        expects to invest at least $1 billion over the next year across several broad programs{" "}
-        <CitationTip ids={["openai-foundation-structure", "openai-foundation-2026"]} />.
+        reports more than $1 billion in signed grant agreements across several broad programs{" "}
+        <CitationTip ids={["openai-foundation-structure", "openai-year-dec23"]} />.
       </p>
       <blockquote>{report.coreSteelman}</blockquote>
       <p>

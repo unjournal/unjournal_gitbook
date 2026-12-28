@@ -25,7 +25,7 @@ type InputSpec = {
 const inputSpecs: InputSpec[] = [
   {
     key: "namedProgramsGhdAllocationPct",
-    label: "Named programs: GH&D share",
+    label: "Mixed programs: GH&D share",
     description: "Subjective 70% central assumption for the mixed-scope $310M portfolio. The $200M partnership also covers U.S. and other work; no complete GH&D breakdown is public.",
     suffix: "%", min: 0, max: 100, step: 1, group: "Cause allocation"
   },
@@ -64,7 +64,7 @@ const inputSpecs: InputSpec[] = [
     key: "openAiGhdAllocationPct",
     label: "Other OpenAI plan: GH&D allocation",
     description:
-      "Share of an illustrative $790M residual envelope assigned to GH&D: $1B less $50M Horizon 1000, $60M farmer forecasting, and $100M U.S. health. This is an overlap-avoidance assumption, not a reconciled Foundation budget.",
+      "Share of the illustrative residual assigned to GH&D after subtracting named programs and U.S. health funding from the Foundation’s planning floor.",
     suffix: "%",
     min: 0,
     max: 60,
@@ -105,7 +105,7 @@ const inputSpecs: InputSpec[] = [
   {
     key: "namedProgramsDeploymentByEnd2027Pct",
     label: "Named programs paid by end-2027",
-    description: "Share of the multi-year $310M announced headline total deployed by the deadline.",
+    description: "Share paid by end-2027. The mixed programs and disease grants share this timing assumption.",
     suffix: "%",
     min: 0,
     max: 100,
@@ -124,7 +124,7 @@ const inputSpecs: InputSpec[] = [
   },
   {
     key: "namedProgramsCashEquivalentPct",
-    label: "Named programs cash-equivalent share",
+    label: "Mixed programs cash-equivalent share",
     description: "Discount for model credits and technical support included in the announced totals.",
     suffix: "%",
     min: 0,
@@ -196,9 +196,14 @@ export function GlobalDevelopmentModel() {
       value: output.publicBenefitFundB
     },
     {
-      label: "Named $310M programs",
+      label: "Mixed programs",
       formula: `${inputs.namedProgramsB} x ${inputs.namedProgramsGhdAllocationPct}% GH&D x ${inputs.namedProgramsCashEquivalentPct}% cash-equivalent x ${inputs.namedProgramsDeploymentByEnd2027Pct}% by deadline`,
       value: output.namedProgramsB
+    },
+    {
+      label: "High-Burden Diseases grants",
+      formula: `${inputs.highBurdenGrantsB} x ${inputs.namedProgramsDeploymentByEnd2027Pct}% by deadline`,
+      value: output.highBurdenPaidB
     },
     {
       label: "Other OpenAI Foundation plan",
@@ -267,16 +272,16 @@ export function GlobalDevelopmentModel() {
             </div>
           </div>
           <div className="equation">
-            <code>min(founder + employee + Public Benefit Fund + named programs + other OpenAI plan, GH&amp;D deployment cap)</code>
+            <code>min(founder + employee + Public Benefit Fund + mixed programs + disease grants + other OpenAI plan, GH&amp;D deployment cap)</code>
           </div>
           <p className="fine-print">
-            This is a transparent assumption set, not a calibrated forecast. Announced program totals mix funding and
-            in-kind support. A separate GH&amp;D-share input discounts mixed-scope programs. The illustrative OpenAI $790M residual removes the separately counted $50M Horizon 1000 and $60M
-            smallholder-farmer programs, plus the U.S.-focused $100M Common Health Coalition commitment. The latter is
-            not added to this GH&amp;D total. The $1B is a planning floor, and program overlap and donor shares are not fully disclosed; this residual is a scenario assumption, not an unspent-cash balance.{" "}
-            <CitationTip ids={["anthropic-gates", "openai-horizon-1000", "openai-smallholder-farmers-60m", "openai-common-health-100m", "openai-foundation-2026"]} />
+            I count the disease research grants in full by purpose and assume the same payment schedule as the other named programs.
+            The grant announcement gives no schedule. The illustrative OpenAI residual of {formatBillions(inputs.openAiOtherPlanB)} starts
+            from the $1B planning floor and subtracts Horizon 1000, smallholder forecasting, U.S. health and the disease grants.
+            This assumes overlap with the plan. The Foundation has reported more than the floor in signed agreements.
+            {" "}<CitationTip ids={["openai-diseases-dec16", "openai-year-dec23", "openai-horizon-1000", "openai-smallholder-farmers-60m", "openai-common-health-100m", "openai-foundation-2026"]} />
             <CitationTip ids={["anthropic-public-benefit-fund"]} />
-            <ProvenanceTip ids={["ai-draft", "david-orchestration", "evidence-oct-29"]} />
+            <ProvenanceTip ids={["ai-draft", "david-orchestration", "evidence-dec-28"]} />
           </p>
         </aside>
       </div>
@@ -358,7 +363,7 @@ export function GlobalDevelopmentModel() {
               <tr>
                 <td>OpenAI Foundation plan</td>
                 <td>Excluded from the narrow conversion model</td>
-                <td>Illustrative $790M residual included at {inputs.openAiGhdAllocationPct}% GH&amp;D allocation</td>
+                <td>Illustrative {formatBillions(inputs.openAiOtherPlanB)} residual included at {inputs.openAiGhdAllocationPct}% GH&amp;D allocation</td>
               </tr>
               <tr>
                 <td>Coefficient-GiveWell $1B commitment</td>

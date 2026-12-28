@@ -123,6 +123,7 @@ export function runGlobalDevelopmentSimulation(
         0.6 * liquidity + 0.45 * grantCapacity + 0.2 * idiosyncratic()
       ),
       namedProgramsB: base.namedProgramsB,
+      highBurdenGrantsB: base.highBurdenGrantsB,
       namedProgramsGhdAllocationPct: perturbPct(base.namedProgramsGhdAllocationPct, 0.35 * donorAllocation),
       namedProgramsCashEquivalentPct: perturbPct(
         base.namedProgramsCashEquivalentPct,

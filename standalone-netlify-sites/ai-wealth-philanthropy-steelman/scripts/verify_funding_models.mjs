@@ -27,7 +27,7 @@ assert.equal(m.runCorrelatedSimulation(fundOnly, cfg).summary.mean, 0, "An unapp
 const zeroCap = { ...m.defaultModelInputs, nearTermDeploymentCapB: 0 };
 assert.equal(m.runCorrelatedSimulation(zeroCap, cfg).summary.mean, 0, "Zero capacity must be respected");
 assert.deepEqual(m.runCorrelatedSimulation(m.defaultModelInputs, cfg).summary, m.runCorrelatedSimulation(m.defaultModelInputs, cfg).summary, "A fixed seed must reproduce outputs");
-const noGlobal = { ...m.defaultGlobalDevelopmentInputs, founderGhdAllocationPct: 0, employeeGhdAllocationPct: 0, publicBenefitFundGhdAllocationPct: 0, namedProgramsGhdAllocationPct: 0, openAiGhdAllocationPct: 0 };
+const noGlobal = { ...m.defaultGlobalDevelopmentInputs, founderGhdAllocationPct: 0, employeeGhdAllocationPct: 0, publicBenefitFundGhdAllocationPct: 0, namedProgramsGhdAllocationPct: 0, highBurdenGrantsB: 0, openAiGhdAllocationPct: 0 };
 assert.equal(m.runGlobalDevelopmentSimulation(noGlobal).mean, 0, "GH&D zero cause shares must prevent every pathway");
 const main = m.runCorrelatedSimulation(m.defaultModelInputs, m.defaultCorrelatedConfig).summary;
 const global = m.runGlobalDevelopmentSimulation(m.defaultGlobalDevelopmentInputs);
@@ -43,7 +43,12 @@ assert.equal(m.trackerData.routes.main.forecastHistory.find(p => p.date === "202
 assert.equal(m.trackerData.routes.globalDevelopment.forecastHistory.find(p => p.date === "2026-10-21").medianB, 0.668973503069852);
 assert.equal(m.trackerData.routes.main.forecastHistory.find(p => p.date === "2026-10-29").medianB, 0.7572158126684055, "Freeze pre-correction history");
 assert.equal(m.trackerData.routes.globalDevelopment.forecastHistory.find(p => p.date === "2026-10-29").medianB, 0.5582512660482959);
-assert.ok(Math.abs(m.defaultGlobalDevelopmentInputs.openAiOtherPlanB - (1 - .05 - .06 - .1)) < 1e-12, "Residual-envelope subtraction");
+const ghd = m.defaultGlobalDevelopmentInputs;
+assert.ok(Math.abs(ghd.openAiOtherPlanB + ghd.highBurdenGrantsB + .05 + .06 + .1 - 1) < 1e-12, "Residual-envelope subtraction");
+assert.equal(m.calculateGlobalDevelopmentModel({ ...ghd, namedProgramsDeploymentByEnd2027Pct: 0 }).highBurdenPaidB, 0);
+assert.equal(m.calculateGlobalDevelopmentModel({ ...ghd, namedProgramsDeploymentByEnd2027Pct: 100 }).highBurdenPaidB, ghd.highBurdenGrantsB);
+const previous = m.runGlobalDevelopmentSimulation({ ...ghd, highBurdenGrantsB: 0, openAiOtherPlanB: .79 });
+assert.equal(previous.p50, m.trackerData.routes.globalDevelopment.forecastHistory.find(p => p.date === "2026-12-14").medianB);
 assert.equal(m.trackerData.routes.animalWelfare.adoptedForecast, false, "Feed must not promote an AW scenario to an adopted forecast");
 assert.equal(m.trackerData.routes.animalWelfare.forecastHistory.at(-1).estimateKind, "illustrative-scenario");
 assert.equal(m.trackerData.routes.animalWelfare.scenarios.length, 2, "Both published AW parameter sets stay accessible");

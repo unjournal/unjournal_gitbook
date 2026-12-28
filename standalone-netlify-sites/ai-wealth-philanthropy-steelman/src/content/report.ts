@@ -5,7 +5,7 @@ export const report = {
   title: "Will AI Wealth Actually Flood AIS/EA Philanthropy Soon?",
   subtitle:
     "A preliminary model and dashboard for testing how much AI-lab-adjacent wealth may become usable funding for AI safety and EA cause areas, and how quickly.",
-  lastUpdated: "14 December 2026",
+  lastUpdated: "28 December 2026",
   coreSteelman:
     "Anthropic has completed its IPO. How much of the resulting wealth becomes flexible AIS/EA operating funding by end-2027 still depends on donor choices, remaining lockups, and grantmaking capacity.",
   claimBeingCritiqued: [

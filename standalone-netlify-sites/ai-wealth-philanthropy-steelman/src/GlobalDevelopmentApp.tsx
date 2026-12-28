@@ -19,6 +19,7 @@ import { TrackerPanel } from "./components/TrackerPanel";
 import { SiteNavigation } from "./components/SiteNavigation";
 
 const globalSourceIds = new Set([
+  "openai-year-dec23", "openai-diseases-dec16", "anthropic-price-dec24",
   "sf-housing-catalyst-dec10",
   "openai-sf-housing-dec10",
   "anthropic-founder-savings-dec11",
@@ -85,8 +86,8 @@ const uncertaintyRows = [
   {
     title: "5. Global development has evidence of allocation, but the form is narrow",
     body:
-      "The question is no longer whether the expected wave will affect global development. It already has: Coefficient and GiveWell are pulling funding forward and building capacity. Direct AI-company programs still emphasize AI-enabled health, education, agriculture, data, and public goods. OpenAI's latest $100 million health commitment is initially U.S.-focused, which is useful evidence that health allocation does not automatically imply GH&D allocation. The evidence for flexible funding is stronger than before, but most of it is bridge funding from incumbent funders rather than new AI wealth.",
-    evidenceIds: ["anthropic-gates", "gates-anthropic", "openai-horizon-1000", "openai-common-health-100m", "coefficient-givewell-1b", "coefficient-ghw-ai-rfp", "givewell-scaling-1b"]
+      "The question is no longer whether the expected wave will affect global development. It already has: Coefficient and GiveWell are pulling funding forward and building capacity. Direct AI-company programs still emphasize AI-enabled health, education, agriculture, data, and public goods. The August U.S. health commitment and December High-Burden Diseases grants have different scopes. The latter give more direct evidence of a GH&D allocation. The evidence for flexible funding is stronger than before, but most of it is bridge funding from incumbent funders rather than new AI wealth.",
+    evidenceIds: ["anthropic-gates", "gates-anthropic", "openai-horizon-1000", "openai-common-health-100m", "openai-diseases-dec16", "coefficient-givewell-1b", "coefficient-ghw-ai-rfp", "givewell-scaling-1b"]
   }
 ];
 
@@ -97,13 +98,13 @@ const globalToplinePredictions: ToplinePrediction[] = [
     outcome: "Central modeled AI-linked GH&D disbursement by end-2027",
     value: formatBillions(defaultGlobalOutput.capacityAdjustedTotalB),
     note: "This includes discounted named programs plus founder, employee, Anthropic Public Benefit Fund, and other OpenAI Foundation pathways.",
-    evidenceIds: ["anthropic-public-benefit-fund", "anthropic-gates", "openai-horizon-1000", "openai-foundation-2026"]
+    evidenceIds: ["anthropic-public-benefit-fund", "anthropic-gates", "openai-horizon-1000", "openai-foundation-2026", "openai-diseases-dec16"]
   },
   {
     outcome: "Chance of at least $1B newly disbursed to GH&D by AI-linked funders by end-2027",
     value: formatPercent(defaultGlobalSummary.probabilityOver1B),
     note: "Derived from the same conditional simulation as the tracker. GiveWell's existing-funder bridge is excluded; this is a model probability rather than an independently calibrated judgment.",
-    evidenceIds: ["anthropic-gates", "openai-horizon-1000", "openai-foundation-2026", "coefficient-givewell-1b", "givewell-scaling-1b"]
+    evidenceIds: ["anthropic-gates", "openai-horizon-1000", "openai-foundation-2026", "openai-diseases-dec16", "coefficient-givewell-1b", "givewell-scaling-1b"]
   },
   {
     outcome: "Chance that most AI-linked GH&D support is flexible rather than AI-tied by end-2028",
@@ -152,14 +153,14 @@ export default function GlobalDevelopmentApp() {
           </div>
           <div className="hero-details">
             <div className="meta-row">
-              <span>Last updated 20 November 2026</span>
+              <span>Last updated 28 December 2026</span>
               <span>Preliminary, largely LLM-generated</span>
             </div>
             <p className="author-note">
               <strong>Orchestrated by David Reinstein</strong>, Co-Director of{" "}
               <a href="https://unjournal.org">Unjournal.org</a>. This fork was prompted by Jessica Leight's question and
               retains her uncertainty rather than assuming that a large general-purpose giving wave is inevitable.{" "}
-              <ProvenanceTip ids={["ai-draft", "david-orchestration", "jessica-fork", "evidence-nov-20"]} />
+              <ProvenanceTip ids={["ai-draft", "david-orchestration", "jessica-fork", "evidence-dec-28"]} />
             </p>
             <div className="hero-actions">
               <a className="button button--primary" href="#tracker">
@@ -188,7 +189,7 @@ export default function GlobalDevelopmentApp() {
           <article className="summary-panel">
             <p className="kicker">Current read</p>
             <h2>
-              The expected wave is already changing GH&amp;D spending. <ProvenanceTip ids={["jessica-fork", "evidence-oct-29"]} />
+              The expected wave is already changing GH&amp;D spending. <ProvenanceTip ids={["jessica-fork", "evidence-dec-28"]} />
             </h2>
             <p>
               Coefficient Giving and Good Ventures increased their 2026 allocation for GiveWell recommendations from
@@ -224,6 +225,11 @@ export default function GlobalDevelopmentApp() {
               the United States. This is a substantial health allocation, but I do not count it as GH&amp;D funding.{" "}
               <CitationTip ids={["openai-common-health-100m"]} />
             </p>
+            <p>
+              OpenAI Foundation’s High-Burden Diseases grants give us a clearer indication of where some of its money is going.
+              I count tuberculosis and newborn mortality research by purpose, including work at institutions in richer countries.
+              The timing and geography of payments remain uncertain. <CitationTip ids={["openai-diseases-dec16", "openai-year-dec23"]} />
+            </p>
             <blockquote>
               There is now a large, flexible GH&amp;D commitment made partly in anticipation of future funding. The
               missing step is still the arrival and cause allocation of new AI wealth itself.
@@ -243,7 +249,7 @@ export default function GlobalDevelopmentApp() {
               This fork should not simply reuse the AIS/EA number. It keeps the main memo's upstream Anthropic defaults,
               changes the cause-allocation shares, and adds two pathways that the narrow AIS/EA model excludes: named
               company/foundation programs and the remaining OpenAI Foundation plan. The result is shown line by line
-              below. <ProvenanceTip ids={["ai-draft", "david-orchestration", "evidence-oct-29"]} />
+              below. <ProvenanceTip ids={["ai-draft", "david-orchestration", "evidence-dec-28"]} />
             </p>
           </ReportSection>
           <GlobalDevelopmentModel />
@@ -254,7 +260,7 @@ export default function GlobalDevelopmentApp() {
             <p>
               Jessica's central question was whether people were moving too quickly from prospective AI wealth to a
               near-certain philanthropic wave, especially for global development. The evidence since then narrows some
-              uncertainties and leaves others largely open. <ProvenanceTip ids={["jessica-fork", "evidence-oct-29"]} />
+              uncertainties and leaves others largely open. <ProvenanceTip ids={["jessica-fork", "evidence-dec-28"]} />
             </p>
           </ReportSection>
           <div className="gate-grid">

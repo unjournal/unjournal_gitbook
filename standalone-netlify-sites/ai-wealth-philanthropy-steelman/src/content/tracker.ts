@@ -1,7 +1,7 @@
 import { defaultModelInputs } from "./modelDefaults";
 import { anthropicIpo, offeringSummary, historicalTenderApprox, proposedFounderSaleRange } from "./anthropicIpo";
 import { defaultCorrelatedConfig, runCorrelatedSimulation } from "../utils/correlatedModel";
-import { defaultGlobalDevelopmentInputs } from "../utils/globalDevelopmentModel";
+import { defaultGlobalDevelopmentInputs, highBurdenGrantsB } from "../utils/globalDevelopmentModel";
 import { runGlobalDevelopmentSimulation } from "../utils/globalDevelopmentCorrelatedModel";
 import { animalWelfareCurrentSnapshot, animalWelfarePublishedScenarios, animalWelfareForecastTarget, animalWelfareNews } from "./animalWelfare";
 
@@ -58,8 +58,11 @@ export const giveWellBridge = {
 };
 
 const additionalGiveWellCommitmentB = giveWellBridge.additional2027CoreB + giveWellBridge.additional2027To2028MalariaB;
-const reviewDate = "2026-12-14";
-const previousReviewDate = "2026-11-20";
+const reviewDate = "2026-12-28";
+const previousReviewDate = "2026-12-14";
+const frontierB = 0.1;
+const conjecturesLimitB = 0.1;
+const sharePrices = { dec14: 123.21, dec24: 157.05 };
 const dayMs = 86_400_000;
 const elapsedDays = (Date.parse(reviewDate) - Date.parse(previousReviewDate)) / dayMs;
 const remainingDays = (Date.parse("2027-12-31") - Date.parse(reviewDate)) / dayMs;
@@ -180,6 +183,30 @@ export const commitmentLedger: CommitmentLedgerItem[] = [
     evidenceIds: ["anthropic-genesis-150m"],
     qualification:
       "A three-year package of Claude access, API credits, training, onboarding, and technical support for U.S. federal science projects. It is not a cash grant or AIS/EA operating funding."
+  },
+  {
+    date: "2026-12-03",
+    amountB: frontierB,
+    label: "OpenAI Foundation: Frontier for All",
+    scope: ["main"],
+    evidenceIds: ["openai-frontier-dec3"],
+    qualification: "Program commitment for fellowships, grants and technical support. The GH&D share is unspecified."
+  },
+  {
+    date: "2026-12-16",
+    amountB: highBurdenGrantsB,
+    label: "OpenAI Foundation: High-Burden Diseases",
+    scope: ["main", "global-development"],
+    evidenceIds: ["openai-diseases-dec16"],
+    qualification: "Research grants for tuberculosis and newborn mortality. GH&D classification follows the research purpose. Payment dates and country shares are unclear."
+  },
+  {
+    date: "2026-12-17",
+    amountB: conjecturesLimitB,
+    label: "Anthropic: Claude Conjectures",
+    scope: ["main"],
+    evidenceIds: ["anthropic-conjectures-dec17"],
+    qualification: "Maximum grant funding for scientific research. Separate per-project credits are excluded. No specific GH&D or AIS/EA allocation was identified."
   }
 ];
 
@@ -197,16 +224,60 @@ const mainCommitmentHistory: CommitmentSnapshot[] = [
   { date: "2026-09-10", totalB: 1.86, label: "Smallholder-farmer forecasting" },
   { date: "2026-09-15", totalB: 1.985, label: "Public Data for Health" },
   { date: "2026-09-28", totalB: 1.995, label: "Lenfest AI Collaborative expansion" },
-  { date: "2026-10-08", totalB: 2.145, label: "Genesis Mission science support" }
+  { date: "2026-10-08", totalB: 2.145, label: "Genesis Mission science support" },
+  { date: "2026-12-03", totalB: 2.145 + frontierB, label: "Frontier for All" },
+  { date: "2026-12-16", totalB: (2145 + (frontierB + highBurdenGrantsB) * 1000) / 1000, label: "High-Burden Diseases" },
+  { date: "2026-12-17", totalB: (2145 + (frontierB + highBurdenGrantsB + conjecturesLimitB) * 1000) / 1000, label: "Claude Conjectures ceiling" }
 ];
 
 const globalCommitmentHistory: CommitmentSnapshot[] = [
   { date: "2026-01-20", totalB: 0.05, label: "Horizon 1000" },
   { date: "2026-05-14", totalB: 0.25, label: "Anthropic-Gates partnership" },
-  { date: "2026-09-10", totalB: 0.31, label: "Smallholder-farmer forecasting" }
+  { date: "2026-09-10", totalB: 0.31, label: "Smallholder-farmer forecasting" },
+  { date: "2026-12-16", totalB: 0.31 + highBurdenGrantsB, label: "High-Burden Diseases" }
 ];
 
 export const newsItems: NewsItem[] = [
+  {
+    date: "2026-12-24",
+    title: `Anthropic shares rise ahead of remaining lockup releases`,
+    summary: `Class A shares closed at $${sharePrices.dec24} on December 24, up from $${sharePrices.dec14} on December 14. Future sale prices, restrictions and share classes still matter for donors.`,
+    scope: ["main", "global-development"],
+    evidenceIds: ["anthropic-price-dec24","anthropic-final-prospectus"],
+    strength: "Reported"
+  },
+  {
+    date: "2026-12-23",
+    title: `OpenAI Foundation reports over $1B in signed grant agreements`,
+    summary: `The Foundation says it exceeded its March goal ahead of schedule. The total spans several causes and may include grants tracked below. Payment dates remain unclear.`,
+    scope: ["main", "global-development"],
+    evidenceIds: ["openai-year-dec23"],
+    strength: "Confirmed"
+  },
+  {
+    date: "2026-12-17",
+    title: `Anthropic offers up to $${conjecturesLimitB * 1000}M for Claude Conjectures`,
+    summary: `The program funds scientific research. The grant ceiling excludes separate Claude credits for accepted projects. No amount is earmarked for either forecast.`,
+    scope: ["main"],
+    evidenceIds: ["anthropic-conjectures-dec17"],
+    strength: "Confirmed"
+  },
+  {
+    date: "2026-12-16",
+    title: `OpenAI Foundation announces $${highBurdenGrantsB * 1000}M in disease research grants`,
+    summary: `The initial grants target tuberculosis and newborn mortality. Much of the disease burden falls on lower- and middle-income countries. We count the research by purpose in GH&D. Payment dates remain uncertain.`,
+    scope: ["main", "global-development"],
+    evidenceIds: ["openai-diseases-dec16"],
+    strength: "Confirmed"
+  },
+  {
+    date: "2026-12-16",
+    title: `Coefficient Giving revisits cause-prioritization research`,
+    summary: `The Effective Giving & Careers team sees more room for cause-prioritization research and is reconsidering how to assess charity evaluators. This existing funder gives no new research budget.`,
+    scope: ["main"],
+    evidenceIds: ["coefficient-strategy-dec16"],
+    strength: "Confirmed"
+  },
   {
     date: "2026-12-11",
     title: "Anthropic co-founder announces a share gift to U.S. children’s accounts",
@@ -234,7 +305,7 @@ export const newsItems: NewsItem[] = [
   {
     date: "2026-12-03",
     title: "OpenAI Foundation launches Frontier for All",
-    summary: "The program starts with paid fellowships at invited nonprofit hosts, grants for selected hosts’ technical capacity, and technical support for existing grantees. It includes work in health and agriculture. The Foundation gave no program-wide cash amount or GH&D allocation.",
+    summary: `The Foundation committed $${frontierB * 1000}M for fellowships, grants and technical support. The program includes health and agriculture, with no stated GH&D share. Our December 14 review missed the program-wide amount.`,
     scope: ["main", "global-development"],
     evidenceIds: ["openai-frontier-dec3"],
     strength: "Confirmed"
@@ -629,21 +700,30 @@ export const trackerData = {
           note: "Fresh re-estimation considers Anthropic's completed IPO, first trading November 19, and November 20 closing, plus Altman's renewed OpenAI IPO plan. Anthropic's listing milestone is resolved separately; the grant simulation has no explicit IPO-event probability to switch off. The 60% realization centers include future sale value, taxes, and liquidity rather than only listing odds. The historical $965B valuation proxy and equity percentages remain unreconciled with the post-IPO cap table. Completed shareholder sales strengthen availability, but do not measure cause allocation, donor payout rates, or external fund grants. Seven fewer days to end-2027 and no newly verified scoped recipient cash or payout schedule do not justify mechanical decay or a precise upward adjustment. Numerical inputs and outputs are retained as conditional scenarios, not as evidence that the IPO has no effect on giving."
         },
         {
+          date: "2026-12-14",
+          medianB: 0.7708940085019558,
+          low80B: 0.04566632595991477,
+          high80B: 3.8139549692432415,
+          reviewStatus: "Reviewed; grant inputs retained",
+          inputsChanged: false,
+          note: "Re-estimated after 24 days, with 382 days to end-2027. Brown’s pledge is evidence that a founder can make a sizeable in-kind commitment after listing. The U.S. accounts do not establish AIS/EA giving or how other founders will allocate their equity. No new comparable AIS/EA cash receipt, external Public Benefit Fund payout schedule, or broad lockup change was verified. Post-IPO market values still need to be reconciled with the model’s historical equity bases. The shorter remaining window matters if grants take longer to arrange, but this review found too little evidence to assign a numerical shift in payout timing."
+        },
+        {
           date: reviewDate,
           medianB: mainSimulation.p50,
           low80B: mainSimulation.p10,
           high80B: mainSimulation.p90,
-          reviewStatus: "Reviewed; grant inputs retained",
+          reviewStatus: "Reviewed, grant inputs retained",
           inputsChanged: false,
-          note: `Re-estimated after ${elapsedDays} days, with ${remainingDays} days to end-2027. Brown’s pledge is evidence that a founder can make a sizeable in-kind commitment after listing. The U.S. accounts do not establish AIS/EA giving or how other founders will allocate their equity. No new comparable AIS/EA cash receipt, external Public Benefit Fund payout schedule, or broad lockup change was verified. Post-IPO market values still need to be reconciled with the model’s historical equity bases. The shorter remaining window matters if grants take longer to arrange, but this review found too little evidence to assign a numerical shift in payout timing.`
+          note: `Re-estimated after ${elapsedDays} days, with ${remainingDays} days to end-2027. Anthropic’s higher share price raises potential proceeds. The model uses a historical ownership and valuation basis. Sale prices at future lockup releases remain uncertain. We found no broad lockup change, external fund payout schedule or new AIS/EA cash receipt. The new research grants concern other causes. The shorter window leaves less time for grants, with too little evidence for a specific timing cut.`
         }
       ] satisfies ForecastSnapshot[],
       commitmentHistory: mainCommitmentHistory,
-      namedCommitmentTotalB: 2.145,
+      namedCommitmentTotalB: mainCommitmentHistory.at(-1)!.totalB,
       existingFunderCommittedB: giveWellBridge.reported2026GrantsLowerBoundB,
       existingFunderPromisedB: giveWellBridge.coefficient2026AllocationB,
       commitmentNote:
-        "The $2.145B total is named AI-linked commitments, not a cash-disbursement total. It includes mixed in-kind packages. The disclosed Public Benefit Fund equity contribution, historical tender proceeds, and donation-matching accounting expense are excluded: none is a comparable named recipient-grant amount. GiveWell's bridge funding and Gates's equitable-AI plan remain separate existing-funder deployment."
+        "The broad AI-linked total includes program ceilings and mixed in-kind packages. It excludes the Foundation’s overlapping annual aggregate, fund equity, tender proceeds and matching expenses. GiveWell and Gates bridge commitments are separate. Cash received remains uncertain."
     },
     globalDevelopment: {
       label: "Global Health & Development",
@@ -759,23 +839,32 @@ export const trackerData = {
           note: "Fresh re-estimation considers Anthropic's completed IPO and actual shareholder liquidity, differentiated remaining-share lockups, and OpenAI's renewed plan to go public without announced offering terms. No new GH&D allocation, external fund payout schedule, or comparable recipient-cash observation was verified from these sources. Listing uncertainty is resolved; the model's broad realization factors also cover future value and taxes, so they are not set to 100%. Seven elapsed days to the fixed end-2027 deadline do not calibrate a timing cut. The historical valuation/equity basis and illustrative residual OpenAI envelope are retained with their limitations. Flat outputs represent a reviewed conditional scenario, not a calibrated estimate of zero IPO effect."
         },
         {
+          date: "2026-12-14",
+          medianB: 0.5669343685811046,
+          low80B: 0.11039133796262776,
+          high80B: 3.5198752941114666,
+          reviewStatus: "Reviewed; grant inputs retained",
+          inputsChanged: false,
+          note: "Re-estimated after 24 days, with 382 days to end-2027. GiveWell’s expanded malaria funding and the Gavi grant show more existing-funder capacity. Frontier for All adds a route for nonprofit technical support without a published GH&D cash budget. The founder share pledge is for U.S. accounts. No public OpenAI offering terms, new Foundation equity transfer, or comparable AI-linked GH&D cash receipt was verified. A later liquidity event would leave less time for grants, but the reporting and elapsed time supply no defensible numerical revision to the existing payout assumptions."
+        },
+        {
           date: reviewDate,
           medianB: globalSimulation.p50,
           low80B: globalSimulation.p10,
           high80B: globalSimulation.p90,
-          reviewStatus: "Reviewed; grant inputs retained",
-          inputsChanged: false,
-          note: `Re-estimated after ${elapsedDays} days, with ${remainingDays} days to end-2027. GiveWell’s expanded malaria funding and the Gavi grant show more existing-funder capacity. Frontier for All adds a route for nonprofit technical support without a published GH&D cash budget. The founder share pledge is for U.S. accounts. No public OpenAI offering terms, new Foundation equity transfer, or comparable AI-linked GH&D cash receipt was verified. A later liquidity event would leave less time for grants, but the reporting and elapsed time supply no defensible numerical revision to the existing payout assumptions.`
+          reviewStatus: "Reviewed, added disease grants",
+          inputsChanged: true,
+          note: `Re-estimated after ${elapsedDays} days, with ${remainingDays} days to end-2027. The new disease grants identify a GH&D purpose for part of the OpenAI plan. We move the award from the illustrative residual to a separate grant line and use the existing named-program timing assumption. That raises the median. Signed agreements strengthen the case for deployment, but we found no payment schedule, public OpenAI offering terms, new Foundation equity transfer or broad Anthropic lockup change. The shorter window warrants caution about payment dates. We retained the timing assumptions given the limited evidence.`
         }
       ] satisfies ForecastSnapshot[],
       commitmentHistory: globalCommitmentHistory,
-      namedCommitmentTotalB: 0.31,
+      namedCommitmentTotalB: globalCommitmentHistory.at(-1)!.totalB,
       existingFunderCommittedB: giveWellBridge.reported2026GrantsLowerBoundB,
       existingFunderPromisedB: giveWellBridge.coefficient2026AllocationB,
       plannedRfpLowB: 0.01,
       plannedRfpHighB: 0.03,
       commitmentNote:
-        "The $310M total covers Horizon 1000, the Anthropic-Gates partnership, and OpenAI Foundation's smallholder-farmer portfolio; it includes non-cash support where announced. Anthropic's proposed fund has no stated GH&D amount and is modeled rather than added to this ledger. GiveWell's bridge funding and the Gates Foundation's broader $1B equitable-AI plan are existing-funder deployment and are tracked separately."
+        "The GH&D ledger covers Horizon 1000, the Anthropic-Gates partnership, smallholder forecasting and High-Burden Diseases. It includes mixed support and research grants. Cash receipts remain uncertain. The Public Benefit Fund has no stated GH&D amount. GiveWell and Gates bridge commitments are separate."
     },
     animalWelfare: {
       label: "Animal Welfare",
