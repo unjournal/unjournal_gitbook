@@ -2135,3 +2135,14 @@ code {
     flex-direction: column;
   }
 }
+
+@media (min-width: 1024px) {
+  .tracker-heading .provenance-popover {
+    left: auto;
+    right: 0;
+    transform: translateY(4px);
+  }
+  .tracker-heading .provenance-tip:is(:hover, :focus-within) .provenance-popover {
+    transform: translateY(0);
+  }
+}

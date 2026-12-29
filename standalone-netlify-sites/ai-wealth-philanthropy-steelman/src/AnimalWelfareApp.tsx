@@ -1,3 +1,4 @@
+import { trackerData } from "./content/tracker";
 import { useEffect, useMemo, useState } from "react";
 import { FeedbackFold } from "./components/FeedbackFold";
 import { NewsSection } from "./components/NewsSection";
@@ -57,7 +58,7 @@ export default function AnimalWelfareApp() {
             <p className="subtitle">AI-linked animal giving is already reported, but its scale by end-2027 remains weakly constrained. Compare assumptions here; no central funding forecast is adopted.</p>
           </div>
           <div className="hero-details">
-            <div className="meta-row"><span>Evidence and model reviewed {animalWelfareReviewDate}</span><span>Preliminary, largely AI-generated</span></div>
+            <div className="meta-row"><span>Scenarios reviewed {trackerData.routes.animalWelfare.forecastHistory.at(-1)!.date}</span><span>Preliminary, largely AI-generated</span></div>
             <p className="author-note">Orchestrated by David Reinstein. Built and reviewed with Codex, public sources, and comparisons with other models. Its allocation probabilities remain subjective judgments, with no donor elicitation or statistical calibration. <ProvenanceTip ids={["ai-draft", "david-orchestration"]} /></p>
             <div className="hero-actions"><a className="button button--primary" href="#aw-scenarios">Compare scenarios</a><a className="button" href="#aw-model">Change the assumptions</a><a className="button" href="#tracker">Tracker and history</a><a className="button" href="/">AIS/EA memo</a><a className="button" href="/global-development/">Global-development memo</a></div>
           </div>
@@ -72,7 +73,7 @@ export default function AnimalWelfareApp() {
           <h2>There is a real giving pathway, but its near-term scale is uncertain.</h2>
           <p>These reference scenarios retain the October 29 assumptions about founder pledges, employee matching, and the Public Benefit Fund. The <a href="/#news">current AIS/EA memo</a> now covers the disclosed fund contribution, historical tender liquidity, and completed IPO sales. Those disclosures do not establish an animal-welfare share or recipient cash timetable; the two scenarios below have not been re-estimated from them.</p>
           <p><a href="https://farmanimalwelfare.substack.com/p/the-ai-windfall">Bollard's August account</a> supports expecting further personal animal giving. It does not identify future cash from our narrower donor pool. The 65% and 85% giving gates, and 2% and 5% animal shares, are illustrative judgments. The available sources do not identify one combination as a better-calibrated forecast.</p>
-          <p>The OpenAI Foundation has announced substantial programs focused on people, health, jobs, and AI resilience. That is evidence about its current priorities. An animal-welfare path remains possible, but this model gives it a separate, low uptake probability rather than assigning animals a fixed share of all Foundation assets. <a href="https://openai.com/index/update-on-the-openai-foundation/">Foundation plan</a>.</p>
+          <p>The OpenAI Foundation has announced substantial programs focused on people, health, jobs, and AI resilience. That is evidence about its current priorities. An animal-welfare path remains possible, but this model gives it a separate, low uptake probability rather than assigning animals a fixed share of all Foundation assets. <a href="https://openai.com/index/update-on-the-openai-foundation/">Foundation plan</a> and <a href="https://openaifoundation.org/news/openai-foundation-2026-in-review">December grant report</a>.</p>
           <p>Established animal grantmakers provide credible routes for giving. Their existence tells us little about how much new AI wealth will reach them. The model therefore leaves Coefficient Giving, EA Funds, and ACE's existing funding outside the new-wealth total. It also lacks a separate estimate for OpenAI individuals and other AI-company donors; it is not a whole-sector forecast.</p>
         </section>
 

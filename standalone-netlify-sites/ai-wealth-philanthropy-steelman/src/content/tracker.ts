@@ -58,11 +58,12 @@ export const giveWellBridge = {
 };
 
 const additionalGiveWellCommitmentB = giveWellBridge.additional2027CoreB + giveWellBridge.additional2027To2028MalariaB;
+const scenarioReviewDate = "2026-12-29";
 const reviewDate = "2026-12-28";
 const previousReviewDate = "2026-12-14";
 const frontierB = 0.1;
 const conjecturesLimitB = 0.1;
-const sharePrices = { dec14: 123.21, dec24: 157.05 };
+const sharePrices = { dec14: 123.21, dec24: 157.05, dec28: 154.16 };
 const dayMs = 86_400_000;
 const elapsedDays = (Date.parse(reviewDate) - Date.parse(previousReviewDate)) / dayMs;
 const remainingDays = (Date.parse("2027-12-31") - Date.parse(reviewDate)) / dayMs;
@@ -238,6 +239,14 @@ const globalCommitmentHistory: CommitmentSnapshot[] = [
 ];
 
 export const newsItems: NewsItem[] = [
+  {
+    date: "2026-12-28",
+    title: "Anthropic shares slip after the holiday break",
+    summary: `Anthropic’s Class A shares closed at $${sharePrices.dec28} on December 28, down from $${sharePrices.dec24} on December 24. What donors can give depends on when they can sell, what they receive and how much they give away.`,
+    scope: ["main", "global-development", "animal-welfare"],
+    evidenceIds: ["anthropic-price-dec24"],
+    strength: "Reported"
+  },
   {
     date: "2026-12-24",
     title: `Anthropic shares rise ahead of remaining lockup releases`,
@@ -575,7 +584,7 @@ export const newsItems: NewsItem[] = [
 ];
 
 export const trackerData = {
-  generatedAt: reviewDate,
+  generatedAt: scenarioReviewDate,
   existingFunderBridge: giveWellBridge,
   methodology:
     "Each dated point is a reviewed re-estimate from the correlated model, not an automatic rerun. At least every 14 days, the review should reconsider current evidence, elapsed time, and relevant non-events such as no filing, liquidity, or disbursement. The shaded P10–P90 range is an 80% model interval, not an empirical confidence interval. Commitment totals may mix cash, credits, technical support, cofunding, and multi-year plans.",
@@ -874,7 +883,17 @@ export const trackerData = {
       adoptedForecast: false,
       interpretationNote: "Scenario-only: no central forecast is adopted. Numerical history retains the higher-allocation reference, not an endorsed best estimate. Compare both published scenarios; their P10–P90 intervals are conditional model outputs, not validated forecast coverage.",
       scenarios: animalWelfarePublishedScenarios,
-      forecastHistory: [animalWelfareCurrentSnapshot] satisfies ForecastSnapshot[],
+      forecastHistory: [animalWelfareCurrentSnapshot, {
+        date: scenarioReviewDate,
+        medianB: animalWelfareCurrentSnapshot.medianB,
+        low80B: animalWelfareCurrentSnapshot.low80B,
+        high80B: animalWelfareCurrentSnapshot.high80B,
+        estimateKind: "illustrative-scenario",
+        adoptedForecast: false,
+        reviewStatus: "Reviewed both scenarios, retained the higher allocation as a reference only",
+        inputsChanged: false,
+        note: `Anthropic shareholders have sold shares, and the OpenAI Foundation has signed grant agreements. Neither disclosure tells us how much animal charities will receive. With ${(Date.parse("2027-12-31") - Date.parse(scenarioReviewDate)) / dayMs} days left until the deadline, a delay in making grants leaves less time for payments. We found no payment schedule for animal charities that would justify changing either scenario’s payout assumptions. Both keep the October valuation for comparison.`
+      }] satisfies ForecastSnapshot[],
       commitmentHistory: [{ date: "2026-10-29", totalB: 0, label: "No named animal-welfare allocation identified in reviewed sources" }],
       namedCommitmentTotalB: 0,
       existingFunderCommittedB: 0,
