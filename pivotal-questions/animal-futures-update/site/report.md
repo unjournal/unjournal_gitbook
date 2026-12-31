@@ -18,7 +18,9 @@ The low forecast was public months before the final bill passed. Would it have c
 
 ## Shrimp welfare
 
-Forecasters expect [7.68 billion shrimp per year](https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/) to be covered by agreements by July 2027. [SWP reports](https://www.shrimpwelfareproject.org/shrimpact) 6.4 billion in projected coverage and about 4.1 billion under commissioned equipment. If a funder were considering additional support for the Shrimp Welfare Project, would a grant to get committed stunning equipment installed and used sooner help more shrimp than funding new producer agreements? We’d want evidence on actual equipment use and the additional shrimp stunned per dollar.
+Forecasters expect [7.68 billion shrimp per year](https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/) to be covered by agreements by July 2027. [SWP reports](https://www.shrimpwelfareproject.org/shrimpact) 6.4 billion in projected coverage and about 4.1 billion under commissioned equipment. An agreement records how many shrimp a producer plans to cover. Commissioning means the equipment is ready to use. Neither figure tells us how often producers actually use it.
+
+A question for funders follows from this distinction. Would paying for earlier installation and use help more shrimp than securing new agreements? To compare the options, a funder would need to estimate how many additional shrimp would be stunned per dollar, allowing for what producers would have done anyway. This is a funding question raised here, separate from the tournament forecast.
 
 Metaculus also clarified its question about European retailers’ shrimp welfare commitments. ([1](https://uj-animal-futures-update.netlify.app/report.html#retailer-note)).
 
