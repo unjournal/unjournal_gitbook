@@ -1,0 +1,45 @@
+{
+  "checked_at": "2027-01-02",
+  "previous_public_edition": "2026-12-23",
+  "source": "https://www.metaculus.com/tournament/33016/",
+  "public_update_warranted": true,
+  "status_counts": {
+    "open": 13,
+    "closed": 7,
+    "resolved": 1
+  },
+  "changes": {
+    "newly_closed": [
+      45422,
+      43280,
+      43169,
+      43601,
+      43279
+    ],
+    "additional_submissions": 3351,
+    "added_account_question_pairs": 102,
+    "additional_question_comments": 2
+  },
+  "leaderboard": {
+    "checked_at": "2027-01-02",
+    "ranked_non_bot_accounts": 60,
+    "bot_marked_accounts": 16,
+    "aggregate_rows": 2,
+    "note": "Full leaderboard checked. Rank numbers, bot markers and aggregate rows counted separately."
+  },
+  "annotations": {
+    "dashboard_public_annotations": 6,
+    "report_public_annotations": 11,
+    "report_alias": 0,
+    "note": "Counts include replies. Recent replies concern edits already reflected on the two pages. No outstanding new reader requests found."
+  },
+  "discussion": "The two new legislative comments disclose AI assistance and say the entrant chose the final estimates.",
+  "announcement_comments": 9,
+  "decision_use": "Plant Based Cities suggested a benchmark. No new public example of a forecast changing a funding, advocacy, organizing or policy decision found in the sources checked.",
+  "checks": [
+    "Live tournament cards and question displays took precedence over older search captures. Public post data for status and totals.",
+    "Broiler displayed forecast moved with no submission count change. Both December 31 schedule conflicts persist.",
+    "Checked White House signature and enrolled section 12006, Innovate Animal Ag, SWP, GFI and unchanged USDA circular."
+  ],
+  "next_check_due": "2027-01-12"
+}

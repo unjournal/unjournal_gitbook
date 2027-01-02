@@ -1,37 +1,37 @@
-# Animal Futures | Save Our Bacon dropped from the Farm Bill
+# Animal Futures | Could an egg buyer help prevent chick culling?
 
-*December 23, 2026 · AI prepared this preliminary update at David Reinstein’s direction. He read the report and suggested edits, which are reflected here. Metaculus participants made the forecasts.*
+*January 2, 2027 · AI prepared this preliminary update at David Reinstein’s direction. The forecasts come from the Metaculus community.*
 
-The Save Our Bacon question drew the most forecasting accounts of any question in Animal Futures (97 as of December 23). The community estimate has been around 20% or below since July 10 and is now [2%](https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/) for passage before July 2027.
+Hatcheries can use in-ovo sexing to identify male embryos and avoid culling newly hatched chicks. How widespread will this be in 2027? The [Animal Futures tournament](https://www.metaculus.com/tournament/33016/) closed two questions on December 31.
 
-On December 18 the US Congress [passed the Farm Bill](https://www.govinfo.gov/content/pkg/CREC-2026-12-18/html/CREC-2026-12-18-pt1-PgS6701-8.htm) without the Save Our Bacon provision. The [proposed legislation](https://www.govinfo.gov/content/pkg/BILLS-119hr4673ih/xhtml/BILLS-119hr4673ih.html) would restrict states’ power to set production standards for livestock raised elsewhere, threatening protections such as California’s [Proposition 12](https://www.cdfa.ca.gov/AHFSS/pdfs/prop_12_faq.pdf#page=3) (including restrictions on the sale of pork from confined breeding pigs). [Animal welfare advocates welcomed the news](https://humaneaction.org/press-release/2026/12/congress-passes-farm-bill-without-controversial-save-our-bacon-act-preserving).
+Forecasters expect [43.7%](https://www.metaculus.com/questions/43279/what-of-the-eu-hen-flock-will-be-in-ovo-sexed-in-2027/) of EU commercial laying hens to have been sexed in the egg, compared with [2.13%](https://www.metaculus.com/questions/43280/what-of-the-us-hen-flock-will-be-in-ovo-sexed-in-2027/) of the US hen flock. The EU question uses the first non-preliminary figure published in 2027. The US question covers the first quarter. Both await results.
 
-[Animal Futures](https://www.metaculus.com/tournament/33016/) is a forecasting tournament run by Metaculus in partnership with The Unjournal and Sentient Futures. It runs through July 1, 2027. Its 21 questions cover animal welfare, alternative proteins and AI, with the aim of informing funding, advocacy and policy decisions.
+[Innovate Animal Ag](https://innovateanimalag.org/market-penetration-forecast) put the EU share at 40% in June 2026. In the US, producers covering over 4% of the flock had announced plans to switch as they replace their hens.
 
-## Forecasters saw a low chance of passage for months
+**If you buy eggs for a retailer**, ask suppliers whether they plan to use in-ovo sexing for their next flock. Would a guaranteed order persuade any to switch sooner?
 
-Selected community estimates: 19% on Jul 10, 5% on Sep 1, 3% on Nov 30 and 2% on Dec 23. Counts are forecasting accounts and may include bots. See the [full forecast timeline](https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/).
+## Save Our Bacon after the Farm Bill
 
-A [July discussion (updated in August)](https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/#comment-965975) pointed to an earlier Senate draft without the provision as a reason to reduce the forecast. The [enrolled Farm Bill](https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm) omits the preemption language and instead calls for a report on state livestock laws in section 12006. The question remains open. Other legislation could still meet its criteria before July 1, 2027.
+The US Farm Bill [became law on December 23](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/) without the [Save Our Bacon provision](https://www.govinfo.gov/content/pkg/BILLS-119hr4673ih/xhtml/BILLS-119hr4673ih.html). The provision would have limited states’ ability to set standards for pigs raised elsewhere, including protections under [California’s Proposition 12](https://www.cdfa.ca.gov/AHFSS/pdfs/prop_12_faq.pdf#page=3).
 
-The low forecast was public months before the final bill passed. Would it have changed campaign or funding plans? Advocacy already underway may help explain the low probability. We’d like to hear how advocates could use this forecast.
+The [Metaculus question](https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/) has drawn 104 forecasting accounts. The community put the chance of federal preemption before July 2027 at about 20% or less from July 10, 2026 onward. It’s now 2%. Another bill could still qualify.
+
+One date for advocates to watch is **June 21, 2027**. Under [section 12006](https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm), USDA has 180 days from enactment to report to Congress on state livestock laws, including their effects on prices and small producers. That report alone wouldn’t meet the question’s criteria.
 
 ## Shrimp welfare
 
-Forecasters expect [7.68 billion shrimp per year](https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/) to be covered by agreements by July 2027. [SWP reports](https://www.shrimpwelfareproject.org/shrimpact) 6.4 billion in projected coverage and about 4.1 billion under commissioned equipment. An agreement records how many shrimp a producer plans to cover. Commissioning means the equipment is ready to use. Neither figure tells us how often producers actually use it.
+Forecasters expect the Shrimp Welfare Project (SWP) to report coverage by July 2027 of [7.6 billion shrimp per year](https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/) under signed agreements. [SWP reports](https://www.shrimpwelfareproject.org/shrimpact) 6.4 billion in projected coverage and about 4.1 billion under commissioned equipment. An agreement records how many shrimp a producer plans to cover. Commissioning means the equipment is ready to use. Neither figure tells us how often producers actually use it.
 
-A question for funders follows from this distinction. Would paying for earlier installation and use help more shrimp than securing new agreements? To compare the options, a funder would need to estimate how many additional shrimp would be stunned per dollar, allowing for what producers would have done anyway. This is a funding question raised here, separate from the tournament forecast.
+SWP estimates [about six months from order to delivery](https://www.shrimpwelfareproject.org/humane-slaughter-initiative). Would a grant to speed up installation and use help more shrimp than a grant for new agreements? Compare the additional shrimp effectively stunned per dollar over the same period, allowing for what producers would have done anyway.
 
-Metaculus also clarified its question about European retailers’ shrimp welfare commitments. ([1](https://uj-animal-futures-update.netlify.app/report.html#retailer-note)).
+Metaculus also clarified which European retailers’ shrimp welfare commitments count. [1](https://uj-animal-futures-update.netlify.app/report.html#retailer-note)
 
 ## How is the tournament going?
 
-Participation continues to grow (median 71 forecasting accounts per question, up from 67 on December 16). Since December 16, Metaculus recorded 20 more question comments, including 18 self-described bot rationales. One of 21 questions has an official outcome. The [cage-free law question](https://uj-animal-futures-update.netlify.app/#egg-law-status) closed on December 18 without a result, and its calendar needs clarification.
+Metaculus, The Unjournal and Sentient Futures are running the tournament through July 1, 2027. The median rose from 71 to 76 forecasting accounts per question since December 23. Counts include bots. Of the [21 questions](https://uj-animal-futures-update.netlify.app/#questions), 13 remain open, 7 await results and [one has resolved](https://uj-animal-futures-update.netlify.app/#outcome).
 
-**Which forecast would change a decision you face?** Tell us what you’re choosing between, by when, and what estimate would make you switch. We’d also like to hear if a forecast has already changed your plans.
+**Which forecast would change a decision you face?** Tell us what you’re choosing between, by when, and what would make you switch. [Comment with Hypothes.is on this report.](https://uj-animal-futures-update.netlify.app/report.html#feedback)
 
-Use Hypothes.is on the [short report](https://uj-animal-futures-update.netlify.app/report.html#feedback) or [dashboard](https://uj-animal-futures-update.netlify.app/#feedback) to annotate a passage or leave a public Page Note.
-
-*1. A commitment by a listed retailer’s European store brand can count towards its parent company’s tally. For details, see the [discussion on the dashboard](https://uj-animal-futures-update.netlify.app/#retailer-rule).*
+*1. A commitment by a listed retailer’s European store brand can count towards its parent company’s tally. See the [discussion on the dashboard](https://uj-animal-futures-update.netlify.app/#retailer-rule).*
 
 [Full dashboard](https://uj-animal-futures-update.netlify.app/) · [Suggestions for organizers](https://uj-animal-futures-update.netlify.app/#suggestions) · [RSS updates](https://uj-animal-futures-update.netlify.app/feed.xml)

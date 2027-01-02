@@ -19,7 +19,7 @@ Deploy: `netlify deploy --prod --dir=site --site be7830b5-b011-4d32-8437-4c21d42
 5. Check links and HTML, preview both pages locally at desktop and mobile widths, deploy the site with its explicit ID, then read back the production URL and both pages. Distinguish local, deployed, and live verification in the update to David.
 6. Tell David what changed and what did not, with the current public links. Inform the specified collaborators through the agreed channel once recipients and method are supplied; until then, the public RSS feed is the opt-in notification route.
 
-The desired cadence is every ten days from September 23, 2026. The December 23 scheduled check is complete. The next scheduled check is January 2, 2027. Continue through the July 1, 2027 tournament close, then do a post-tournament results report rather than quietly stopping.
+The desired cadence is every ten days from September 23, 2026. The January 2 scheduled check is complete. The next scheduled check is January 12, 2027. Continue through the July 1, 2027 tournament close, then do a post-tournament results report rather than quietly stopping.
 
 ## Copy and discussion
 
@@ -84,3 +84,7 @@ New edition includes the legislative forecast context (the enrolled Farm Bill la
 Added Save Our Bacon background, the earlier forecast trajectory (selected displayed dates from the Metaculus ALL timeline), and a decision-use question about advocacy. The question remains open. Updated the December 23 feed entry in place; the regular check cadence and all other forecasts remain dated December 23. See the context_sources.save_our_bacon_history record in snapshot.json and site/data.json.
 
 The December 23 report feedback pass clarified the proposed shrimp grant comparison, shortened the retailer discussion to a footnote linking to the dashboard, corrected the participation and comment comparison dates, and recorded David’s reading and edits. See the public Hypothes.is threads.
+
+## January 2, 2027
+
+See `checks/2027-01-02.json` and `snapshots/2026-12-23.json`. Five questions closed on December 31 with no new resolutions. The two earlier calendar conflicts now show as pending. The broiler display moved despite unchanged cumulative submissions. Compare live cards against live pages, since indexed question pages can show older estimates. Check the USDA report required by section 12006 separately from the pork preemption outcome. Keep the December 16 comparator table explicitly dated.

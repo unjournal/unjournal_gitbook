@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23",
+  "checked_at": "2027-01-02",
   "source": "https://www.metaculus.com/tournament/33016/",
   "tournament_closes": "2027-07-01",
   "question_count": 21,
@@ -8,13 +8,15 @@
     {
       "id": 45422,
       "wave": 2,
-      "forecasters": 50,
+      "forecasters": 55,
       "comments": 1,
-      "forecast": "$6.85 billion",
+      "forecast": "$6.88 billion",
       "title": "2026 global retail sales of plant-based meat and seafood",
       "url": "https://www.metaculus.com/questions/45422/what-will-be-the-total-retail-sales-of-plant-based-meat-and-seafood-in-2026/",
-      "status": "open",
-      "forecasts_count": 953
+      "status": "closed",
+      "forecasts_count": 1151,
+      "closed_at": "2026-12-31",
+      "displayed_scheduled_resolution": "2027-03-31"
     },
     {
       "id": 45421,
@@ -29,89 +31,91 @@
       "closed_at": "2026-12-18",
       "displayed_scheduled_resolution": "2026-12-31",
       "criteria_deadline": "2027-07-01",
-      "resolution_check": "Closed, unresolved; scheduled resolution precedes the event cutoff. Earlier moderator comment allows early forecasting closure; confirm when outcome is to be scored."
+      "resolution_check": "Pending resolution. The listed resolution date has passed but the law could still be enacted before July 2027."
     },
     {
       "id": 43277,
       "wave": 2,
-      "forecasters": 45,
+      "forecasters": 49,
       "comments": 1,
-      "forecast": "13.1%",
+      "forecast": "13%",
       "title": "Eligible cage-free pledges reported fulfilled, Chicken Watch",
       "url": "https://www.metaculus.com/questions/43277/what-of-companies-will-fulfill-their-cage-free-commitments-by-2027/",
       "status": "open",
-      "forecasts_count": 712
+      "forecasts_count": 911
     },
     {
       "id": 45706,
       "wave": 2,
-      "forecasters": 44,
+      "forecasters": 49,
       "comments": 1,
-      "forecast": "7.68 billion shrimp",
+      "forecast": "7.6 billion shrimp",
       "title": "SWP’s projected annual shrimp coverage under signed agreements, July 2027",
       "url": "https://www.metaculus.com/questions/45706/how-many-shrimp-will-be-covered-by-swp-agreements-on-july-1-2027/",
       "status": "open",
-      "forecasts_count": 659
+      "forecasts_count": 808
     },
     {
       "id": 43278,
       "wave": 2,
       "forecasters": 32,
       "comments": 0,
-      "forecast": "4.59%",
+      "forecast": "5.17%",
       "title": "Eligible broiler pledges reported fulfilled, Chicken Watch",
       "url": "https://www.metaculus.com/questions/43278/what-of-companies-will-fulfill-their-broiler-commitments-by-2027/",
       "status": "closed",
       "closed_at": "2026-11-30",
       "displayed_scheduled_resolution": "2026-12-31",
       "criteria_access_date": "2028-01-01",
-      "resolution_check": "Closed for forecasting, unresolved. Displayed December 31, 2026 scheduled resolution conflicts with the written January 1, 2028 Chicken Watch access date; organizers should clarify. Last card estimate retained as a forecast, not an outcome.",
+      "resolution_check": "Pending resolution. No new submissions since Dec 23 despite the changed displayed estimate. The schedule precedes the written January 1, 2028 check.",
       "forecasts_count": 839
     },
     {
       "id": 43280,
       "wave": 1,
-      "forecasters": 81,
+      "forecasters": 86,
       "comments": 2,
-      "forecast": "2.26%",
+      "forecast": "2.13%",
       "title": "US hen flock sexed in ovo in Q1 2027",
       "url": "https://www.metaculus.com/questions/43280/what-of-the-us-hen-flock-will-be-in-ovo-sexed-in-2027/",
-      "status": "open",
-      "forecasts_count": 1032
+      "status": "closed",
+      "forecasts_count": 1222,
+      "closed_at": "2026-12-31",
+      "displayed_scheduled_resolution": "2027-05-31"
     },
     {
       "id": 43329,
       "wave": 1,
-      "forecasters": 74,
-      "comments": 5,
-      "forecast": "0: 20.3%; 1: 31.1%; 2: 25.3%; 3: 15.2%; 4+: 8.1%",
+      "forecasters": 80,
+      "comments": 6,
+      "forecast": "0: 20.1%; 1: 31.1%; 2: 25.8%; 3: 15%; 4+: 8%",
       "title": "Additional US state cultivated-meat bans before July 2027",
       "url": "https://www.metaculus.com/questions/43329/how-many-more-us-states-will-ban-cultivated-meat-before-july-2027/",
       "status": "open",
-      "forecasts_count": 1084
+      "forecasts_count": 1268
     },
     {
       "id": 43273,
       "wave": 1,
-      "forecasters": 68,
+      "forecasters": 75,
       "comments": 3,
-      "forecast": "11.3 retailers",
+      "forecast": "11 retailers",
       "title": "Top 20 European grocers with shrimp welfare commitments",
       "url": "https://www.metaculus.com/questions/43273/of-europes-top-20-grocers-with-shrimp-welfare-policies-by-jul-27/",
       "status": "open",
-      "forecasts_count": 942,
+      "forecasts_count": 1029,
       "resolution_check": "Fine print explicitly counts a Europe-based retail banner of a listed company. Commitment need not cover all subsidiaries or be implemented."
     },
     {
       "id": 43498,
       "wave": 1,
-      "forecasters": 74,
+      "forecasters": 81,
       "comments": 1,
-      "forecast": "mode: 2 labs (22.3%); 3 labs (22.2%)",
+      "forecast": "mode: 3 labs (23%); 2 labs (22.2%)",
       "title": "AI labs naming animal welfare in model training instructions at end-2034",
       "url": "https://www.metaculus.com/questions/43498/of-top-labs-with-animal-welfare-in-ai-guidelines-in-2034/",
       "status": "open",
-      "forecasts_count": 918
+      "forecasts_count": 1123
     },
     {
       "id": 43492,
@@ -127,131 +131,137 @@
     {
       "id": 43169,
       "wave": 1,
-      "forecasters": 72,
+      "forecasters": 76,
       "comments": 2,
-      "forecast": "$4.72 million",
+      "forecast": "$4.6 million",
       "title": "Wild Animal Initiative contributions and grants in 2026",
       "url": "https://www.metaculus.com/questions/43169/how-much-funding-will-wild-animal-initiative-receive-in-2026/",
-      "status": "open",
-      "forecasts_count": 961
+      "status": "closed",
+      "forecasts_count": 1110,
+      "closed_at": "2026-12-31",
+      "displayed_scheduled_resolution": "2027-11-15"
     },
     {
       "id": 43601,
       "wave": 1,
-      "forecasters": 73,
+      "forecasters": 77,
       "comments": 4,
       "forecast": "10.7 million tonnes (see units below)",
       "title": "Mexico 2027 meat consumption forecast",
       "url": "https://www.metaculus.com/questions/43601/what-will-be-mexicos-forecasted-meat-consumption-for-2027/",
-      "resolution_check": "Open. October USDA table entries reproduce the proposed 10,726 arithmetically. Check mixed weight bases, first vintage and specified database query with Metaculus.",
-      "status": "open",
-      "forecasts_count": 801
+      "resolution_check": "Closed, unresolved. October USDA table entries reproduce the proposed 10,726 arithmetically. Check mixed weight bases, first vintage and specified database query with Metaculus.",
+      "status": "closed",
+      "forecasts_count": 1058,
+      "closed_at": "2026-12-31",
+      "displayed_scheduled_resolution": "2027-05-01"
     },
     {
       "id": 43507,
       "wave": 1,
-      "forecasters": 68,
+      "forecasters": 75,
       "comments": 2,
-      "forecast": "74,900 cases",
+      "forecast": "76,400 cases",
       "title": "Mexico New World screwworm cases before July 2027",
       "url": "https://www.metaculus.com/questions/43507/how-many-screwworm-cases-in-mexico-before-july-2027/",
       "status": "open",
-      "forecasts_count": 883
+      "forecasts_count": 1108
     },
     {
       "id": 43279,
       "wave": 1,
-      "forecasters": 73,
+      "forecasters": 77,
       "comments": 3,
-      "forecast": "43.5%",
+      "forecast": "43.7%",
       "title": "EU commercial layers sexed in ovo, first non-preliminary 2027 report",
       "url": "https://www.metaculus.com/questions/43279/what-of-the-eu-hen-flock-will-be-in-ovo-sexed-in-2027/",
-      "status": "open",
-      "forecasts_count": 1052
+      "status": "closed",
+      "forecasts_count": 1257,
+      "closed_at": "2026-12-31",
+      "displayed_scheduled_resolution": "2027-05-31"
     },
     {
       "id": 43170,
       "wave": 1,
-      "forecasters": 74,
+      "forecasters": 80,
       "comments": 3,
       "forecast": "61.5%",
       "title": "Global fish production share from aquaculture in 2040",
       "url": "https://www.metaculus.com/questions/43170/what-share-of-global-fish-production-will-be-aquaculture-in-2040/",
       "status": "open",
-      "forecasts_count": 1070
+      "forecasts_count": 1269
     },
     {
       "id": 43493,
       "wave": 1,
-      "forecasters": 68,
+      "forecasters": 75,
       "comments": 2,
-      "forecast": "71.3",
+      "forecast": "71.5",
       "title": "Average ANIMA performance of 2026–27 AI models",
       "url": "https://www.metaculus.com/questions/43493/what-will-june-26-to-june-27-models-score-on-anima/",
       "status": "open",
-      "forecasts_count": 925
+      "forecasts_count": 1140
     },
     {
       "id": 43481,
       "wave": 1,
-      "forecasters": 67,
+      "forecasters": 74,
       "comments": 3,
-      "forecast": "7.77 kg/person",
+      "forecast": "7.7 kg/person",
       "title": "India meat production per capita during 2026–27",
       "url": "https://www.metaculus.com/questions/43481/what-will-indias-meat-production-per-capita-be-in-2026-2027/",
       "status": "open",
-      "forecasts_count": 1078
+      "forecasts_count": 1200
     },
     {
       "id": 43616,
       "wave": 1,
-      "forecasters": 97,
-      "comments": 4,
+      "forecasters": 104,
+      "comments": 5,
       "forecast": "2%",
       "title": "US federal preemption of state rules on out-of-state pork production before July 2027",
       "url": "https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/",
       "status": "open",
-      "forecasts_count": 1235
+      "forecasts_count": 1415
     },
     {
       "id": 43281,
       "wave": 1,
-      "forecasters": 71,
+      "forecasters": 78,
       "comments": 2,
-      "forecast": "38%",
+      "forecast": "36%",
       "title": "FURA adds another cultivated-meat dish before July 2027",
       "url": "https://www.metaculus.com/questions/43281/will-fura-add-a-new-cultivated-meat-dish-before-july-2027/",
       "status": "open",
-      "forecasts_count": 1094
+      "forecasts_count": 1273
     },
     {
       "id": 43163,
       "wave": 1,
-      "forecasters": 81,
+      "forecasters": 85,
       "comments": 1,
       "forecast": "2%",
       "title": "Plant-based meat and seafood reach 10% of US packaged meat retail dollars before 2031",
       "url": "https://www.metaculus.com/questions/43163/will-plant-based-meat-reach-10-of-us-retail-meat-sales-before-2031/",
       "status": "open",
-      "forecasts_count": 1090
+      "forecasts_count": 1290
     },
     {
       "id": 43288,
       "wave": 1,
-      "forecasters": 75,
+      "forecasters": 81,
       "comments": 1,
       "forecast": "1%",
       "title": "Nueva Pescanova octopus farm approved before June 2027",
       "url": "https://www.metaculus.com/questions/43288/will-nueva-pescanovas-octopus-farm-be-approved-before-june-27/",
       "status": "open",
-      "forecasts_count": 1128
+      "forecasts_count": 1336
     }
   ],
-  "discussion_total": 57,
+  "discussion_total": 59,
   "questions_without_comments": 1,
   "mean_forecasters_by_wave": {
-    "wave_1": 73.5625,
-    "wave_2": 44.4
+    "wave_1": 79.0625,
+    "wave_2": 47.2
   },
   "comparator_snapshot": {
     "checked_at": "2026-12-16",
@@ -774,45 +784,39 @@
       }
     }
   },
-  "new_discussion_note": "20 additional comments, including 18 self-described bot rationales and a two-comment exchange clarifying the European retailer banner rule.",
-  "decision_use_note": "Plant Based Cities cites a possible benchmark; no new documented changed decision in bounded search. The retailer discussion produced an explicit change in the resolution criteria.",
-  "overall_mean_forecasters": 66.61904761904762,
-  "previous_snapshot": "snapshots/2026-12-16.json",
+  "new_discussion_note": "The two new legislative comments disclose AI assistance and say the entrant chose the final estimates.",
+  "decision_use_note": "Plant Based Cities suggested a benchmark. No new public example of a forecast changing a funding, advocacy, organizing or policy decision found in the sources checked.",
+  "overall_mean_forecasters": 71.47619047619048,
+  "previous_snapshot": "snapshots/2026-12-23.json",
   "leaderboard": {
-    "checked_at": "2026-12-23",
+    "checked_at": "2027-01-02",
     "ranked_non_bot_accounts": 60,
     "bot_marked_accounts": 16,
     "aggregate_rows": 2,
-    "note": "60 numbered ranks, 16 unranked account rows and 2 aggregate rows. Bot labels identified at the previous review. No inference about distinct human participation."
+    "note": "Full leaderboard checked. Rank numbers, bot markers and aggregate rows counted separately."
   },
   "decision_use_source": "https://plantbasedcities.org/from-taboo-to-measurement-another-pattern-of-change/",
   "decision_use_evidence_type": "Public advocacy reference; proposed use, no documented changed decision. Primary article was available in search-indexed text; direct access was geographically blocked.",
   "annotations_review": {
-    "dashboard_public_annotations": 3,
-    "report_public_annotations": 0,
-    "note": "Public annotations unchanged on both pages and report alias."
+    "dashboard_public_annotations": 6,
+    "report_public_annotations": 11,
+    "report_alias": 0,
+    "note": "Counts include replies. Recent replies concern edits already reflected on the two pages. No outstanding new reader requests found."
   },
   "resolved_count": 1,
-  "question_page_display_differences": {
-    "43273": {
-      "card": "11.3 retailers",
-      "page": "11 retailers"
-    },
-    "43278": {
-      "card": "4.59%",
-      "page": "4.68%"
-    }
-  },
-  "closed_unresolved_count": 2,
-  "open_count": 18,
-  "forecast_submissions": 19919,
+  "question_page_display_differences": {},
+  "closed_unresolved_count": 7,
+  "open_count": 13,
+  "forecast_submissions": 23270,
   "context_sources": {
     "shrimp": {
       "url": "https://www.shrimpwelfareproject.org/shrimpact",
       "committed_billion_per_year": 6.4,
       "commissioned_billion_per_year": 4.1,
-      "checked_at": "2026-12-23",
-      "commissioned_stunners": 24
+      "checked_at": "2027-01-02",
+      "commissioned_stunners": 24,
+      "lead_time_months_approx": 6,
+      "lead_time_source": "https://www.shrimpwelfareproject.org/humane-slaughter-initiative"
     },
     "in_ovo": {
       "url": "https://innovateanimalag.org/market-penetration-forecast",
@@ -834,12 +838,17 @@
         "15": 3005,
         "20": 5446
       },
-      "unit_note": "Beef/veal and pork carcass weight, chicken ready to cook. Raw sum only."
+      "unit_note": "Beef/veal and pork carcass weight, chicken ready to cook. Raw sum only.",
+      "checked_at": "2027-01-02"
     },
     "farm_bill": {
       "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11270enr/html/BILLS-119hr11270enr.htm",
       "checked_at": "2026-12-23",
-      "note": "H.R. 11270 passed both houses; enrolled text section 12006 calls for reporting on state livestock laws rather than preempting them."
+      "note": "Signed without the Save Our Bacon provision. Section 12006 calls for a USDA report to Congress on state livestock laws.",
+      "signed": "2026-12-23",
+      "signature_url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
+      "report_days": 180,
+      "first_report_due": "2027-06-21"
     },
     "retailer_rule": {
       "url": "https://www.metaculus.com/questions/43273/of-europes-top-20-grocers-with-shrimp-welfare-policies-by-jul-27/#comment-1525162",
@@ -881,6 +890,11 @@
         "advocacy_reaction": "https://humaneaction.org/press-release/2026/12/congress-passes-farm-bill-without-controversial-save-our-bacon-act-preserving",
         "discussion": "https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/#comment-965975"
       }
-    }
-  }
+    },
+    "discussion_january_2": [
+      "https://www.metaculus.com/questions/43616/will-save-our-bacon-be-enacted-before-july-2027/#comment-1636666",
+      "https://www.metaculus.com/questions/43329/how-many-more-us-states-will-ban-cultivated-meat-before-july-2027/#comment-1636667"
+    ]
+  },
+  "median_forecasters": 76
 }
